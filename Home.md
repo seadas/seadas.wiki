@@ -6,3 +6,15 @@ Vectorize a raster image:
 
         // retrieve the vectors
         Collection<Polygon> polys = (Collection<Polygon>) dest.getProperty(VectorizeDescriptor.VECTOR_PROPERTY_NAME);
+
+
+***
+
+To list all of the registered JAI  operators from within SeaDAS:
+        OperationRegistry or = JAI.getDefaultInstance().getOperationRegistry();
+        String modeName = "rendered";
+        String[] descriptorNames;
+
+        for (String name : or.getDescriptorNames(modeName)) {
+            System.out.println(name);
+        }
