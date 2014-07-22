@@ -11,10 +11,10 @@ Vectorize a raster image:
 ***
 
 To list all of the registered JAI  operators from within SeaDAS:
+
         OperationRegistry or = JAI.getDefaultInstance().getOperationRegistry();
         String modeName = "rendered";
         String[] descriptorNames;
-
         for (String name : or.getDescriptorNames(modeName)) {
             System.out.println(name);
         }
