@@ -12,8 +12,8 @@ Vectorize a raster image:
 Example code from "ShowColorBarLayerAction" class:
 
        ParameterBlockJAI pb = new ParameterBlockJAI("Vectorize");
-        pb.setSource("source0", this.colorBarImage);
-        RenderedOp dest = JAI.create("Vectorize", pb);
+       pb.setSource("source0", this.colorBarImage);
+       RenderedOp dest = JAI.create("Vectorize", pb);
        Collection<Polygon> polys = (Collection<Polygon>)dest.getProperty(VectorizeDescriptor.VECTOR_PROPERTY_NAME);
 
 ***
