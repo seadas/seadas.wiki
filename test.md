@@ -20,6 +20,7 @@ This SeaDAS <img width="16" height="16" alt=" " src="https://github.com/user-att
 <img width="824" height="345" alt="Earthdata_Cloud_0" src="https://github.com/user-attachments/assets/b29d580c-fc72-44b9-a9a4-b9b5452b4020" />
 </p>
 
+$${\color{black}Earthdata \space Cloud \space GUI: \space with \space 'User \space Regions' \space selector}$$
 
 
 * The specific bounds for this '**Arctic Circle: Iceland-Norway**' region are: 
@@ -38,7 +39,7 @@ This SeaDAS <img width="16" height="16" alt=" " src="https://github.com/user-att
 
 $${\color{black}Arctic \space Circle: \space Iceland-Norway}$$
 
-$${\color{black}Earthdata \space Cloud \space GUI: \space with \space 'User \space Regions' \space selector}$$
+
 
 
 
