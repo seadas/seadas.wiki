@@ -99,6 +99,10 @@ This SeaDAS <img width="16" height="16" alt=" " src="https://github.com/user-att
 
 ***
 
+Here is a footnote[^1].
+
+Another footnote[^2].
+
 > [!NOTE]
 > this is a note
 
@@ -116,6 +120,9 @@ This SeaDAS <img width="16" height="16" alt=" " src="https://github.com/user-att
 > this is a caution
 
 
+
+[^1]: footnote 1
+[^2]: footnote 2
 
 
 > Note May 19, 2025 is a good scene for PACE OCI
