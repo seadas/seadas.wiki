@@ -127,7 +127,9 @@ line 3
 > this is a caution
 
 
-
+*italics* \
+**bold** \
+***bold-italics*** \
 
 
 > Note May 19, 2025 is a good scene for PACE OCI
