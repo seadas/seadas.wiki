@@ -109,7 +109,7 @@ $${\color{black}Earthdata \space Cloud \space Preferences \space GUI: \space inc
 > Preferences are applied when the Earthdata Cloud Data Browser GUI is opened.  So if your Earthdata Cloud Data Browser GUI is already opened, you will need to close it and reopen it in order for the 'User Regions' selector to appear.
 
 
-
+&nbsp;
 
 
 
