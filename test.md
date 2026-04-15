@@ -36,7 +36,7 @@ This SeaDAS <img width="16" height="16" alt=" " src="https://github.com/user-att
 
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/user-attachments/assets/b29d580c-fc72-44b9-a9a4-b9b5452b4020">
+  <img width="500" height="187" src="https://github.com/user-attachments/assets/5ce34c73-252c-410d-a31c-8af5c3855965">
 </p>
 
 
