@@ -10,7 +10,7 @@
 This SeaDAS tutorial demonstrates how to create and save your own custom user region which will be selectable in the '**User Regions**' selector of the **Earthdata Cloud Browser GUI**.  
 
 
-* This tutorial is based on `SeaDAS 11.0.0`.  Earlier versions do not support this feature.
+* This tutorial is based on `SeaDAS 11.0.0`.  Earlier SeaDAS versions do not support this feature.
 
 
 
