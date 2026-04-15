@@ -145,6 +145,7 @@ here is some code
 more
 ```
 
+Hello $${\color{red}Red}$$
 
 
 
