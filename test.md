@@ -71,7 +71,7 @@ $${\color{black}Earthdata \space Cloud \space GUI: \space with \space 'User \spa
 <img width="824" height="326" alt="Earthdata_Cloud_1" src="https://github.com/user-attachments/assets/e98a992f-354f-44e2-83e8-eb71408c0e7b" />
 </p>
 
-$${\color{black}Earthdata \space Cloud \space GUI: \space with \space NO \space 'User \space Regions' \space selector}$$
+$${\color{black}Earthdata \space Cloud \space GUI: \space with \space 'User \space Regions' \space selector \space not \space included}$$
 
 &nbsp;
 
