@@ -38,14 +38,7 @@ $${\color{black}Arctic \space Circle: \space Iceland-Norway}$$
 
 $${\color{black}Earthdata \space Cloud \space GUI: \space with \space 'User \space Regions' \space selector}$$
 
-
-
-
-
-
-
-
-
+&nbsp;\
 
 
 
