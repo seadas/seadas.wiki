@@ -131,9 +131,11 @@ line 3
 **bold** \
 ***bold-italics*** \
 
-test<sup>sup</sup> \
+test<sup>superscript</sup> \
 
-test<sub>sub</sub> \
+test<sub>subscript</sub> \
+
+<ins>underline</ins> \
 
 
 
