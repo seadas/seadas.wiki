@@ -157,7 +157,8 @@ $${\color{lightblue}Light \space Blue}$$ | Light Blue
 $${\color{black}Black}$$ | Black
 $${\color{white}White}$$ | White
 $${\color{yellow}Yellow}$$ | Yellow
-$${\color{orange}Orange}$$
+$${\color{orange}Orange}$$ | Orange
+$${\color{#009900}Green009900}$$ 
 
 
 
