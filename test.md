@@ -16,8 +16,7 @@ This SeaDAS <img width="16" height="16" alt=" " src="https://github.com/user-att
     * In the **Earthdata Cloud Browser GUI** the user custom region '**Arctic Circle: Iceland-Norway**' will be available as a selectable region entry in the '**User Regions**' selector.  
     * When the user selects this region it will auto-populate the '**North**', '**South**', '**West**' and '**East**' fields with the region's bounding box criteria.
 
-> [!NOTE]
-> When the user selects this region it will auto-populate the '**North**', '**South**', '**West**' and '**East**' fields with the region's bounding box criteria.
+
 
 
 * The specific bounds for this custom user region are: 
@@ -46,6 +45,9 @@ $${\color{black}Earthdata \space Cloud \space GUI: \space with \space 'User \spa
 
 $${\color{black}Arctic \space Circle: \space Iceland-Norway}$$
 
+
+> [!NOTE]
+> When the user selects this region it will auto-populate the '**North**', '**South**', '**West**' and '**East**' fields with the region's bounding box criteria.
 
 
 
