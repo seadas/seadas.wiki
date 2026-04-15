@@ -131,7 +131,7 @@ $${\color{black}Earthdata \space Cloud \space Preferences \space GUI: \space inc
 
 &nbsp;
 
-> [!CAUTION]
+> [!WARNING]
 > Make sure that your editor doesn't add any extra formatting to the file.  The file '****~/.seadas/auxdata/regions/user_regions.txt****' needs to remain a **plain text** file.
 
 &nbsp;
