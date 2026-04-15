@@ -40,10 +40,6 @@ $${\color{black}Arctic \space Circle: \space Iceland-Norway}$$
 
 
 
-<p align="center">
-  Text
-</p>
-
 
 
 
@@ -216,6 +212,11 @@ Huge, colored text
 $\color{Orange}\Huge{\textbf{Huge, Bold and colored text}}$
 Huge, Bold and colored text
 
+
+
+<p align="center">
+  Centered Text
+</p>
 
 
 > Note May 19, 2025 is a good scene for PACE OCI
