@@ -6,6 +6,43 @@ This SeaDAS <img width="16" height="16" alt=" " src="https://github.com/user-att
 * This tutorial is based on `SeaDAS 11.0.0`
 
 
+$\color{red}{\text{Your colored text here}}$
+
+- text in red
++ text in green
+! text in orange
+# text in gray
+@@ text in purple (and bold)@@
+
+<code style="color : name_color">text</code>
+
+
+$${\color{red}Red}$$ | Red
+-- | --
+$${\color{green}Green}$$ | Green
+$${\color{lightgreen}Light \space Green}$$ | Light Green
+$${\color{blue}Blue}$$ | Blue
+$${\color{lightblue}Light \space Blue}$$ | Light Blue
+$${\color{black}Black}$$ | Black
+$${\color{white}White}$$ | White
+$${\color{yellow}Yellow}$$ | Yellow
+$${\color{orange}Orange}$$
+
+
+
+
+$${\color{red}Red}$$ | Red
+-- | --
+$${\color{green}Green}$$ | Green
+$${\color{lightgreen}Light \space Green}$$ | Light Green
+$${\color{blue}Blue}$$ | Blue
+$${\color{lightblue}Light \space Blue}$$ | Light Blue
+$${\color{black}Black}$$ | Black
+$${\color{white}White}$$ | White
+$${\color{yellow}Yellow}$$ | Yellow
+$${\color{orange}Orange}$$
+
+
 
 ***
 
