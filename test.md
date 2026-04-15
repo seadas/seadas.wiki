@@ -169,6 +169,9 @@ $${hello \space \space \space \space \space hello}$$
 
 
 $${\color{red}Red}$$ | Red
+
+
+
 -- | --
 $${\color{green}Green}$$ | Green
 $${\color{lightgreen}Light \space Green}$$ | Light Green
@@ -182,19 +185,7 @@ $${\color{#009900}Green009900}$$ | DarkGreen
 
 
 
-<p align="center">
 
--- | --
-$${\color{green}Green}$$ | Green
-$${\color{lightgreen}Light \space Green}$$ | Light Green
-$${\color{blue}Blue}$$ | Blue
-$${\color{lightblue}Light \space Blue}$$ | Light Blue
-$${\color{black}Black}$$ | Black
-$${\color{white}White}$$ | White
-$${\color{yellow}Yellow}$$ | Yellow
-$${\color{orange}Orange}$$ | Orange
-$${\color{#009900}Green009900}$$ | DarkGreen
-</p>
 
 
 
