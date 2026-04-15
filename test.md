@@ -31,7 +31,7 @@ This SeaDAS <img width="16" height="16" alt=" " src="https://github.com/user-att
 
 $${\color{black}Earthdata \space Cloud \space GUI - with \space User \space Region}$$
 
-$${\color{black}Earthdata \space Cloud \space GUI - \space \color{darkGreen}with \space User \space Regions \space selector }$$
+$${\color{black}Earthdata \space Cloud \space GUI - \space \color{darkBlue}with \space User \space Regions \space selector }$$
 
 
 
