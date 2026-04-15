@@ -45,7 +45,7 @@ $${\color{black}Arctic \space Circle: \space Iceland-Norway}$$
 
 
 > [!NOTE]
-> When the user selects a region with the 'User Regions' or 'Preset Regions' selector, it will auto-populate the '**North**', '**South**', '**West**' and '**East**' fields with the region's bounding box criteria.
+> When the user selects a region with the '**User Regions**' or '**Preset Regions**' selector, it will auto-populate the '**North**', '**South**', '**West**' and '**East**' fields with the region's bounding box criteria.
 
 
 
