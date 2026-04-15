@@ -27,6 +27,8 @@ This SeaDAS <img width="16" height="16" alt=" " src="https://github.com/user-att
     * East = 10.0°E
 
 
+> [!NOTE]
+> When the user selects this region it will auto-populate the '**North**', '**South**', '**West**' and '**East**' fields with the region's bounding box criteria.
 
 <p align="center">
 <img width="824" height="345" alt="Earthdata_Cloud_0" src="https://github.com/user-attachments/assets/b29d580c-fc72-44b9-a9a4-b9b5452b4020" />
