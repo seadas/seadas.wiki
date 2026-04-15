@@ -62,7 +62,11 @@ $${\color{black}Earthdata \space Cloud \space GUI: \space with \space 'User \spa
 
 2. If the selector '****User Regions****' does not appear in the **Earthdata Cloud GUI**, go to **Step 2** otherwise skip ahead to **Step 4**.
 
-* <img width="824" height="326" alt="Earthdata_Cloud_1" src="https://github.com/user-attachments/assets/e98a992f-354f-44e2-83e8-eb71408c0e7b" />
+
+<p align="center">
+<img width="824" height="326" alt="Earthdata_Cloud_1" src="https://github.com/user-attachments/assets/e98a992f-354f-44e2-83e8-eb71408c0e7b" /></p>
+
+ 
 
 
 
