@@ -36,16 +36,9 @@ $${\color{black}Earthdata \space Cloud \space GUI - with \space User \space Regi
 </p>
 
 
-
-
-
 $${\color{black}Arctic \space Circle: \space Iceland-Norway}$$
 
 
-
-<p align="center">
-  <img width="500" height="187" src="https://github.com/user-attachments/assets/5ce34c73-252c-410d-a31c-8af5c3855965">
-</p>
 
 
 
