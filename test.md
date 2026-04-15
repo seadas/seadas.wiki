@@ -153,6 +153,11 @@ $${\color{black}Earthdata \space Cloud \space GUI: \space with \space 'User \spa
 
 
 
+> [!TIP]
+> After adding your region, verify it by selecting it in the GUI and see whether the fields '**North**', '**South**', '**West**' and '**East**' are correctly populated (noting that these fields have been converted to decimal format.)
+
+
+
 
 
 ***
