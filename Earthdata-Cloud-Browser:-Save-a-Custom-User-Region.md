@@ -23,7 +23,7 @@ This SeaDAS tutorial demonstrates how to create and save your own custom user re
 
 ## Specific Objectives of this Demo: 
 
-* In the **Earthdata Cloud Browser GUI** create a user custom region '**Arctic Circle: Iceland-Norway**' which will be available as a selectable region entry in the '**User Regions**' selector. 
+* In the **Earthdata Cloud Browser GUI** create a custom user region '**Arctic Circle: Iceland-Norway**' which will be available as a selectable region entry in the '**User Regions**' selector. 
 
 * The specific bounds for this '**Arctic Circle: Iceland-Norway**' region are: 
 
