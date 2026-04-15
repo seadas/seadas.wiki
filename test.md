@@ -177,6 +177,28 @@ $${\color{#009900}Green009900}$$
 $${hello \space \space \space \space \space hello}$$
 
 
+
+
+$\color{Green}{\textsf{Normal, colored text}}$
+Normal, colored text
+
+$\color{Blue}{\textbf{Normal, Bold and colored text}}$
+Normal, Bold and colored text
+
+$\color{Purple}\large{\textsf{Large, colored text}}$
+Large, colored text
+
+$\color{Yellow}\large{\textbf{Large, Bold and colored text}}$
+Large, Bold and colored text
+
+$\color{Red}\Huge{\textsf{Huge, colored text}}$
+Huge, colored text
+
+$\color{Orange}\Huge{\textbf{Huge, Bold and colored text}}$
+Huge, Bold and colored text
+
+
+
 > Note May 19, 2025 is a good scene for PACE OCI
 
 
