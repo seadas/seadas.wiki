@@ -141,7 +141,17 @@ $${\color{black}Earthdata \space Cloud \space Preferences \space GUI: \space inc
 1. To re-initialize the 'User Regions' selector you will need to close and reopen the **Earthdata Cloud Browser GUI**.
 
 
-* <img width="824" height="345" alt="Earthdata_Cloud_0" src="https://github.com/user-attachments/assets/b29d580c-fc72-44b9-a9a4-b9b5452b4020" />
+&nbsp;
+
+<p align="center">
+<img width="824" height="345" alt="Earthdata_Cloud_0" src="https://github.com/user-attachments/assets/b29d580c-fc72-44b9-a9a4-b9b5452b4020" />
+</p>
+
+$${\color{black}Earthdata \space Cloud \space GUI: \space with \space 'User \space Regions' \space selector \space not \space included}$$
+
+&nbsp;
+
+
 
 
 
