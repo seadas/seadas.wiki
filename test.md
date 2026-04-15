@@ -50,7 +50,7 @@ $${\color{black}Earthdata \space Cloud \space GUI: \space with \space 'User \spa
 
 
 > [!NOTE]
-> When the user selects a region with the '**User Regions**' or '**Preset Regions**' selector, it will auto-populate the '**North**', '**South**', '**West**' and '**East**' fields with the region's bounding box criteria.
+> When a region is selected with the '**User Regions**' or '**Preset Regions**' selector, it will auto-populate the '**North**', '**South**', '**West**' and '**East**' fields with the region's bounding box criteria.
 
 
 
