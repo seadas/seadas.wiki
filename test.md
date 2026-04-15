@@ -144,6 +144,7 @@ here is some code
 more
 ```
 
+The background color is `#00ffff` for light mode and `#00ff00` for dark mode.
 
 > Note May 19, 2025 is a good scene for PACE OCI
 
