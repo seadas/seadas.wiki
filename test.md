@@ -22,6 +22,15 @@ This SeaDAS <img width="16" height="16" alt=" " src="https://github.com/user-att
     * East = 10.0°E
 
 
+
+<p align="center">
+  <img width="488" height="175" src="https://github.com/user-attachments/assets/39e86b5d-dae8-43b1-b258-2eb04736cab7" />
+</p>
+
+
+$${\color{black}Arctic \space Circle: \space Iceland-Norway}$$
+
+
 <p align="center">
 <img width="824" height="345" alt="Earthdata_Cloud_0" src="https://github.com/user-attachments/assets/b29d580c-fc72-44b9-a9a4-b9b5452b4020" />
 </p>
@@ -31,13 +40,6 @@ $${\color{black}Earthdata \space Cloud \space GUI: \space with \space 'User \spa
 
 
 
-
-<p align="center">
-  <img width="488" height="175" src="https://github.com/user-attachments/assets/39e86b5d-dae8-43b1-b258-2eb04736cab7" />
-</p>
-
-
-$${\color{black}Arctic \space Circle: \space Iceland-Norway}$$
 
 
 
