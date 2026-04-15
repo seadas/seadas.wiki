@@ -1,11 +1,4 @@
-img
-{
-    display:block;
-    float:none;
-    margin-left:auto;
-    margin-right:auto;
-    width:60%;
-}
+
 
 This SeaDAS <img width="16" height="16" alt=" " src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> tutorial demonstrates how to create and save your own custom user region which will be selectable in the '**User Regions**' selector of the **Earthdata Cloud Browser GUI**.  
 
@@ -37,9 +30,12 @@ This SeaDAS <img width="16" height="16" alt=" " src="https://github.com/user-att
 
 <p align="center">
   <img width="500" height="187" src="https://github.com/user-attachments/assets/5ce34c73-252c-410d-a31c-8af5c3855965">
+
 </p>
 
-
+<p align="center">
+Here's some text
+</p>
 
 
 
