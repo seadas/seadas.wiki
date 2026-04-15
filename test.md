@@ -131,6 +131,11 @@ line 3
 **bold** \
 ***bold-italics*** \
 
+test<sup>sup</sup> \
+
+test<sub>sub</sub> \
+
+
 
 > Note May 19, 2025 is a good scene for PACE OCI
 
