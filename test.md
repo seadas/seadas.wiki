@@ -129,9 +129,12 @@ $${\color{black}Earthdata \space Cloud \space Preferences \space GUI: \space inc
 
 3. Save the file.  
 
+&nbsp;
+
 > [!CAUTION]
 > Make sure that your editor doesn't add any extra formatting to the file.  The file '****~/.seadas/auxdata/regions/user_regions.txt****' needs to remain a **plain text** file.
 
+&nbsp;
 
 
 ### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 4. Close and Reopen the Earthdata Cloud Data Browser
