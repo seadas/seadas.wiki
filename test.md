@@ -90,7 +90,27 @@ $${\color{black}Earthdata \space Cloud \space GUI: \space with \space 'User \spa
 2. Check the box '**Include 'User Regions' selector**'.
 3. Click '**OK**'
 
-* <img width="515" height="468" alt="Earthdata_Cloud_Pref" src="https://github.com/user-attachments/assets/6205ba12-3ade-4b36-9660-340b08634979" />
+
+
+
+
+&nbsp;
+
+<p align="center">
+<img width="515" height="468" alt="Earthdata_Cloud_Pref" src="https://github.com/user-attachments/assets/6205ba12-3ade-4b36-9660-340b08634979" />
+</p>
+
+$${\color{black}Earthdata \space Cloud \space Preferences \space GUI: \space include \space 'User \space Regions' \space selector}$$
+
+&nbsp;
+
+
+> [!NOTE]
+> Preferences are applied when the Earthdata Cloud Data Browser GUI is opened.  So if your Earthdata Cloud Data Browser GUI is already opened, you will need to close it and reopen it in order for the 'User Regions' selector to appear.
+
+
+
+
 
 
 
