@@ -169,9 +169,6 @@ $${hello \space \space \space \space \space hello}$$
 
 
 $${\color{red}Red}$$ | Red
-
-
-
 -- | --
 $${\color{green}Green}$$ | Green
 $${\color{lightgreen}Light \space Green}$$ | Light Green
