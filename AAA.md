@@ -26,11 +26,24 @@
         prodtype=regional
         resolution=1
 
-2. Run the processor l2bin with the par file:
+2. Run the processor **l2bin** with the par file:
 
         l2bin par=l2bin.par
 
 
+
+### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 3 . Map the Files
+
+1. Create the par file ('**l3mapgen.par**'):
+
+        ifile=/Users/dknowles/BlackSea/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
+        ofile=/Users/dknowles/BlackSea/PACE_OCI.2025062520250625.L3m.TC_BRS_1km.nc
+        projection=platecarree
+        resolution=1km
+
+2. Run the processor **l3mapgen** with the par file:
+
+        l3mapgen par=l3mapgen.par
 
 
 
