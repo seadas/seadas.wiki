@@ -71,10 +71,15 @@ $${\color{black}Earthdata \space Cloud \space GUI: \space with \space 'User \spa
 
 
 
-### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 1. Open the Earthdata Cloud Data Browser
-1. Select '****Menu > Earthdata-Cloud > OB_CLOUD Data Browser****'.
+### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 1. Create Text File containing list of Input Files
 
-2. If the selector '****User Regions****' does not appear in the **Earthdata Cloud GUI**, go to **Step 2** otherwise skip ahead to **Step 3**.
+2. Create a text file ('**level2_files.txt**') which contains the files to be binned:
+
+        /Users/dknowles/Downloads/BlackSea/PACE_OCI.20250625T095156.L2.SFREFL.V3_1.nc
+        /Users/dknowles/Downloads/BlackSea/PACE_OCI.20250625T095656.L2.SFREFL.V3_1.nc
+
+> [!CAUTION]
+> You need the full directory path included in the file name.  If you are running from command-line in the same directory then full path is not needed.
 
 
 
