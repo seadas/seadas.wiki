@@ -21,7 +21,7 @@ The level2 files used in this example are available here:
 
 ### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 2 . Bin the Level-2 Files
 
-1. Create l2bin par file `l2bin.par`: _* must be a plain-text file_
+* Create l2bin par file `l2bin.par`: _* must be a plain-text file_
 
         ifile=[FILE_DIRECTORY_PATH]/level2_files.txt
         ofile=[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
@@ -29,7 +29,7 @@ The level2 files used in this example are available here:
         prodtype=regional
         resolution=1
 
-2. Run the processor **l2bin** with the par file:
+* Run the processor **l2bin**:
 
         l2bin par=l2bin.par
 
