@@ -10,7 +10,7 @@ The files in this example are available here:
 
 ### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 1. Create a Text File Listing the Level-2 Files
 
-1. Create the text-based file ('**level2_files.txt**'):
+1. Create a file called `level2_files.txt`: _* must be a plain-text file_
 
         [FILE_DIRECTORY_PATH]/PACE_OCI.20250625T095156.L2.SFREFL.V3_1.nc
         [FILE_DIRECTORY_PATH]/PACE_OCI.20250625T095656.L2.SFREFL.V3_1.nc
@@ -22,7 +22,7 @@ The files in this example are available here:
 
 ### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 2 . Bin the Files
 
-1. Create the par file ('**l2bin.par**'):
+1. Create a par file called `l2bin.par`: _* must be a plain-text file_
 
         ifile=[FILE_DIRECTORY_PATH]/level2_files.txt
         ofile=[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
@@ -38,7 +38,7 @@ The files in this example are available here:
 
 ### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 3 . Map the Files
 
-1. Create the par file ('**l3mapgen.par**'):
+1. Create a par file called `l3mapgen.par`: _* must be a plain-text file_
 
         ifile=[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
         ofile=[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3m.TC_BRS_1km.nc
