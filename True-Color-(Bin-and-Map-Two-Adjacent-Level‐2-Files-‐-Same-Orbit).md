@@ -58,11 +58,11 @@
         ifile=[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
         ofile=[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3m.TC_BRS_1km.laea.nc
         resolution=1km
-        projection=+proj=laea +lon_0=25.0 +lat_0=40.0
-        north=68
+        projection=+proj=laea +lon_0=35.0 +lat_0=44.0
+        north=67
         south=20
-        west=0.0
-        east=55.0
+        west=18.0
+        east=56.0
 
 2. Run the processor: **l3mapgen** 
 
