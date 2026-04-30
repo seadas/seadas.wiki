@@ -29,7 +29,7 @@
         prodtype=regional
         resolution=1
 
-* Run the '**l2bin**' processor:
+* Run processor: **l2bin**
 
         l2bin par=l2bin.par
 
@@ -44,7 +44,7 @@
         projection=platecarree
         resolution=1km
 
-2. Run the processor **l3mapgen** with the par file:
+2. Run the processor: **l3mapgen** 
 
         l3mapgen par=l3mapgen.par
 
