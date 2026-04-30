@@ -15,7 +15,7 @@
         [FILE_DIRECTORY_PATH]/PACE_OCI.20250625T095656.L2.SFREFL.V3_1.nc
 
 
-\textbf{Normal, Bold and colored text}
+$\color{Blue}{\textbf{Normal, Bold and colored text}}$
 
 * Create file: '**level2_files.txt**' `(must be a plain-text file)`. $\color{Purple}\large{\textsf{Large, colored text}}$
 
