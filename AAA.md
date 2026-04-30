@@ -71,7 +71,7 @@ $${\color{black}Earthdata \space Cloud \space GUI: \space with \space 'User \spa
 
 
 
-### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 1. Create Text File containing list of Input Files
+### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 1. Create Input (Text) File Listing all Level-2 Input Files
 
 1. Create a text file ('**level2_files.txt**') which contains the files to be binned:
 
