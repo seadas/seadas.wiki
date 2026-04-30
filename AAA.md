@@ -6,31 +6,37 @@
 
 ### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 1. Create a Text File Listing all Level-2 Input Files
 
-1. Create the file ('**level2_files.txt**') which contains the files to be binned:
+1. Create the input file ('**level2_files.txt**'):
 
-        /Users/dknowles/Downloads/BlackSea/PACE_OCI.20250625T095156.L2.SFREFL.V3_1.nc
-        /Users/dknowles/Downloads/BlackSea/PACE_OCI.20250625T095656.L2.SFREFL.V3_1.nc
+        /Users/dknowles/BlackSea/PACE_OCI.20250625T095156.L2.SFREFL.V3_1.nc
+        /Users/dknowles/BlackSea/PACE_OCI.20250625T095656.L2.SFREFL.V3_1.nc
 
 
-
-> [!WARNING]
-> * Each level-2 file name must include the full directory path to the file.  (If you are running from command-line in the same directory then full path is not needed)
-> * The input text file 'level2_files.txt' must be a plain text file.  Make sure that your editor doesn't add any extra formatting to the file.
 
 
 
 
 ### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 2 . Bin the Files
 
-1. Create a par file ('**l2bin.par**'):
+1. Create the par file '**l2bin.par**':
 
-        ifile=/Users/dknowles/Downloads/BlackSea/level2_files.txt
-        ofile=/Users/dknowles/Downloads/BlackSea/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
+        ifile=/Users/dknowles/BlackSea/level2_files.txt
+        ofile=/Users/dknowles/BlackSea/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
         suite=TC_BRS
         prodtype=regional
         resolution=1
 
+2. Run the processor l2bin with the par file:
 
+        l2bin par=l2bin.par
+
+
+
+
+
+> [!WARNING]
+> * Each level-2 file name must include the full directory path to the file.  (If you are running from command-line in the same directory then full path is not needed)
+> * The input text file 'level2_files.txt' must be a plain text file.  Make sure that your editor doesn't add any extra formatting to the file.
 
 
 
