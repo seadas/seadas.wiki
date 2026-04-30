@@ -10,7 +10,7 @@ The level2 files used in this example are available here:
 
 ### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 1. Create Text File List of the Level-2 Files
 
-1. Create file `level2_files.txt`: _* must be a plain-text file_
+* Create file `level2_files.txt`: _* must be a plain-text file_
 
         [FILE_DIRECTORY_PATH]/PACE_OCI.20250625T095156.L2.SFREFL.V3_1.nc
         [FILE_DIRECTORY_PATH]/PACE_OCI.20250625T095656.L2.SFREFL.V3_1.nc
