@@ -8,8 +8,8 @@
 
 1. Create the input file ('**level2_files.txt**'):
 
-        /Users/dknowles/BlackSea/PACE_OCI.20250625T095156.L2.SFREFL.V3_1.nc
-        /Users/dknowles/BlackSea/PACE_OCI.20250625T095656.L2.SFREFL.V3_1.nc
+        [FILE_DIRECTORY_PATH]/PACE_OCI.20250625T095156.L2.SFREFL.V3_1.nc
+        [FILE_DIRECTORY_PATH]/PACE_OCI.20250625T095656.L2.SFREFL.V3_1.nc
 
 
 
@@ -20,8 +20,8 @@
 
 1. Create the par file ('**l2bin.par**'):
 
-        ifile=/Users/dknowles/BlackSea/level2_files.txt
-        ofile=/Users/dknowles/BlackSea/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
+        ifile=[FILE_DIRECTORY_PATH]/level2_files.txt
+        ofile=[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
         suite=TC_BRS
         prodtype=regional
         resolution=1
@@ -36,8 +36,8 @@
 
 1. Create the par file ('**l3mapgen.par**'):
 
-        ifile=/Users/dknowles/BlackSea/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
-        ofile=/Users/dknowles/BlackSea/PACE_OCI.2025062520250625.L3m.TC_BRS_1km.nc
+        ifile=[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
+        ofile=[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3m.TC_BRS_1km.nc
         projection=platecarree
         resolution=1km
 
