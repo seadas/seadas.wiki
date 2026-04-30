@@ -50,6 +50,25 @@
 
 
 
+
+### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 3 . Lambert Map the Binned Files
+
+1. Create par file: `l3mapgen.par` (_* must be a plain-text file_)
+
+        ifile=[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
+        ofile=[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3m.TC_BRS_1km.laea.nc
+        projection=+proj=laea +lon_0=35.0 +lat_0=44.0
+        resolution=1km
+
+2. Run the processor: **l3mapgen** 
+
+        l3mapgen par=l3mapgen.par
+
+
+
+
+
+
 > [!WARNING]
 > * Each level-2 file name must include the full directory path to the file.  (If you are running from command-line in the same directory then full path is not needed)
 > * The input text file 'level2_files.txt' must be a plain text file.  Make sure that your editor doesn't add any extra formatting to the file.
