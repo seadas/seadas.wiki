@@ -16,6 +16,12 @@
 
 
 
+
+Note if "install_ocssw" not in environment path then give relative or full path:
+
+        ./install_ocssw --install_dir $OCSSWROOT --tag V2022.0 --seadas
+
+
 ***
 
 ## Specific Objectives of this Demo: 
