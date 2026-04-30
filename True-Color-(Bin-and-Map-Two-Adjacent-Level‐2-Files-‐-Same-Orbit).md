@@ -29,7 +29,7 @@
         prodtype=regional
         resolution=1
 
-* Run processor: **l2bin**
+* Run the processor: **l2bin**
 
         l2bin par=l2bin.par
 
