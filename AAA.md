@@ -18,7 +18,7 @@
 
 ### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 2 . Bin the Files
 
-1. Create the par file '**l2bin.par**':
+1. Create the par file ('**l2bin.par**'):
 
         ifile=/Users/dknowles/BlackSea/level2_files.txt
         ofile=/Users/dknowles/BlackSea/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
