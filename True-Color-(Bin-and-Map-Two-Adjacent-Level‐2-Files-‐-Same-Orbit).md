@@ -51,6 +51,19 @@
 
 
 
+
+### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 4 . Display True Color Image
+
+* Load mapped file into SeaDAS
+* Select True Color Tool <img width="39" height="31" alt="RGB_Tool_Icon" src="https://github.com/user-attachments/assets/c09b53a3-e066-4b87-9b63-5f4c8ec5f72b" />
+* Select rgb profile: 
+
+
+<img width="607" height="470" alt="RGB_Window" src="https://github.com/user-attachments/assets/9676ecda-a7d3-4b50-992b-271e1a8045a2" />
+
+
+
+
 ### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 3B . Create Lambert Equal Area Map of Binned Files
 
 * Create par file: `l3mapgen_laea.par` (_* must be a plain-text file_)
@@ -70,9 +83,6 @@
 
 
 
-
-
-### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 4 . Display True Color Image
 
 
 
