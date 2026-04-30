@@ -19,7 +19,7 @@ The level2 files used in this example are available here:
 
 
 
-### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 2 . Bin the Files
+### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 2 . Bin the Level-2 Files
 
 1. Create l2bin par file `l2bin.par`: _* must be a plain-text file_
 
@@ -35,7 +35,7 @@ The level2 files used in this example are available here:
 
 
 
-### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 3 . Map the Files
+### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 3 . Map the Binned Files
 
 1. Create l3mapgen par file `l3mapgen.par`: _* must be a plain-text file_
 
