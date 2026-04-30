@@ -37,23 +37,23 @@
 
 ### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 3 . Map the Binned Files
 
-1. Create par file: `l3mapgen.par` (_* must be a plain-text file_)
+* Create par file: `l3mapgen.par` (_* must be a plain-text file_)
 
         ifile=[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
         ofile=[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3m.TC_BRS_1km.nc
         resolution=1km
         projection=platecarree
 
-2. Run the processor: **l3mapgen** 
+* Run the processor: **l3mapgen** 
 
         l3mapgen par=l3mapgen.par
 
 
 
 
-### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 3 . Create Lambert Equal Area Map of Binned Files
+### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 3B . Create Lambert Equal Area Map of Binned Files
 
-1. Create par file: `l3mapgen_laea.par` (_* must be a plain-text file_)
+* Create par file: `l3mapgen_laea.par` (_* must be a plain-text file_)
 
         ifile=[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
         ofile=[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3m.TC_BRS_1km.laea.nc
@@ -64,9 +64,16 @@
         west=18.0
         east=56.0
 
-2. Run the processor: **l3mapgen** 
+* Run the processor: **l3mapgen** 
 
         l3mapgen par=l3mapgen_laea.par
+
+
+
+
+
+### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 4 . Display True Color Image
+
 
 
 
