@@ -79,8 +79,8 @@ $${\color{black}Earthdata \space Cloud \space GUI: \space with \space 'User \spa
         /Users/dknowles/Downloads/BlackSea/PACE_OCI.20250625T095656.L2.SFREFL.V3_1.nc
 
 > [!WARNING]
-> You need the full directory path included in the file name.  If you are running from command-line in the same directory then full path is not needed.
-
+> * Each level-2 file name must include the full directory path to the file.  (If you are running from command-line in the same directory then full path is not needed)
+> * The input text file 'level2_files.txt' must be a plain text file.  Make sure that your editor doesn't add any extra formatting to the file.
 
 
  
