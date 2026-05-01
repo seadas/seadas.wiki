@@ -72,7 +72,7 @@ $${\color{black}RGB \space Image \space Tool \space GUI}$$
 
 * Select '**Profile**': `OCI_TC_BRS_620_555_465.rgb` 
 
-* Click 'OK'
+* Click: `OK`
 
 
 * Image is created:
