@@ -188,6 +188,7 @@ $${\color{black}RGB \space Image \space Tool \space GUI}$$
 
 
 
+## Commentary & Notes
 
 > [!WARNING]
 > * Each level-2 file name must include the full directory path to the file.  (If you are running from command-line in the same directory then full path is not needed)
