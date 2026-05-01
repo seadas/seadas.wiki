@@ -3,7 +3,7 @@
 <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Sometimes a desired 'scene' will span two adjacent level-2 files in the same orbit.   This SeaDAS tutorial demonstrates how to combine these into a single binned and mapped scene for the specific purposes of making a True Color image.
 
 
-<img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> This SeaDAS tutorial demonstrates how to create a true color mapped image which combines two adjacent level-2 files (SFREFL) of the same orbit.  Tools demonstrated used are: l2bin, l3mapgen & RGB Image Tool.
+<img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> This SeaDAS tutorial demonstrates how to create a true color mapped image which combines two adjacent level-2 files (SFREFL) of the same orbit.  Tools used are: l2bin, l3mapgen & RGB Image Tool.
 
 
 
