@@ -14,9 +14,9 @@
 
 
 ### Goals:
-* Create composite mapped image with default 'Platecarree' projection (see Figure 1)
-* The source inputs are two level-2 SFREFL files (see Figure 2)
-* Bonus: create composite mapped image with 'Lambert Equal Area' projection (see Figure 3)
+* _Sources/Inputs_: Two level-2 'SFREFL' files. (_see Figure 2_)
+* _Create_: Composite mapped image with default 'Platecarree' projection. (_see Figure 1_)
+* _Create_: Composite mapped image with 'Lambert Equal Area' projection. (_see Figure 3_)
 
 
 
