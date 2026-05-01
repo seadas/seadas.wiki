@@ -54,9 +54,12 @@
 
 ### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 4 . Display True Color Image
 
-* Load mapped file into SeaDAS
-* Select True Color Tool <img width="39" height="31" alt="RGB_Tool_Icon" src="https://github.com/user-attachments/assets/c09b53a3-e066-4b87-9b63-5f4c8ec5f72b" />
-* Select rgb profile: 
+* Load mapped file into SeaDAS: <img width="34" height="24" alt="File_Tool_Icon" src="https://github.com/user-attachments/assets/83299456-0174-473e-b495-35b8a2c3b6d3" />
+
+* Open True Color Tool: <img width="34" height="25" alt="RGB_Tool_Icon" src="https://github.com/user-attachments/assets/074a4a31-19fe-4bd1-ac6a-42f5dd3e1ef0" />
+ 
+* Select rgb profile: `OCI_TC_BRS_620_555_465.rgb` 
+
 
 
 <img width="607" height="470" alt="RGB_Window" src="https://github.com/user-attachments/assets/9676ecda-a7d3-4b50-992b-271e1a8045a2" />
