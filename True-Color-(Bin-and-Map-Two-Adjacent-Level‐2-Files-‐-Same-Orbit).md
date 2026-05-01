@@ -1,3 +1,16 @@
+
+
+<img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" />. Sometimes a desired 'scene' will span two adjacent level-2 files in the same orbit.   This SeaDAS tutorial demonstrates how to combine these into a single binned and mapped scene for the specific purposes of making a True Color image.
+
+
+
+
+
+> [!NOTE]
+> This tutorial is based on `SeaDAS 11.0.0`.  
+
+
+
 ### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 0. Acquire Level-2 Files
 
 * The level-2 files used in this example are available here:
@@ -129,16 +142,6 @@ $${\color{black}Mapped \space Image: \space Lambert \space Equal \space Area \sp
 
 
 
-
-
-<img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> This SeaDAS tutorial demonstrates how to create and save your own custom user regions which will selectable in the '**Earthdata Cloud Browser GUI**' every time you run SeaDAS.
-
-
-
-
-
-> [!NOTE]
-> This tutorial is based on `SeaDAS 11.0.0`.  Earlier SeaDAS versions do not support this feature.
 
 
 
