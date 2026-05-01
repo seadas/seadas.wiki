@@ -181,7 +181,8 @@ $${\color{black}RGB \space Image \space Tool \space GUI}$$
 
 ### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 6 . Create True Color Image
 
-* Follow instructions in as Step 4.
+* Follow same instructions as in Step 4, but now using the mapped file created in Step 5:  `PACE_OCI.2025062520250625.L3m.TC_BRS_1km.laea.nc`
+
 
 
 
