@@ -4,6 +4,10 @@
 
 _Sometimes a desired 'scene' will span two adjacent level-2 files in the same orbit._
 
+
+
+
+
 <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> This SeaDAS tutorial demonstrates how to create a true color mapped image which combines two adjacent level-2 files (SFREFL) of the same orbit.  Tools used are: l2bin, l3mapgen & RGB Image Tool.
 
 <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> This SeaDAS tutorial demonstrates how to create a true color mapped image by binning and mapping two adjacent level-2 files (SFREFL) of the same orbit.  Tools used are: l2bin, l3mapgen & RGB Image Tool.
@@ -11,9 +15,32 @@ _Sometimes a desired 'scene' will span two adjacent level-2 files in the same or
 <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Sometimes a desired 'scene' will span two adjacent level-2 files in the same orbit.   This SeaDAS tutorial demonstrates how to combine these into a single binned and mapped scene for the specific purposes of making a True Color image.
 
 
-<img width="282" height="332" alt="L2_file1" src="https://github.com/user-attachments/assets/55a2657f-832b-465d-98a4-dab8ee9f1263" />
-<img width="270" height="334" alt="L2_file2" src="https://github.com/user-attachments/assets/32ae8346-298f-44cb-9bc7-19aca3835e0c" />
+<p align="center">
+<img width="590" height="346" alt="TC_L2_small" src="https://github.com/user-attachments/assets/95a2efdd-a867-4382-915b-2ea25ef80e52" />
+</p>
+
+<p align="center">
+$${\color{black}Level-2 \space Files \space spanning \space Black \space Sea}$$
+
+Level-2 Files
+</p>
+
+&nbsp;
+
+
+<p align="center">
 <img width="415" height="352" alt="TC_small3" src="https://github.com/user-attachments/assets/c9df9446-fa0d-4f3a-95d7-19b98a240c37" />
+</p>
+
+$${\color{black}RGB \space Image \space Tool \space GUI}$$
+
+&nbsp;
+
+
+
+
+
+
 
 
 
