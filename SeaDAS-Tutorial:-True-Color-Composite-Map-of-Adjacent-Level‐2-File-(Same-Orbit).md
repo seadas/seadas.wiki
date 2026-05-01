@@ -36,6 +36,27 @@
 
 
 
+ <p align="center">
+<img width="584" height="512" alt="TC_Platecarre_Image" src="https://github.com/user-attachments/assets/ddb33c8a-d76f-412a-a936-ac4cca667376" />
+</p>
+
+$${\color{black}Mapped \space Image: \space Platecarree \space Projection}$$
+
+&nbsp;
+
+
+
+<p align="center">
+<img width="483" height="598" alt="TC_Lambert_Image" src="https://github.com/user-attachments/assets/d4158bf9-bea2-46ac-95be-a6943f8ae91a" />
+</p>
+
+$${\color{black}Mapped \space Image: \space Lambert \space Equal \space Area \space Projection}$$
+
+&nbsp;
+
+
+
+
 
 <p align="center">
 <img width="415" height="352" alt="TC_small3" src="https://github.com/user-attachments/assets/c9df9446-fa0d-4f3a-95d7-19b98a240c37" />
