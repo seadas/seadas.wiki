@@ -69,7 +69,7 @@
 <img width="607" height="470" alt="RGB_Window" src="https://github.com/user-attachments/assets/9676ecda-a7d3-4b50-992b-271e1a8045a2" />
 </p>
 
-$${\color{black}Earthdata \space Cloud \space Preferences \space GUI: \space include \space 'User \space Regions' \space selector}$$
+$${\color{black}RGB \space Image \space Tool \space GUI}$$
 
 &nbsp;
 
@@ -77,9 +77,11 @@ $${\color{black}Earthdata \space Cloud \space Preferences \space GUI: \space inc
  
 
 <p align="center">
-<img width="483" height="598" alt="TC_Lambert_Image" src="https://github.com/user-attachments/assets/d4158bf9-bea2-46ac-95be-a6943f8ae91a" />
-</p>
+<img width="483" height="598" alt="TC_Lambert_Image" src="https://github.com/user-attachments/assets/d4158bf9-bea2-46ac-95be-a6943f8ae91a" /></p>
 
+$${\color{black}Mapped \space Image: \space Lambert \space Equal-Area \space Projection}$$
+
+&nbsp;
 
 
 ### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 3B . Create Lambert Equal Area Map of Binned Files
