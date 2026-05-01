@@ -63,11 +63,22 @@
 
 * Click 'OK'
 
+
+
+<p align="center">
 <img width="607" height="470" alt="RGB_Window" src="https://github.com/user-attachments/assets/9676ecda-a7d3-4b50-992b-271e1a8045a2" />
+</p>
 
+$${\color{black}Earthdata \space Cloud \space Preferences \space GUI: \space include \space 'User \space Regions' \space selector}$$
 
+&nbsp;
+
+* Image is created:
  
 
+<p align="center">
+<img width="483" height="598" alt="TC_Lambert_Image" src="https://github.com/user-attachments/assets/d4158bf9-bea2-46ac-95be-a6943f8ae91a" />
+</p>
 
 
 
