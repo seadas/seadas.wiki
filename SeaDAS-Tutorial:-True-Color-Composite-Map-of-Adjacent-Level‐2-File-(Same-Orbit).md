@@ -86,8 +86,8 @@
 ### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 0. Acquire Level-2 Files
 
 * The level-2 files used in this example are available here:
-    * [PACE_OCI.20250625T095156.L2.SFREFL.V3_1.nc](https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250625T095156.L2.SFREFL.V3_1.nc)
-    * [PACE_OCI.20250625T095656.L2.SFREFL.V3_1.nc](https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250625T095656.L2.SFREFL.V3_1.nc)
+    * [Download: PACE_OCI.20250625T095156.L2.SFREFL.V3_1.nc](https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250625T095156.L2.SFREFL.V3_1.nc)
+    * [Download: PACE_OCI.20250625T095656.L2.SFREFL.V3_1.nc](https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250625T095656.L2.SFREFL.V3_1.nc)
 
 
 
