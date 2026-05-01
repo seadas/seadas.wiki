@@ -1,6 +1,6 @@
 
 <p align="center">
-<i> "Sometimes a desired 'scene' will span two adjacent level-2 files in the same orbit." </i>
+<i> "Sometimes a desired 'scene' spans <br>two adjacent level-2 files of the same orbit." </i>
 </p>
 
 
