@@ -81,7 +81,7 @@ $${\color{black}RGB \space Image \space Tool \space GUI}$$
 <p align="center">
 <img width="483" height="598" alt="TC_Lambert_Image" src="https://github.com/user-attachments/assets/d4158bf9-bea2-46ac-95be-a6943f8ae91a" /></p>
 
-$${\color{black}Mapped \space Image: \space Lambert \space Equal-Area \space Projection}$$
+$${\color{black}Mapped \space Image: \space Lambert \space Equal \space Area \space Projection}$$
 
 &nbsp;
 
