@@ -57,12 +57,16 @@
 * Load mapped file into SeaDAS: <img width="34" height="24" alt="File_Tool_Icon" src="https://github.com/user-attachments/assets/83299456-0174-473e-b495-35b8a2c3b6d3" />
 
 * Open True Color Tool: <img width="34" height="25" alt="RGB_Tool_Icon" src="https://github.com/user-attachments/assets/074a4a31-19fe-4bd1-ac6a-42f5dd3e1ef0" />
- 
-* Select rgb profile: `OCI_TC_BRS_620_555_465.rgb` 
 
 
+* Select '**Profile**': `OCI_TC_BRS_620_555_465.rgb` 
+
+* Click 'OK'
 
 <img width="607" height="470" alt="RGB_Window" src="https://github.com/user-attachments/assets/9676ecda-a7d3-4b50-992b-271e1a8045a2" />
+
+
+ 
 
 
 
