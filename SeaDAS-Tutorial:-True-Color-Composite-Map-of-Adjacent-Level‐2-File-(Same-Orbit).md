@@ -160,7 +160,7 @@ $${\color{black}RGB \space Image \space Tool \space GUI}$$
 * Click: `OK`
 
 
-* Image is created (see [Figure 2](#Figure_2)):
+* Image is created (_see [Figure 2](#Figure_2)_):
 
 
 
@@ -192,7 +192,7 @@ $${\color{black}RGB \space Image \space Tool \space GUI}$$
 
 * Follow same instructions as in Step 4, but now using the mapped file created in Step 5:  `PACE_OCI.2025062520250625.L3m.TC_BRS_1km.laea.nc`
 
-* Image is created (see [Figure 3](#Figure_3)):
+* Image is created (_see [Figure 3](#Figure_3)_):
 
 
 
