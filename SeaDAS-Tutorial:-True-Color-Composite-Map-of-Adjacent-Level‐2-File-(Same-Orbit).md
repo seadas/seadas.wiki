@@ -128,7 +128,7 @@
 
 
 
-### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 4 . Display True Color Image
+### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 4 . Create True Color Image
 
 * Load mapped file into SeaDAS: <img width="34" height="24" alt="File_Tool_Icon" src="https://github.com/user-attachments/assets/83299456-0174-473e-b495-35b8a2c3b6d3" />
 
@@ -151,7 +151,9 @@ $${\color{black}RGB \space Image \space Tool \space GUI}$$
 * Click: `OK`
 
 
-* Image is created:
+* Image is created (_see Figure 2_):
+
+
  <p align="center">
 <img width="584" height="512" alt="TC_Platecarre_Image" src="https://github.com/user-attachments/assets/ddb33c8a-d76f-412a-a936-ac4cca667376" />
 </p>
