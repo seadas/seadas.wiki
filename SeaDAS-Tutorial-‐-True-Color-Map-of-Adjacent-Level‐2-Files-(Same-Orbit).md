@@ -23,7 +23,7 @@
 
 <p align="center">
 <img width="415" height="352" alt="TC_small3" src="https://github.com/user-attachments/assets/c9df9446-fa0d-4f3a-95d7-19b98a240c37" />
-<br><i> Figure 1: True Color mapped image (composite of the above level-2 files) </i>
+<br><i> Figure 1: True Color composite mapped image: default 'Platecarree' projection   </i>
 </p>
 
 
@@ -45,7 +45,7 @@
 
 <p align="center">
 <img width="358" height="415" alt="Lambert_small" src="https://github.com/user-attachments/assets/4166aa83-e1dd-4442-ac8e-47daa65bab2a" />
-<br><i> Figure 3: True Color mapped image (composite of the above level-2 files): 'Lambert Equal Area' projection </i>
+<br><i> Figure 3: True Color composite mapped image: 'Lambert Equal Area' projection </i>
 </p>
 
 
