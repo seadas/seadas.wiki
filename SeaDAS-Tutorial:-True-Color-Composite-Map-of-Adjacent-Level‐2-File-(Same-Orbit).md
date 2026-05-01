@@ -79,7 +79,7 @@
 
 ## Demo
 
-Instructions are intentionally brief.  See [Commentary & Notes](#Commentary_Notes) for any expanded discussion. 
+> Instructions are intentionally brief.  See [Commentary & Notes](#Commentary_Notes) for any expanded discussion. 
 
 ### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 0. Acquire Level-2 Files
 
