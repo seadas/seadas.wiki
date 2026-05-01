@@ -14,9 +14,9 @@
 
 
 ### Goals:
-* _**Sources/Inputs**_: Two level-2 'SFREFL' files. (_see Figure 1_)
-* _**Create**_: Composite mapped image with default 'Platecarree' projection. (_see Figure 2_)
-* _**Create**_: Composite mapped image with 'Lambert Equal Area' projection. (_see Figure 3_)
+* _**Sources/Inputs**_: Two level-2 'SFREFL' files. (_see [Figure 1](#Figure_1)_)
+* _**Create**_: Composite mapped image with default 'Platecarree' projection. (_see [Figure 2](#Figure_2)_)
+* _**Create**_: Composite mapped image with 'Lambert Equal Area' projection. (_see [Figure 3](#Figure_3)_)
 
 
 
@@ -25,7 +25,7 @@
 
 
 
-
+<a name="Figure_1"></a>
 <p align="center">
 <img width="590" height="346" alt="TC_L2_small" src="https://github.com/user-attachments/assets/95a2efdd-a867-4382-915b-2ea25ef80e52" />
 <br><i> Figure 1: True Color images of two level-2 files spanning the Black Sea </i>
@@ -42,6 +42,7 @@
 
 
 
+<a name="Figure_2"></a>
 <p align="center">
 <img width="415" height="352" alt="TC_small3" src="https://github.com/user-attachments/assets/c9df9446-fa0d-4f3a-95d7-19b98a240c37" />
 <br><i> Figure 2: True Color composite mapped image: default 'Platecarree' projection   </i>
@@ -50,6 +51,7 @@
 
 &nbsp;
 
+<a name="Figure_3"></a>
 <p align="center">
 <img width="358" height="415" alt="Lambert_small" src="https://github.com/user-attachments/assets/4166aa83-e1dd-4442-ac8e-47daa65bab2a" />
 <br><i> Figure 3: True Color composite mapped image: 'Lambert Equal Area' projection </i>
@@ -158,7 +160,7 @@ $${\color{black}RGB \space Image \space Tool \space GUI}$$
 * Click: `OK`
 
 
-* Image is created (_see Figure 2_):
+* Image is created (see [Figure 2](#Figure_2)):
 
 
 
@@ -190,7 +192,7 @@ $${\color{black}RGB \space Image \space Tool \space GUI}$$
 
 * Follow same instructions as in Step 4, but now using the mapped file created in Step 5:  `PACE_OCI.2025062520250625.L3m.TC_BRS_1km.laea.nc`
 
-
+* Image is created (see [Figure 3](#Figure_3)):
 
 
 
