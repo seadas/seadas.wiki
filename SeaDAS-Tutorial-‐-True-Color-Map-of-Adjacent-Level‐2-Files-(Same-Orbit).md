@@ -1,6 +1,6 @@
 
 <p align="center">
-<i> "Sometimes a desired 'scene' is split across <br>multiple level-2 files of the same orbit" </i>
+<i> "Sometimes a desired scene is split across <br>multiple level-2 files of the same orbit" </i>
 </p>
 
 
