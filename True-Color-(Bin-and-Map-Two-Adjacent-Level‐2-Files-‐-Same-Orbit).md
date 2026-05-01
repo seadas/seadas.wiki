@@ -5,6 +5,55 @@ _Sometimes a desired 'scene' will span two adjacent level-2 files in the same or
 <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> This SeaDAS tutorial demonstrates how to create a true color composite mapped image which combines two adjacent level-2 files of the same orbit.  Tools used are: l2bin, l3mapgen & RGB Image Tool.
 
 
+
+
+<p align="center">
+<img width="415" height="352" alt="TC_small3" src="https://github.com/user-attachments/assets/c9df9446-fa0d-4f3a-95d7-19b98a240c37" />
+<br><i> Figure 1: True Color mapped image (composite of the above level-2 files) </i>
+</p>
+
+
+&nbsp;
+
+
+
+
+* Goals:
+    * Create composite mapped image with default 'Platecarree' projection (see Figure 1)
+    * The source input is two level-2 SFREFL files (see Figure 2)
+    * Bonus: create composite mapped image with 'Lambert Equal Area' projection (see Figure 3)
+
+
+
+
+<p align="center">
+<img width="590" height="346" alt="TC_L2_small" src="https://github.com/user-attachments/assets/95a2efdd-a867-4382-915b-2ea25ef80e52" />
+<br><i> Figure 2: True Color images of two level-2 files spanning the Black Sea </i>
+</p>
+
+
+&nbsp;
+
+
+<p align="center">
+<img width="358" height="415" alt="Lambert_small" src="https://github.com/user-attachments/assets/4166aa83-e1dd-4442-ac8e-47daa65bab2a" />
+<br><i> Figure 3: True Color mapped image (composite of the above level-2 files): 'Lambert Equal Area' projection </i>
+</p>
+
+
+&nbsp;
+
+
+
+
+
+
+
+
+
+
+
+
 * Goals:
     * Start with two level-2 SFREFL files (see Figure 1)
     * Create mapped image with default 'Platecarree' projection (see Figure 2)
@@ -40,9 +89,6 @@ _Sometimes a desired 'scene' will span two adjacent level-2 files in the same or
 
 
 &nbsp;
-
-
-
 
 
 
