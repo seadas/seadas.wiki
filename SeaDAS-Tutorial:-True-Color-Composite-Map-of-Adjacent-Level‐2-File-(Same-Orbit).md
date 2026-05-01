@@ -8,26 +8,18 @@
 <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> This SeaDAS tutorial demonstrates how to create a true color composite mapped image which aggregates two adjacent level-2 files of the same orbit.  
 
 ### Tools:
-* Science Processors: `l2bin, l3mapgen`
-* General Tools: `RGB Image Tool`
+* **_Science Processors_**: `l2bin, l3mapgen`
+* **_General Tools_**: `RGB Image Tool`
 
 
 
 ### Goals:
-* _Sources/Inputs_: Two level-2 'SFREFL' files. (_see Figure 2_)
-* _Create_: Composite mapped image with default 'Platecarree' projection. (_see Figure 1_)
-* _Create_: Composite mapped image with 'Lambert Equal Area' projection. (_see Figure 3_)
+* _**Sources/Inputs**_: Two level-2 'SFREFL' files. (_see Figure 1_)
+* _**Create**_: Composite mapped image with default 'Platecarree' projection. (_see Figure 2_)
+* _**Create**_: Composite mapped image with 'Lambert Equal Area' projection. (_see Figure 3_)
 
 
 
-
-<p align="center">
-<img width="415" height="352" alt="TC_small3" src="https://github.com/user-attachments/assets/c9df9446-fa0d-4f3a-95d7-19b98a240c37" />
-<br><i> Figure 1: True Color composite mapped image: default 'Platecarree' projection   </i>
-</p>
-
-
-&nbsp;
 
 
 
@@ -36,12 +28,22 @@
 
 <p align="center">
 <img width="590" height="346" alt="TC_L2_small" src="https://github.com/user-attachments/assets/95a2efdd-a867-4382-915b-2ea25ef80e52" />
-<br><i> Figure 2: True Color images of two level-2 files spanning the Black Sea </i>
+<br><i> Figure 1: True Color images of two level-2 files spanning the Black Sea </i>
 </p>
 
 
 &nbsp;
 
+
+
+
+<p align="center">
+<img width="415" height="352" alt="TC_small3" src="https://github.com/user-attachments/assets/c9df9446-fa0d-4f3a-95d7-19b98a240c37" />
+<br><i> Figure 2: True Color composite mapped image: default 'Platecarree' projection   </i>
+</p>
+
+
+&nbsp;
 
 <p align="center">
 <img width="358" height="415" alt="Lambert_small" src="https://github.com/user-attachments/assets/4166aa83-e1dd-4442-ac8e-47daa65bab2a" />
