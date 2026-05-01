@@ -8,8 +8,8 @@
 <img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> This SeaDAS tutorial demonstrates how to create a true color composite mapped image which combines two adjacent level-2 files of the same orbit.  
 
 ### Tools:
-* Science Processors: `l2bin, l3mapgen`.
-* General Tools: `RGB Image Tool`.
+* Science Processors: `l2bin, l3mapgen`
+* General Tools: `RGB Image Tool`
 
 
 
