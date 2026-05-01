@@ -59,10 +59,6 @@
 * Open True Color Tool: <img width="34" height="25" alt="RGB_Tool_Icon" src="https://github.com/user-attachments/assets/074a4a31-19fe-4bd1-ac6a-42f5dd3e1ef0" />
 
 
-* Select '**Profile**': `OCI_TC_BRS_620_555_465.rgb` 
-
-* Click 'OK'
-
 
 
 <p align="center">
@@ -72,6 +68,12 @@
 $${\color{black}RGB \space Image \space Tool \space GUI}$$
 
 &nbsp;
+
+
+* Select '**Profile**': `OCI_TC_BRS_620_555_465.rgb` 
+
+* Click 'OK'
+
 
 * Image is created:
  
