@@ -36,9 +36,13 @@
 
 
 
+
+
+
+
 <a name="Figure_2"></a>
 <p align="center">
-<img width="415" height="352" alt="TC_small3" src="https://github.com/user-attachments/assets/c9df9446-fa0d-4f3a-95d7-19b98a240c37" />
+<img width="474" height="412" alt="Platecarree" src="https://github.com/user-attachments/assets/c9501f95-3780-4261-af7a-08e1bcd66c0c" />
 <br><i> Figure 2: True Color composite mapped image: default 'Platecarree' projection   </i>
 </p>
 
@@ -47,7 +51,7 @@
 
 <a name="Figure_3"></a>
 <p align="center">
-<img width="358" height="415" alt="Lambert_small" src="https://github.com/user-attachments/assets/4166aa83-e1dd-4442-ac8e-47daa65bab2a" />
+<img width="436" height="545" alt="Lambert" src="https://github.com/user-attachments/assets/6331b1fb-bff3-499b-8818-6c4886f0a757" />
 <br><i> Figure 3: True Color composite mapped image: 'Lambert Equal Area' projection </i>
 </p>
 
