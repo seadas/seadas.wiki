@@ -103,21 +103,39 @@
 
 
 
+### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 2. Bin the Level-2 Files
 
 
-### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 2 . Bin the Level-2 Files
+* _**In the GUI:**_
 
-* Create par file: `l2bin.par` (_* must be a plain-text file_)
+    * Select ifile: `[FILE_DIRECTORY_PATH]/level2_files.txt`
+    * Refine ofile (if desired): `[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc`
+    * Select suite: `TC_BRS`
+    * Select prodtype: `regional`
+    * Select resolution: `1km`
+    * Click: `Run`
 
-        ifile=[FILE_DIRECTORY_PATH]/level2_files.txt
-        ofile=[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
-        suite=TC_BRS
-        prodtype=regional
-        resolution=1
 
-* Run the processor: **l2bin**
 
-        l2bin par=l2bin.par
+* _**or At the Command-Line:**_
+
+    * Create par file: `l2bin.par` (_* must be a plain-text file_)
+
+
+            ifile=[FILE_DIRECTORY_PATH]/level2_files.txt
+            ofile=[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
+            suite=TC_BRS
+            prodtype=regional
+            resolution=1
+
+    * Run the processor: **l2bin**
+
+            l2bin par=l2bin.par
+
+
+
+
+
 
 
 
