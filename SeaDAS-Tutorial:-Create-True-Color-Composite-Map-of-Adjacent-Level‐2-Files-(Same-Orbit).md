@@ -70,12 +70,6 @@
 
 
 
-> [!NOTE]
-> This tutorial is based on `SeaDAS 11.0.0`.  
-
-
-
-
 
 ## Demo
 
@@ -227,6 +221,16 @@ $${\color{black}RGB \space Image \space Tool \space GUI}$$
 
 
 <a name="Commentary_Notes"></a>
+
+
+
+> [!NOTE]
+> This tutorial is based on `SeaDAS 11.0.0`.  
+
+
+
+
+
 ## Commentary & Notes
 
 > [!WARNING]
