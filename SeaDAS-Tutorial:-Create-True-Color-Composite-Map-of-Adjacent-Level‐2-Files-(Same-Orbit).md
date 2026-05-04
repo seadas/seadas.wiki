@@ -16,7 +16,7 @@
 
 
 
-## Objectives
+* ### Objectives
 
     * _**Sources/Inputs**_: Two level-2 '**SFREFL**' suite files. (_see [Figure 1](#Figure_1)_)
     * _**Create**_: Composite mapped image with default '**Platecarree**' projection. (_see [Figure 2](#Figure_2)_)
