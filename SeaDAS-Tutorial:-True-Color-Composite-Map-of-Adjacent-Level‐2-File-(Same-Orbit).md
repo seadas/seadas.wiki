@@ -14,7 +14,7 @@
 
 
 ### Goals:
-* _**Sources/Inputs**_: Two level-2 'SFREFL' files. (_see [Figure 1](#Figure_1)_)
+* _**Sources/Inputs**_: Two level-2 '**SFREFL**' suite files. (_see [Figure 1](#Figure_1)_)
 * _**Create**_: Composite mapped image with default '**Platecarree**' projection. (_see [Figure 2](#Figure_2)_)
 * _**Create**_: Composite mapped image with '**Lambert Equal Area**' projection. (_see [Figure 3](#Figure_3)_)
 
@@ -137,7 +137,7 @@
 
 
 
-### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 3 . Map the Binned Files
+### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 3 . Map the Binned Files using default 'Platecarree' Projection
 
 
 * _**In the GUI:**_
@@ -198,7 +198,7 @@ $${\color{black}RGB \space Image \space Tool \space GUI}$$
 
 
 
-### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 5 . Create Lambert Equal Area Map of Binned Files
+### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 5 . Map the Binned Files using 'Lambert Equal Area' Projection
 
 * Create par file: `l3mapgen_laea.par` (_* must be a plain-text file_)
 
