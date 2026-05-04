@@ -137,7 +137,7 @@
 
 
 
-### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 3 . Map the Binned Files: (using Default 'Platecarree' Projection)
+### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 3 . Map the Binned Files: (Default 'Platecarree' Projection)
 
 
 * _**In the GUI:**_
@@ -198,7 +198,7 @@ $${\color{black}RGB \space Image \space Tool \space GUI}$$
 
 
 
-### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 5 . Map the Binned Files: (using 'Lambert Equal Area' Projection)
+### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 5 . Map the Binned Files: (Lambert Equal Area' Projection)
 
 * Create par file: `l3mapgen_laea.par` (_* must be a plain-text file_)
 
