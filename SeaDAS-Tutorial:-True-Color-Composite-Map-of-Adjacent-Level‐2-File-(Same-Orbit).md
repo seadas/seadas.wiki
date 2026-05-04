@@ -141,16 +141,29 @@
 
 ### <img width="16" height="16" alt="*" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> Step 3 . Map the Binned Files
 
-* Create par file: `l3mapgen.par` (_* must be a plain-text file_)
 
-        ifile=[FILE_DIRECTORY]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
-        ofile=[FILE_DIRECTORY]/PACE_OCI.2025062520250625.L3m.TC_BRS_1km.nc
-        resolution=1km
-        projection=platecarree
+* _**In the GUI:**_
 
-* Run the processor: **l3mapgen** 
+    * Select '**ifile**': `[FILE_DIRECTORY]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc`
+    * Refine '**ofile**' (if desired): `[FILE_DIRECTORY]/PACE_OCI.2025062520250625.L3m.TC_BRS_1km.nc`
+    * Select '**projection**': `platecarree`
+    * Select '**resolution**': `1km`
+    * Click '**Run**'
 
-        l3mapgen par=l3mapgen.par
+
+
+* _**or At the Command-Line:**_
+
+    * Create par file: `l3mapgen.par` (_* must be a plain-text file_)
+
+            ifile=[FILE_DIRECTORY]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
+            ofile=[FILE_DIRECTORY]/PACE_OCI.2025062520250625.L3m.TC_BRS_1km.nc
+            resolution=1km
+            projection=platecarree
+
+    * Run the processor: **l3mapgen** 
+
+            l3mapgen par=l3mapgen.par
 
 
 
