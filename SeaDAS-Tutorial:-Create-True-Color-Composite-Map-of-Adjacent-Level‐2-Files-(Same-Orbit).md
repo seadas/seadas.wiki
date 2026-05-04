@@ -224,14 +224,17 @@ $${\color{black}RGB \space Image \space Tool \space GUI}$$
 
 
 
-> [!NOTE]
-> This tutorial is based on `SeaDAS 11.0.0`.  
-
 
 
 
 
 ## Commentary & Notes
+
+> [!NOTE]
+> This tutorial is based on `SeaDAS 11.0.0`.  
+
+
+
 
 > [!WARNING]
 > * Each level-2 file name must include the full directory path to the file.  (If you are running from command-line in the same directory then full path is not needed)
