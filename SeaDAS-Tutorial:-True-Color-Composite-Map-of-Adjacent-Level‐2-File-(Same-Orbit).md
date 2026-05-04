@@ -108,12 +108,12 @@
 
 * _**In the GUI:**_
 
-    * Select ifile: `[FILE_DIRECTORY_PATH]/level2_files.txt`
-    * Refine ofile (if desired): `[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc`
-    * Select suite: `TC_BRS`
-    * Select prodtype: `regional`
-    * Select resolution: `1km`
-    * Click: `Run`
+    * Select '**ifile**': `[FILE_DIRECTORY]/level2_files.txt`
+    * Refine '**ofile**' (if desired): `[FILE_DIRECTORY]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc`
+    * Select '**suite**': `TC_BRS`
+    * Select '**prodtype**': `regional`
+    * Select '**resolution**': `1`
+    * Click '**Run**'
 
 
 
