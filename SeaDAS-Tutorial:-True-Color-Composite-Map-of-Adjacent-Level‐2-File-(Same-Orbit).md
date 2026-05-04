@@ -19,15 +19,9 @@
 * _**Create**_: Composite mapped image with 'Lambert Equal Area' projection. (_see [Figure 3](#Figure_3)_)
 
 
-
-
-
-
-
-
 <a name="Figure_1"></a>
 <p align="center">
-<img width="590" height="346" alt="TC_L2_small" src="https://github.com/user-attachments/assets/95a2efdd-a867-4382-915b-2ea25ef80e52" />
+<img width="490" height="285" alt="L2files" src="https://github.com/user-attachments/assets/70f460d1-d61f-4ce7-9e92-b6a1ca72d4e6" />
 <br><i> Figure 1: True Color images of two level-2 files spanning the Black Sea </i>
 </p>
 
