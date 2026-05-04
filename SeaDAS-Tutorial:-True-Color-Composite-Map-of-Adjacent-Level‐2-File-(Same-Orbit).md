@@ -97,8 +97,8 @@
 
 * Create input file: `level2_files.txt` (_* must be a plain-text file_)
 
-        [FILE_DIRECTORY_PATH]/PACE_OCI.20250625T095156.L2.SFREFL.V3_1.nc
-        [FILE_DIRECTORY_PATH]/PACE_OCI.20250625T095656.L2.SFREFL.V3_1.nc
+        [FILE_DIRECTORY]/PACE_OCI.20250625T095156.L2.SFREFL.V3_1.nc
+        [FILE_DIRECTORY]/PACE_OCI.20250625T095656.L2.SFREFL.V3_1.nc
 
 
 
@@ -122,8 +122,8 @@
     * Create par file: `l2bin.par` (_* must be a plain-text file_)
 
 
-            ifile=[FILE_DIRECTORY_PATH]/level2_files.txt
-            ofile=[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
+            ifile=[FILE_DIRECTORY]/level2_files.txt
+            ofile=[FILE_DIRECTORY]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
             suite=TC_BRS
             prodtype=regional
             resolution=1
@@ -143,8 +143,8 @@
 
 * Create par file: `l3mapgen.par` (_* must be a plain-text file_)
 
-        ifile=[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
-        ofile=[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3m.TC_BRS_1km.nc
+        ifile=[FILE_DIRECTORY]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
+        ofile=[FILE_DIRECTORY]/PACE_OCI.2025062520250625.L3m.TC_BRS_1km.nc
         resolution=1km
         projection=platecarree
 
@@ -191,8 +191,8 @@ $${\color{black}RGB \space Image \space Tool \space GUI}$$
 
 * Create par file: `l3mapgen_laea.par` (_* must be a plain-text file_)
 
-        ifile=[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
-        ofile=[FILE_DIRECTORY_PATH]/PACE_OCI.2025062520250625.L3m.TC_BRS_1km.laea.nc
+        ifile=[FILE_DIRECTORY]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
+        ofile=[FILE_DIRECTORY]/PACE_OCI.2025062520250625.L3m.TC_BRS_1km.laea.nc
         resolution=1km
         projection=+proj=laea +lon_0=35.0 +lat_0=44.0
         north=67.0
