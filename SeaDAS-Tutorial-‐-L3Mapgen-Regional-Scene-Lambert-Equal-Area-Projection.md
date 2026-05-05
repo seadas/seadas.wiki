@@ -62,7 +62,7 @@
 
     * Open '**l3mapgen**' GUI: (Menu > SeaDAS-Toolbox > SeaDAS Processors > l3mapgen)
     * Select '**ifile**': `[FILE_DIRECTORY]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc`
-    * Refine '**ofile**' (if desired): `[FILE_DIRECTORY]/PACE_OCI.2025062520250625.L3m.TC_BRS_1km.laea.nc`
+    * Specify '**ofile**': `[FILE_DIRECTORY]/PACE_OCI.2025062520250625.L3m.TC_BRS_1km.laea.nc`
     * Specify '**projection**': `+proj=laea +lon_0=35.0 +lat_0=44.0`
     * Specify '**north**': `67.0`
     * Specify '**south**': `20.0`
