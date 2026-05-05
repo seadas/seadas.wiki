@@ -25,7 +25,7 @@
     * _**Sources/Inputs**_: Two level-2 '**SFREFL**' suite files. (_see [Figure 1](#Figure_1)_)
     * _**Create**_: Composite level-3 binned file
     * _**Subsequent Mapping Tutorials**_:
-        * SeaDAS Tutorial: [L3Mapgen Regional Scene Platecarre Projection](https://github.com/seadas/seadas/wiki/1.-New-%E2%80%90-SeaDAS-Tutorial-%E2%80%90-L3Mapgen-Regional-Scene-Lambert-Equal-Area-Projection) (_see [Figure 2](#Figure_2)_)
+        * SeaDAS Tutorial: [L3Mapgen Regional Scene Platecarre Projection](https://github.com/seadas/seadas/wiki/SeaDAS-Tutorial-002) (_see [Figure 2](#Figure_2)_)
         * SeaDAS Tutorial: [L3Mapgen Regional Scene Lambert Equal Area Projection](https://github.com/seadas/seadas/wiki/1.-New-%E2%80%90-SeaDAS-Tutorial-%E2%80%90-L3Mapgen-Regional-Scene-Lambert-Equal-Area-Projection) (_see [Figure 3](#Figure_3)_)
 
 
