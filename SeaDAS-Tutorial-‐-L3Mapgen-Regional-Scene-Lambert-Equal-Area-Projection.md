@@ -64,11 +64,11 @@
     * Select '**ifile**': `[FILE_DIRECTORY]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc`
     * Refine '**ofile**' (if desired): `[FILE_DIRECTORY]/PACE_OCI.2025062520250625.L3m.TC_BRS_1km.laea.nc`
     * Specify '**projection**': `+proj=laea +lon_0=35.0 +lat_0=44.0`
-    * Select '**resolution**': `1km`
     * Specify '**north**': `67.0`
     * Specify '**south**': `20.0`
     * Specify '**west**': `18.0`
     * Specify '**east**': `56.0`
+    * Select '**resolution**': `1km`
     * Click '**Run**'
 
 
@@ -79,12 +79,13 @@
 
             ifile=[FILE_DIRECTORY]/PACE_OCI.2025062520250625.L3b.TC_BRS_1km.nc
             ofile=[FILE_DIRECTORY]/PACE_OCI.2025062520250625.L3m.TC_BRS_1km.laea.nc
-            resolution=1km
             projection=+proj=laea +lon_0=35.0 +lat_0=44.0
             north=67.0
             south=20.0
             west=18.0
             east=56.0
+            resolution=1km
+
 
     * Run the processor: **l3mapgen** 
 
