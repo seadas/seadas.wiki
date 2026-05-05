@@ -1,5 +1,5 @@
 
-# SeaDAS Tutorial: L2Bin for True Color Composite of Adjacent Level‐2 Files (Same Orbit)
+## SeaDAS Tutorial:<br> L2Bin for True Color Composite of Adjacent Level‐2 Files (Same Orbit)
 
 <!--
 <p align="center">
