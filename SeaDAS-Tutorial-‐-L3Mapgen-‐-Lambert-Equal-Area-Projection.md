@@ -1,6 +1,6 @@
 
 
-<img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> This tutorial demonstrates how to create a true color composite mapped image which aggregates two adjacent level-2 files of the same orbit.  
+<img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" /> This tutorial demonstrates how to create a level-3 mapped regional scene image using a 'Lambert Equal Area' projection.  
 
 
 
@@ -14,7 +14,7 @@
 * ### Objectives
 
     * _**Sources/Inputs**_: Level-3 binned file
-    * _**Create**_: Composite mapped image with '**Lambert Equal Area**' projection. (_see [Figure 3](#Figure_3)_)
+    * _**Create**_: Level-3 mapped image using '**Lambert Equal Area**' projection. (_see [Figure 3](#Figure_3)_)
 
 
 
