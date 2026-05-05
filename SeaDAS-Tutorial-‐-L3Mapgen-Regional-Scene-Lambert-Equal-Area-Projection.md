@@ -14,14 +14,14 @@
 * ### Objectives
 
     * _**Sources/Inputs**_: Level-3 binned file
-    * _**Create**_: Level-3 mapped image using '**Lambert Equal Area**' projection. (_see [Figure 3](#Figure_3)_)
+    * _**Create**_: Level-3 mapped image using '**Lambert Equal Area**' projection. (_see [Figure 1](#Figure_1)_)
 
 
 
-<a name="Figure_3"></a>
+<a name="Figure_1"></a>
 <p align="center">
 <img width="436" height="545" alt="Lambert" src="https://github.com/user-attachments/assets/6331b1fb-bff3-499b-8818-6c4886f0a757" />
-<br><i> Figure 3: True Color composite mapped image: 'Lambert Equal Area' projection </i>
+<br><i> Figure 1: True Color mapped image: 'Lambert Equal Area' projection </i>
 </p>
 
 
