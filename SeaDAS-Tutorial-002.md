@@ -16,7 +16,7 @@
     * _**Sources/Inputs**_: Level-3 binned file
     * _**Create**_: Level-3 mapped image using '**Lambert Equal Area**' projection. (_see [Figure 1](#Figure_1)_)
     * _**Preceding Binning Tutorials**_:
-        * SeaDAS Tutorial: [L3Mapgen Regional Scene Platecarre Projection](https://github.com/seadas/seadas/wiki/SeaDAS-Tutorial-001)   
+        * SeaDAS Tutorial: [L3Mapgen Regional Scene Platecarre Projection](https://github.com/seadas/seadas/wiki/SeaDAS-Tutorial-1.0#Start)   
 
 
 
