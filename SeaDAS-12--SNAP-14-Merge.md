@@ -1,4 +1,3 @@
-
 This page illustrates the commands to execute when merging SeaDAS forward from the SNAP 12.x trunk fork to the SNAP 13.x trunk fork.  This page does not include details regarding resolving the merge conflicts.
 
 The statement "Resolve any conflicts" should not be taken lightly and should NOT only include addressing blatant merge failures but also an awareness of auto-merging.  Just because something is successfully auto-merged by git, doesn't mean that the logic has no conflicts.  In cases of auto-merging, the SNAP code should be looked at to assess what were the actual changes made between the SNAP revisions.
@@ -604,3 +603,8 @@ ________________________
 4. `git checkout SNAP-13.0.0-tag -b SEADAS-11.0.0-SNAP-13.0.0`
 5. `git merge SEADAS-11.0.0-SNAP-14.0.0-2026-06-24`
 > Resolve any conflicts.
+
+
+
+
+
