@@ -47,7 +47,8 @@ _________________________
 > snap-engine:SEADAS-band-group-angular-spectrum-14.0.0-2026-06-24 is a trimmed down version of snap-engine:SEADAS-band-group-14.0.0-2026-06-24
 0. `cd ${SEADAS-DEV}/snap-engine`
 1. `git checkout SEADAS-master-14.0.0-2026-06-24 -b SEADAS-band-group-angular-spectrum-14.0.0-2026-06-24`
-2. `git checkout SEADAS-band-group-14.0.0-2026-06-24 snap-core/src/main/java/org/esa/snap/core/util/StringUtils.java`
+2. `git merge SEADAS-band-group-angular-spectrum-13.0.0-2025-07-30-branded`
+3. `git checkout SEADAS-band-group-14.0.0-2026-06-24 snap-core/src/main/java/org/esa/snap/core/util/StringUtils.java`
 
 
 
