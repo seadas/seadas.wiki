@@ -47,7 +47,7 @@ _________________________
 > snap-engine:SEADAS-band-group-angular-spectrum-14.0.0-2026-06-24 is a trimmed down version of snap-engine:SEADAS-band-group-14.0.0-2026-06-24
 0. `cd ${SEADAS-DEV}/snap-engine`
 1. `git checkout SEADAS-master-14.0.0-2026-06-24 -b SEADAS-band-group-angular-spectrum-14.0.0-2026-06-24`
-2. `git merge SEADAS-band-group-angular-spectrum-13.0.0-2025-07-30-branded`
+2. `git merge SEADAS-band-group-angular-spectrum-13.0.0-2025-07-30`
 3. `git checkout SEADAS-band-group-14.0.0-2026-06-24 snap-core/src/main/java/org/esa/snap/core/util/StringUtils.java`
 
 
@@ -55,7 +55,7 @@ _________________________
 #### Create Branch (snap-engine) : SEADAS-branding-14.0.0-2026-06-24
 0. `cd ${SEADAS-DEV}/snap-engine`
 1. `git checkout SEADAS-master-14.0.0-2026-06-24 -b SEADAS-branding-14.0.0-2026-06-24`
-2. `git merge SEADAS-branding-13.0.0-2025-07-30`
+1. `git merge SEADAS-branding-13.0.0-2025-07-30`
 > Resolve any conflicts.
 
 
@@ -63,18 +63,17 @@ _________________________
 > Note* : this is a new branch so the previous SEADAS-map-gridlines-13.0.0-2025-07-30 does not actually exist, but its presence here serves as a template for future revisions.
 0. `cd ${SEADAS-DEV}/snap-engine`
 1. `git checkout SEADAS-master-14.0.0-2026-06-24 -b SEADAS-map-gridlines-14.0.0-2026-06-24`
-1. `git merge SEADAS-map-gridlines-13.0.0-2025-07-30` (* does not actually exist)
+1. `git merge SEADAS-map-gridlines-13.0.0-2025-07-30`
 > Resolve any conflicts.
 
 
 #### Create Branch (snap-engine) : SEADAS-layers-colors-zoom-14.0.0-2026-06-24 (*)
 > Note*: additionally contains SEADAS-map-gridlines-14.0.0-2026-06-24
 0. `cd ${SEADAS-DEV}/snap-engine`
-1. `git checkout SEADAS-master-14.0.0-2026-06-24 -b SEADAS-layers-colors-zoom-14.0.0-2026-06-24`
-1. `git merge SEADAS-layers-colors-zoom-13.0.0-2025-07-30`
+1. `git checkout SEADAS-map-gridlines-14.0.0-2026-06-24 -b SEADAS-layers-colors-zoom-14.0.0-2026-06-24-map-gridlines`
+1. `git merge SEADAS-layers-colors-zoom-13.0.0-2025-07-30-map-gridlines`. 
 > Resolve any conflicts.
-1. `git merge SEADAS-map-gridlines-14.0.0-2026-06-24`
-> Resolve any conflicts.
+
 
 
 #### Create Branch (snap-engine) : SEADAS-layers-colors-zoom-14.0.0-2026-06-24-branded (*)
@@ -85,11 +84,6 @@ _________________________
 > Resolve any conflicts.
 
 
-#### Create Branch (snap-engine) : SEADAS-layout-naming-14.0.0-2026-06-24
-0. `cd ${SEADAS-DEV}/snap-engine`
-1. `git checkout SEADAS-master-14.0.0-2026-06-24 -b SEADAS-layout-naming-14.0.0-2026-06-24`
-1. `git merge SEADAS-layout-naming-13.0.0-2025-07-30`
-> Resolve any conflicts.
 
 
 #### Create Branch (snap-engine) : SEADAS-mask-defaults-14.0.0-2026-06-24
@@ -163,11 +157,6 @@ _________________________
 > Resolve any conflicts.
 
 
-#### Merge Branch (snap-engine) : SEADAS-layout-naming-14.0.0-2026-06-24
-0. `cd ${SEADAS-DEV}/snap-engine`
-1. `git checkout SEADAS-11.0.0-SNAP-14.0.0-2026-06-24`
-1. `git merge SEADAS-layout-naming-14.0.0-2026-06-24`
-> Resolve any conflicts.
 
 
 #### Merge Branch (snap-engine) : SEADAS-mask-defaults-14.0.0-2026-06-24
