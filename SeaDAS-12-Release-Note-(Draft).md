@@ -52,7 +52,7 @@ These release notes depict the primary changes which have occurred since the pre
 ## Earthdata-Cloud Tools
 >Tools which use Earthdata cloud services.
 
-* OB_CLOUD Data Browser:
+* **OB_CLOUD Data Browser:**
   * Displays OB_CLOUD Subset Tool access button only for level-2 files.
   * Supports downloading the data file URL locations
   * Shows images for both NRT and refined data
@@ -60,8 +60,7 @@ These release notes depict the primary changes which have occurred since the pre
   * Supports search for HARP2 and SPEXone data
 
 
-
-* OB_CLOUD Subset Tool:
+* **OB_CLOUD Subset Tool:**
   * Supports search for HARP2 and SPEXone data
   * Supports variable subsetting of level-2 data
 
