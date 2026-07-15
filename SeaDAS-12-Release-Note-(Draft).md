@@ -53,28 +53,26 @@ These release notes depict the primary changes which have occurred since the pre
 >Tools which use Earthdata cloud services.
 
 * OB_CLOUD Data Browser:
-  * Added option to subset the retrieved file using the Spatial Subset Tool.
-  * Added "Regions" selector.  These are bounded rectangular regions whereas the previous SeaDAS 10.0.0 release had a "Locations" selector which only contained single point coordinates.
-  * Revised associated help page.
+  * Displays OB_CLOUD Subset Tool access button only for level-2 files.
+  * Supports downloading the data file URL locations
+  * Shows images for both NRT and refined data
+  * Improves configuration of data download directory
+  * Supports search for HARP2 and SPEXone data
 
 
-* OB_CLOUD Spatial Subset Tool:
-  * Subsetting is performed using the Earthdata Harmony L2SS service.
-  * Retrieves spatial subsets of Level-2 data directly from Earthdata Cloud, allowing users to download only the region of interest instead of full files.
-  * Variable-based subsetting allows selection of a single 2D variable (e.g., chlor_a) to reduce data volume. Current Harmony output does not include quality flags (e.g., l2_flags), which are required for proper data interpretation, and multi-dimensional variables (e.g., Rrs) are not supported. For quality-controlled analysis, use spatial subsetting, which preserves the full dataset.
-  * The tool is accessed through the OB_CLOUD Data Browser and supports region-based subsetting using bounded geographic selections. 
+
+* OB_CLOUD Subset Tool:
+  * Supports search for HARP2 and SPEXone data
+  * Supports variable subsetting of level-2 data
+
+
 
 
 ## File Readers
 >Modifications to the file readers.
 
 * **File/Sensor Support:** _Support includes features such as reading a file, adding band groupings, flipping scene data, etc._ 
-  * Bug Fix: now correctly displays flag-masks for PACE OCI CLDMASK suite L2 files.
-  * Bug Fix: CZCS L2 files now correctly supported, which avoids an east-west image flip.
-  * Bug Fix: L3m files that cross the dateline now correctly supported
-  * Bug Fix: HARP2 and SPEXONE L2 files with 4D bands now correctly supported
-  * Improvement: auto-sorting capabilities of the level-2 flag-masks have been added in the preferences.
-  * Improvement: several new PACE-related level-2 flag-masks have been added to the preferences.
+  * Bug Fix: decimal wavelengths now displayed for support data files
 
 
 
