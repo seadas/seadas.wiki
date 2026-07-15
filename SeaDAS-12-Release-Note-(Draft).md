@@ -78,51 +78,28 @@ These release notes depict the primary changes which have occurred since the pre
 ## General Tools
 >Modifications to the general tools.
 
-* **Angular View Tool:** 
-  * Adds preferences options to set the plot colors, plot symbols, plot connector line types based on wavelength groupings. 
-  * For SPEXONE L1C: added wavelength groupings for products (i, q, u, aolp and dolp) at 385 nm, 443nm, 548nm, 668nm and 748nm.
-  * For SPEXONE L2: added wavelength groupings for products (Rrs1 and Rrs2) at 443nm, 548nm, 668nm and 748nm.  
-
-* **Angular View Animation Tool:** 
-  * For SPEXONE L1C: added wavelength groupings for products (i, q, u, aolp and dolp) at 385 nm, 443nm, 548nm, 668nm and 748nm. 
-  * For SPEXONE L2: added wavelength groupings for products (Rrs1 and Rrs2) at 443nm, 548nm, 668nm and 748nm. 
-
-* **Help:**
-  * Fixed broken web links due to SeaDAS web page migration to Earthdata web.
-
-* **Map Gridlines Tool:** 
-  * Revised to better support images which cross the dateline.
-  * Revised to better support global images.
-  * Optimized system performance for large file cylindrical projections.
-  * Added edge tolerance extrapolation feature be support including scene edge labels.
-
-* **Mosaic Tool:** 
-  * Bug Fix - now displays the world map (this feature broke in SeaDAS 10 due to issues with a Java upgrade).
-
-* **RGB Image Tool:** 
-  * Added configuration for PACE OCI which supports latest RGB wavelength selection of TC_BRS suite (620nm, 555nm, 465nm)
-
-* **World Map Tool:** 
-  * Bug Fix - now displays the world map (this feature broke in SeaDAS 10 due to issues with a Java upgrade).
-
-* **GPT:**
-  * Bug Fix - GPT is now fully functional across all supported platforms (Windows, macOS, and Linux).
-
+None
 
 ## Science Processors
 > Modifications to the GUI support of the SeaDAS science processors (OCSSW)
 
-
-* **Extractors GUI:**
-  * Added Preferences GUI for setting ofile naming convention and for setting geographic boundaries.
-  * Bug Fix: fixed issue where output file name was not auto-populated for certain extractors.
-
-* **L2extract (CZCS) GUI:**
-  * TBD
+Fixes bug where L2Bin GUI and L3Mapgen GUI were displaying duplicates of many suites.
+ 
+Adds ofile field to L3Bindump GUI.
 
 
-* **General Issue (Mac Only):**
-  * Bug fix: science processors now run when launching SeaDAS via mouse-click on the application icon.  Bug was first observed in tag V2025.2.  Using tag 2026.0 or later fixes bug and is recommended.
+* **L2Bin GUI:**
+  * Bug Fix: fixes bad preference default value
+  * Bug Fix: fixes issues where duplicate entries were being displayed in the suite selector
+
+
+* **L3Mapgen GUI:**
+  * Bug Fix: fixes issues where duplicate entries were being displayed in the suite selector
+
+
+* **L3Bindump GUI:**
+  * Adds output file 'ofile' field (and autofills it based on input file).
+
 
 
 
@@ -165,13 +142,14 @@ These release notes depict the primary changes which have occurred since the pre
 To get started see: [SeaDAS Download, Installation, and Run Instructions](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-10-Download,-Installation-and-Run-Instructions)
 
 ## SeaDAS General Overview
-SeaDAS 11.0.0 is an open-source comprehensive software package for the processing, display, analysis, and quality control of remote-sensing Earth data. SeaDAS serves as the official distribution point of the NASA OBPG Science Software. The science processing component of SeaDAS applies the OBPG algorithms to satellite data in order to characterize and calibrate the data and generate science quality OBPG products. 
+SeaDAS 12.0.0 is an open-source comprehensive software package for the processing, display, analysis, and quality control of remote-sensing Earth data. SeaDAS serves as the official distribution point of the NASA OBPG Science Software. The science processing component of SeaDAS applies the OBPG algorithms to satellite data in order to characterize and calibrate the data and generate science quality OBPG products. 
 
-The SeaDAS 11 platform (an extension of the ESA SNAP platform) serves as an application platform to the NASA SeaDAS Toolbox and the ESA Optical Toolbox. The core elements of NASA SeaDAS science processing (both command line and GUI-based) are contained within the SeaDAS ToolBox. The NASA satellite mission data file readers and the ESA processors for the Sentinel-3 missions are contained within the Optical Toolbox.
+The SeaDAS 12 platform (an extension of the ESA SNAP platform) serves as an application platform to the NASA SeaDAS Toolbox and the ESA Optical Toolbox. The core elements of NASA SeaDAS science processing (both command line and GUI-based) are contained within the SeaDAS ToolBox. The NASA satellite mission data file readers and the ESA processors for the Sentinel-3 missions are contained within the Optical Toolbox.
 
 
 ## SeaDAS Legacy Software Overview
-* SeaDAS 10 series integrated the ESA SNAP 12 software .
+* SeaDAS 11 series integrated the ESA SNAP 13 software.
+* SeaDAS 10 series integrated the ESA SNAP 12 software.
 * SeaDAS 9 series continued an integration with the ESA SNAP software (used JAVA 11)
 * SeaDAS 8 series began an integration with the ESA SNAP software (used JAVA 8)
 * SeaDAS 7 series contained the NASA OBPG processors and the GUI is a variant of the BEAM software. This series culminated in version 7.5.3 and will no longer be revised. It won't use the latest NASA processors.
