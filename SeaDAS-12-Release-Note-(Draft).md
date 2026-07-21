@@ -53,10 +53,12 @@ These release notes depict the primary changes which have occurred since the pre
 >Tools which use Earthdata cloud services.
 
 * **OB_CLOUD Data Browser:**
-  * Displays OB_CLOUD Subset Tool access button only for level-2 files.
+  * Supports search based on filename string matchup
+  * Supports searching for multiple products in single search
   * Supports downloading the data file URL locations
   * Shows images for both NRT and refined data
   * Improves configuration of data download directory
+  * Displays OB_CLOUD Subset Tool access button only for level-2 files.
   * Supports search for HARP2 and SPEXone data
 
 
@@ -77,6 +79,9 @@ These release notes depict the primary changes which have occurred since the pre
 
 ## General Tools
 >Modifications to the general tools.
+
+  * Bug Fix: fixes display issue where highly zoomed-in images were not precisely aligning the data image of the pixel with the pixel borders.
+
 
 None
 
