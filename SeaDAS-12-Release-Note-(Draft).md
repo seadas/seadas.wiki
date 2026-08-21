@@ -74,8 +74,8 @@ These release notes depict the primary changes which have occurred since the pre
 
 * **File/Sensor Support:** _Support includes features such as reading a file, adding band groupings, flipping scene data, etc._ 
   * Bug Fix: decimal wavelengths now displayed for support data files
-  * Support V4 of HARP2 and SPEXone L2 data
-  * Allow users to choose in preference whether to skip bad navigation lines at the beginning and the end of the data set
+  * Supports V4 of HARP2 and SPEXone L2 data
+  * Allows users to choose in preference whether to skip bad navigation lines at the beginning and the end of the data set
 
 
 
