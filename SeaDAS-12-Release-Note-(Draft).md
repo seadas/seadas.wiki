@@ -46,6 +46,8 @@ These release notes depict the primary changes which have occurred since the pre
 ## SeaDAS Installer
 >Modifications to the SeaDAS application installer.
 * SeaDAS now provides both JRE-bundled installers and non-JRE installer options. The non-JRE installers allow users to rely on an existing system installation of Java 21, offering greater flexibility for environment configuration while maintaining full platform support.
+* Improved the SeaDAS installer build workflow for Windows, Linux, and macOS, including streamlined generation of platform-specific installers and bundled JRE packages.
+* Updated Windows installation guidance for Docker-based OCSSW processing, including WSL 2 prerequisites, Docker Desktop setup, shared-directory configuration, and Earthdata Login (.netrc) setup.
 
 
 
@@ -109,7 +111,12 @@ Adds ofile field to L3Bindump GUI.
 
 
 
+## Docker
+* Validated OCSSW installation and science processor execution through Docker on Windows.
 
+* Verified installation of OCSSW V2026.4 with OCI mission support through the SeaDAS GUI.
+
+* Verified PACE OCI Level-1B to Level-2 processing with l2gen through the Windows Docker configuration.
 
 
 ## Known Issues (New)
@@ -119,6 +126,10 @@ Adds ofile field to L3Bindump GUI.
 
 * Science Processors:
 
+* **Docker:** 
+  * On Windows systems using Docker Desktop, WSL 2 must be installed and enabled. Long OCSSW mission-package downloads may also require a stable network connection and the computer to remain awake until installation completes.
+
+  * A non-blocking initialization message may appear when loading a new PACE OCI input file into l2gen; processing can still complete successfully. This behavior is under investigation.
 
 ## Known Issues (Recurring)
 > Highlights some known issues and offers helpful hints for users encountering stumbling blocks
