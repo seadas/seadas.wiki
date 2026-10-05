@@ -39,6 +39,7 @@ These release notes depict the primary changes which have occurred since the pre
 
 - Uses JAVA 21
 - Runs on Ubuntu 22.04 and up for Linux
+- Increased default virtual memory to 12 Gig.
 
 > **Deprecation Notice:** SeaDAS 9.2.0 was the final version to support Intel-based Macs. All future Mac OS releases of SeaDAS will run only on Apple Silicon.
 
@@ -143,7 +144,7 @@ Adds ofile field to L3Bindump GUI.
   * Band Selection:
     * Clicking a view window tab selects the view window as the active view, but does not auto-select the corresponding band as the active band.  This can lead to confusion when run band-based tools.  (user workaround: click the band in the File Manager will auto-select both the band and its view window and will avoid this issue).
   * System performance:
-    * This is a concern with large files and the user should adjust the settings in the "Performance" preferences page which defaults VM to 8Gig.  But 8Gig virtual memory may not ideally be enough for some files, so if the user has a computer with sufficient RAM then this VM can be increased if needed.
+    * This is a concern with large files and the user should adjust the settings in the "Performance" preferences page which defaults VM to 12Gig.  But 12Gig virtual memory may not be enough for some files, so if the user has a computer with sufficient RAM then this VM can be increased if needed.
 
 * Science Processors
   * Mac OS (only).  Opening SeaDAS GUI via clicking the Seadas App can have issues where a few minor processors such as 'l1bextract_oci' won't run.  This can be resolved by instead clicking the SeaDAS executable instead of the SeaDAS App.  Note: in the Mac OS Finder window, the SeaDAS executable is the file that has the black icon, whereas the SeaDAS App is the file that has the SeaDAS icon.
