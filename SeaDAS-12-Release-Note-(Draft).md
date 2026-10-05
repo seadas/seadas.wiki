@@ -65,7 +65,7 @@ These release notes depict the primary changes which have occurred since the pre
 
 
 * **OB_CLOUD Subset Tool:**
-  * Supports search for HARP2 and SPEXone data
+  * Supports subset for HARP2 and SPEXone L2 data (spatial subset and variable subset)
   * Bug Fix: supports retention of level-2 flags when subsetting by variable
 
 
