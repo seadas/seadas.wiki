@@ -3,7 +3,7 @@
 
   We are pleased to announce the release of **SeaDAS 12.0.0.**
 
-**  Highlights of what's new:**
+  **Highlights of what's new:**
 
   - Enhanced Earthdata Cloud Data Browser – Multi-product search, file name filtering, URL export, HARP2/SPEXone support, and a mission
     list that updates itself from NASA's CMR so new OB_CLOUD data appears automatically.
