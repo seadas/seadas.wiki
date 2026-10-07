@@ -32,7 +32,7 @@ These release notes depict the primary changes which have occurred since the pre
 * SNAP Integration:
   * SeaDAS 12.0.0 integrates SNAP 14.0.1
   * New to SNAP 14 is the addition of file reader caching, which significantly improves system performance when loading and opening files.
-  * For more details see [SNAP 14 Release Notes](https://step.esa.int/main/wp-content/releasenotes/SNAP/SNAP_14.0.0.html)
+  * For more of what's new the SNAP 14 see [SNAP 14 Release Notes](https://step.esa.int/main/wp-content/releasenotes/SNAP/SNAP_14.0.0.html)
 
 
 
