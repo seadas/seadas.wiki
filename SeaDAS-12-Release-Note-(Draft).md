@@ -102,7 +102,7 @@ Adds ofile field to L3Bindump GUI.
 
 
 * **L2Bin GUI:**
-  * Bug Fix: fixes bad preference default value
+  * Bug Fix: fixes broken preference default value
   * Bug Fix: fixes issues where duplicate entries were being displayed in the suite selector
 
 
