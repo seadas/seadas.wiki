@@ -80,7 +80,10 @@ These release notes depict the primary changes which have occurred since the pre
 
 * **File/Sensor Support:** _Support includes features such as reading a file, adding band groupings, flipping scene data, etc._ 
   * Bug Fix: decimal wavelengths now displayed for support data files
+  * Bug Fix: HARP2, SPEXone, OLCI S3A and OLCI S3B L2 data are now displayed correctly, with the right east-west orientation
+  * Bug Fix: HARP2 L1C 3D bands are displayed with more accurate band names
   * Supports V4 of HARP2 and SPEXone L2 data
+  * Supports PACE OCI global 1KM mapped data with EQC projection
   * Allows users to choose in preference whether to skip bad navigation lines at the beginning and the end of the data set
 
 
