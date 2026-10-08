@@ -96,7 +96,6 @@ These release notes depict the primary changes which have occurred since the pre
   * Bug Fix: fixes display issue where highly zoomed-in images were not precisely aligning the data image of the pixel with the pixel borders.
 
 
-None
 
 ## Science Processors
 > Modifications to the GUI support of the SeaDAS science processors (OCSSW)
