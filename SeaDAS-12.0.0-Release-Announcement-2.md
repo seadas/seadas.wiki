@@ -5,7 +5,7 @@
 
 - Enhanced Earthdata Cloud Data Browser – Added support for searching multiple products in a single search and downloading a list of data file URLs.
 - Earthdata Cloud Subset Tool – Added spatial and variable subsetting support for HARP2 and SPEXone Level-2 products. Enhanced variable subsetting to support 3D data and preserve Level-2 quality flags across all supported missions.
-- Improved Data Handling – Corrected east-west image orientation for HARP2, SPEXone, and Sentinel-3A/3B OLCI Level-2 products. Added support for Version 4 HARP2 and SPEXone Level-2 products, improved loading performance for large Level-3 mapped files.
+- File Reader Enhancements – Corrected east-west image orientation for HARP2, SPEXone, and Sentinel-3A/3B OLCI Level-2 products. Added support for Version 4 HARP2 and SPEXone Level-2 products, improved loading performance for large Level-3 mapped files.
 - Improved Image Display – Fixed pixel alignment issues in highly zoomed-in images, ensuring accurate alignment between image data and pixel boundaries.
 - Automated OCSSW Docker Management – SeaDAS now automatically starts the OCSSW Docker container when needed, launches Docker Desktop, downloads the required container image if necessary, and restarts the container if it stops.
 - Platform and Performance Updates – Integrated with SNAP 14.0.1 and Java 21, and increased the default maximum JVM heap size to 12 GB.
