@@ -49,7 +49,6 @@ These release notes depict the primary changes which have occurred since the pre
 ## SeaDAS Installer
 >Modifications to the SeaDAS application installer.
 
-* Provides installers with and without a bundled Java Runtime Environment (JRE) for Windows, Linux, and Apple Silicon macOS. Non-JRE installers require Java 21 or newer.
 * **Windows**: Introduced a new setup program that installs SeaDAS in Program Files, creates shortcuts, and adds an uninstall entry. The non-JRE installer automatically detects an existing Java installation.
 * Increased the default maximum JVM heap size to 12 GB and fixed desktop shortcut issues.
 * Included scripts for launching the OCSSW Docker container from SeaDAS.
