@@ -20,8 +20,8 @@ These release notes depict the primary changes which have occurred since the pre
   * Mac OS (Intel): 
     * not available and no longer supported.  SeaDAS 9.2.0 was the final version to support Intel-based Macs. The science processors (V2025.1) was the final supported version for Intel-based Macs.
 
-> Users installing the non-JRE versions can refer to the detailed setup instructions in the _SeaDAS 10 User Guide for Installers Without Bundled JRE_:
-> https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-10-%E2%80%93-User-Guide-for-Installers-Without-Bundled-JRE
+> Users installing the non-JRE versions can refer to the detailed setup instructions in the _SeaDAS User Guide for Installers Without Bundled JRE_:
+> https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-User-Guide-for-Installers-Without-Bundled-JRE
 
 * Code Repositories:
   * https://github.com/seadas/seadas-toolbox/releases/tag/SEADAS-12.0.0 
