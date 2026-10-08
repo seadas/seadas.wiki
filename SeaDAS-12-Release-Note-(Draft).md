@@ -143,7 +143,7 @@ These release notes depict the primary changes which have occurred since the pre
 * **Docker:** 
   * On Windows systems using Docker Desktop, WSL 2 must be installed and enabled. Long OCSSW mission-package downloads may also require a stable network connection and the computer to remain awake until installation completes.
 
-  * A non-blocking initialization message may appear when loading a new PACE OCI input file into l2gen; processing can still complete successfully. This behavior is under investigation.
+
 
 ## Known Issues (Recurring)
 > Highlights some known issues and offers helpful hints for users encountering stumbling blocks
