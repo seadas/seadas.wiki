@@ -85,7 +85,7 @@ These release notes depict the primary changes which have occurred since the pre
   * Bug Fix: HARP2 L1C 3D bands are displayed with more accurate band names
   * Supports Version-4 of HARP2 and SPEXone level-2 data
   * Improves system performance loading large level-3 mapped files of cylindrical equidistant projection
-  * Allows users to choose in preference whether to skip bad navigation lines at the beginning and the end of the data set
+  * Allows users to choose in the Preferences whether to skip bad navigation lines at the beginning and the end of the data set
 
 
 
