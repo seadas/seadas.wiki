@@ -131,8 +131,7 @@ These release notes depict the primary changes which have occurred since the pre
   * Bug Fix: missing Landsat band files error fixed (applies to using Docker, virtual machine or
     remote-server OCSSW).
   * Validated (on Windows) PACE OCI installation and running of L2Gen (with OCSSW tag V2026.5)
-  * Included scripts for launching the OCSSW Docker container from SeaDAS.
-  * Updated Windows installation instructions for Docker-based OCSSW processing, including WSL 2, Docker Desktop, shared directory configuration, and Earthdata Login authentication (.netrc).
+
 
 ## Known Issues (New)
 > Highlights some new or newly identified known issues.
