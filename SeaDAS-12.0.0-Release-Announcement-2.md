@@ -3,12 +3,14 @@
   We are pleased to announce the release of SeaDAS 12.0.0.
   Highlights of what's new:
 
-  - Earthdata Cloud Tools – Multi-product search and HARP2/SPEXone support in the Data Browser and Subset Tool.
+  - Enhanced Earthdata Cloud Data Browser – Search for multiple products in a single search, and download the data file URL locations.
+  - Earthdata Cloud Subset Tool – Spatial and variable subsetting of HARP2 and SPEXone Level-2 data, with level-2 flags kept when
+    subsetting by variable.
+  - Improved Data Handling – Correct east-west orientation for HARP2, SPEXone, OLCI S3A and OLCI S3B Level-2 data, support for
+    Version-4 HARP2 and SPEXone Level-2 data, faster loading of large Level-3 mapped files, and precise pixel alignment in highly
+    zoomed-in images.
   - OCSSW in Docker – SeaDAS now starts and sets up the OCSSW Docker container automatically.
-  - Faster, More Accurate Data Display – SNAP 14 file reader caching and correct orientation for HARP2, SPEXone and OLCI Level-2 data.
-  - New Installers – A new Windows setup program, and installers with and without a bundled JRE for Windows, Linux and Apple Silicon
-    macOS.
-  - Platform – SNAP 14.0.1 and Java 21.
+  - Platform – Integrated with SNAP 14.0.1 and Java 21, with the default virtual memory increased to 12 GB.
 
   SeaDAS and all related documentation are available on NASA Earthdata:
   https://www.earthdata.nasa.gov/data/tools/seadas
