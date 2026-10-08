@@ -55,7 +55,7 @@ These release notes depict the primary changes which have occurred since the pre
   * Adds an uninstall entry. The non-JRE installer automatically detects an existing Java installation.
 * **(For Linux)** 
   * Creates a desktop shortcut to launch SeaDAS
-  * Creates application menu entry for SeaDAS
+  * Creates an application menu entry to launch SeaDAS
 
 
 
