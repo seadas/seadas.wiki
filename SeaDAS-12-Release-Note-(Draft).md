@@ -116,7 +116,7 @@ These release notes depict the primary changes which have occurred since the pre
   * Bug Fix: fixes issues where duplicate entries were being displayed in the suite selector
 
 
-* **L3Bindump GUI:**
+* **L3BinDump GUI:**
   * Adds output file 'ofile' field (and autofills it based on input file).
 
 
@@ -126,11 +126,11 @@ These release notes depict the primary changes which have occurred since the pre
     seadas/ocssw-run:12.0.0 image if necessary, and restarts it if it stops.
   * SeaDAS sets up the OCSSW and shared folders and copies the Earthdata Login .netrc file into the container.
   * The seadas/ocssw-run image is now built from the SeaDAS source code; OCSSW is installed into it through the SeaDAS GUI.
-  * Bug Fix: l2gen "problem creating Parameter XML file" error fixed (applies to using Docker, virtual machine or
+  * Bug Fix: L2Gen "problem creating Parameter XML file" error fixed (applies to using Docker, virtual machine or
     remote-server OCSSW).
   * Bug Fix: missing Landsat band files error fixed (applies to using Docker, virtual machine or
     remote-server OCSSW).
-  * Validated on Windows: OCSSW V2026.4 installation with PACE OCI support, and PACE OCI Level-1B to Level-2 processing with l2gen.
+  * Validated (on Windows) PACE OCI installation and running of L2Gen (with OCSSW tag V2026.5)
   * Included scripts for launching the OCSSW Docker container from SeaDAS.
   * Updated Windows installation instructions for Docker-based OCSSW processing, including WSL 2, Docker Desktop, shared directory configuration, and Earthdata Login authentication (.netrc).
 
