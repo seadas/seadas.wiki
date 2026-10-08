@@ -48,9 +48,12 @@ These release notes depict the primary changes which have occurred since the pre
 
 ## SeaDAS Installer
 >Modifications to the SeaDAS application installer.
-* SeaDAS now provides both JRE-bundled installers and non-JRE installer options. The non-JRE installers allow users to rely on an existing system installation of Java 21, offering greater flexibility for environment configuration while maintaining full platform support.
-* Improved the SeaDAS installer build workflow for Windows, Linux, and macOS, including streamlined generation of platform-specific installers and bundled JRE packages.
-* Updated Windows installation guidance for Docker-based OCSSW processing, including WSL 2 prerequisites, Docker Desktop setup, shared-directory configuration, and Earthdata Login (.netrc) setup.
+
+* Provides installers with and without a bundled Java Runtime Environment (JRE) for Windows, Linux, and Apple Silicon macOS. Non-JRE installers require Java 21 or newer.
+* **Windows**: Introduced a new setup program that installs SeaDAS in Program Files, creates shortcuts, and adds an uninstall entry. The non-JRE installer automatically detects an existing Java installation.
+* Increased the default maximum JVM heap size to 12 GB and fixed desktop shortcut issues.
+* Included scripts for launching the OCSSW Docker container from SeaDAS.
+* Updated Windows installation instructions for Docker-based OCSSW processing, including WSL 2, Docker Desktop, shared directory configuration, and Earthdata Login authentication (.netrc).
 
 
 
@@ -119,11 +122,13 @@ Adds ofile field to L3Bindump GUI.
 
 
 ## Docker
-* Validated OCSSW installation and science processor execution through Docker on Windows.
-
-* Verified installation of OCSSW V2026.4 with OCI mission support through the SeaDAS GUI.
-
-* Verified PACE OCI Level-1B to Level-2 processing with l2gen through the Windows Docker configuration.
+  * SeaDAS starts the OCSSW Docker container automatically when needed, starting Docker Desktop and downloading the
+    seadas/ocssw-run:12.0.0 image if necessary, and restarts it if it stops.
+  * SeaDAS sets up the OCSSW and shared folders and copies the Earthdata Login .netrc file into the container.
+  * The seadas/ocssw-run image is now built from the SeaDAS source code; OCSSW is installed into it through the SeaDAS GUI.
+  * Bug Fix: l2gen "problem creating Parameter XML file" error, and missing Landsat band files, with Docker, virtual machine or
+    remote-server OCSSW.
+  * Validated on Windows: OCSSW V2026.4 installation with PACE OCI support, and PACE OCI Level-1B to Level-2 processing with l2gen.
 
 
 ## Known Issues (New)
