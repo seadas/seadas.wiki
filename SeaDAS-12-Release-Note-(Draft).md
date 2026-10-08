@@ -100,9 +100,9 @@ These release notes depict the primary changes which have occurred since the pre
 ## Science Processors
 > Modifications to the GUI support of the SeaDAS science processors (OCSSW)
 
-Fixes bug where L2Bin GUI and L3Mapgen GUI were displaying duplicates of many suites.
+* Fixes bug where L2Bin GUI and L3Mapgen GUI were displaying duplicates of many suites.
  
-Adds ofile field to L3Bindump GUI.
+* Adds ofile field to L3Bindump GUI.
 
 
 * **L2Bin GUI:**
