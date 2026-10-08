@@ -49,8 +49,13 @@ These release notes depict the primary changes which have occurred since the pre
 ## SeaDAS Installer
 >Modifications to the SeaDAS application installer.
 
-* **(For Windows)**: Introduced a new setup program that installs SeaDAS in Program Files, creates shortcuts, and adds an uninstall entry. The non-JRE installer automatically detects an existing Java installation.
-* Fixed desktop shortcut issues.
+* **(For Windows)**: 
+  * Introduced a new setup program that installs SeaDAS in Program Files 
+  * Creates a desktop shortcut to launch SeaDAS
+  * Adds an uninstall entry. The non-JRE installer automatically detects an existing Java installation.
+* **(For Linux)** 
+  * Creates a desktop shortcut to launch SeaDAS
+  * Creates application menu entry for SeaDAS
 
 
 
