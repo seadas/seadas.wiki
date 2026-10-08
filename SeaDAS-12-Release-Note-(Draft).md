@@ -139,9 +139,11 @@ These release notes depict the primary changes which have occurred since the pre
 
 
 * Science Processors:
+  * Long OCSSW mission-package downloads may also require a stable network connection and the computer to remain awake until installation completes.
 
 * **Docker:** 
-  * On Windows systems using Docker Desktop, WSL 2 must be installed and enabled. Long OCSSW mission-package downloads may also require a stable network connection and the computer to remain awake until installation completes.
+  * On Windows systems using Docker Desktop, WSL 2 must be installed and enabled. 
+
 
 
 
