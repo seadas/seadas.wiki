@@ -70,7 +70,6 @@ These release notes depict the primary changes which have occurred since the pre
 
 
 * **Earthdata Cloud Subset Tool:**
->Supports level-2 data only.
   * Supports HARP2 and SPEXone level-2 data (spatial subset and variable subset)
   * Bug Fix: supports retention of level-2 flags when subsetting by variable
 
