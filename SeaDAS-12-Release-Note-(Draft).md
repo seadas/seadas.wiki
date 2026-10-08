@@ -50,9 +50,8 @@ These release notes depict the primary changes which have occurred since the pre
 >Modifications to the SeaDAS application installer.
 
 * **Windows**: Introduced a new setup program that installs SeaDAS in Program Files, creates shortcuts, and adds an uninstall entry. The non-JRE installer automatically detects an existing Java installation.
-* Increased the default maximum JVM heap size to 12 GB and fixed desktop shortcut issues.
-* Included scripts for launching the OCSSW Docker container from SeaDAS.
-* Updated Windows installation instructions for Docker-based OCSSW processing, including WSL 2, Docker Desktop, shared directory configuration, and Earthdata Login authentication (.netrc).
+* Fixed desktop shortcut issues.
+
 
 
 
@@ -128,7 +127,8 @@ Adds ofile field to L3Bindump GUI.
   * Bug Fix: l2gen "problem creating Parameter XML file" error, and missing Landsat band files, with Docker, virtual machine or
     remote-server OCSSW.
   * Validated on Windows: OCSSW V2026.4 installation with PACE OCI support, and PACE OCI Level-1B to Level-2 processing with l2gen.
-
+  * Included scripts for launching the OCSSW Docker container from SeaDAS.
+  * Updated Windows installation instructions for Docker-based OCSSW processing, including WSL 2, Docker Desktop, shared directory configuration, and Earthdata Login authentication (.netrc).
 
 ## Known Issues (New)
 > Highlights some new or newly identified known issues.
