@@ -6,7 +6,8 @@
 
 - **Earthdata Cloud Data Browser** – Supports searching for multiple products in single search.  Supports downloading the data file URL locations
 
-- **Earthdata Cloud Subset Tool** – Added spatial and variable subsetting support for HARP2 and SPEXone Level-2 products. Enhanced variable subsetting to support 3D variables, including PACE OCI Rrs data, and preserve Level-2 quality flags across all supported missions.
+- **Earthdata Cloud Subset Tool** – Bug Fix to retain level-2 flags when subsetting by variable.  Supports 3D variables.  Supports HARP2 and SPEXone level-2 data (both spatial subset and variable subset).
+
 
 
 
