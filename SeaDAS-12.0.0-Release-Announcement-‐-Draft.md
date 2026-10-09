@@ -24,5 +24,4 @@
   SeaDAS and all related documentation are available on NASA Earthdata:
   https://www.earthdata.nasa.gov/data/tools/seadas
 
-  For complete details, see [SeaDAS 12.0.0 Release Notes]
-  (https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.0.0-Release-Notes)
+  For complete details, see [SeaDAS 12.0.0 Release Notes](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.0.0-Release-Notes)
