@@ -25,4 +25,4 @@
   https://www.earthdata.nasa.gov/data/tools/seadas
 
   For more details, read the full v12.0.0 Release Notes:
-  https://github.com/seadas/seadas/wiki/SeaDAS-12-Release-Note-(Draft)
+  https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.0.0-Release-Notes
