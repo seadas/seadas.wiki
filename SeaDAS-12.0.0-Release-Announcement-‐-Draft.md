@@ -13,6 +13,10 @@
 
 - **File Reader Enhancements** – Added support for Version 4 HARP2 and SPEXone Level-2 data. Improved file opening and loading performance by integrating SNAP 14's new file reader caching method. Significantly accelerated loading of large Level-3 mapped files in equidistant cylindrical projection.
 
+New to SNAP 14 is the Adds new of file reader caching, which significantly improves system performance when loading and opening files.
+
+
+
 Supports Version-4 of HARP2 and SPEXone level-2 data
 Improves system performance loading large level-3 mapped files of cylindrical equidistant projection
 
