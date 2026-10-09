@@ -6,7 +6,7 @@
 
 - **Earthdata Cloud Data Browser** – Supports searching for multiple products in single search.  Supports downloading the data file URL locations
 
-- **Earthdata Cloud Subset Tool** – Bug fix to retain level-2 flags when subsetting by variable.  Supports 3D variables.  Supports HARP2 and SPEXone level-2 data.
+- **Earthdata Cloud Subset Tool** – Retains level-2 flags when subsetting by variable.  Supports 3D variables.  Supports HARP2 and SPEXone level-2 data.
 
 
 
