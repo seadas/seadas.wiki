@@ -18,6 +18,8 @@ What you need:
 
 ![How SeaDAS, the OCSSW container and its folders fit together](<img width="1344" height="586" alt="image" src="https://github.com/user-attachments/assets/d745a73d-1c28-43c9-bb60-97ed74a6dddc" />)
 
+<img width="804" height="286" alt="image" src="https://github.com/user-attachments/assets/20518ca5-4a11-4b6e-a035-e16d65822ba5" />
+
 SeaDAS copies your input into the shared folder and asks the container to process it; the container keeps OCSSW in the OCSSW Docker Dir and writes the output to the shared folder.
 
 ## Quick start: your first Level-2 image
@@ -30,11 +32,10 @@ From a fresh Windows PC to a chlorophyll image takes about an hour and a half, m
 4. **Start SeaDAS 12** from the SeaDAS 12 desktop shortcut.
 5. **Choose Docker:** SeaDAS-Toolbox > SeaDAS Processor Location... > OCSSW Location **docker**. Set OCSSW Docker Dir to a drive with at least 20 GB free, then click **OK** and wait for "OCSSW server is up". A few minutes the first time.
 6. **Install the processors:** SeaDAS-Toolbox > Install/Update SeaDAS Processors... > tick **HawkEye** > **Run**. Set Windows sleep to Never first; about 10.5 GB, 20 to 60 minutes.
-7. **Add the two HawkEye time files** (see [Known issues](#known-issues-in-1200)): download `utcpole.dat` and `leapsec.dat` into `var\modis` inside your OCSSW Docker Dir.
-8. **Get a test file:** Earthdata-Cloud > Earthdata Cloud Data Browser > satellite HAWKEYE, level L1 > Search > select one file > Download. About 180 MB.
-9. **Geolocate it:** SeaDAS-Toolbox > SeaDAS Processors > HawkEye > geolocate_hawkeye > choose the downloaded L1A file > Run. A GEO file appears next to it.
-10. **Make the Level-2 file:** SeaDAS-Toolbox > SeaDAS Processors > l2gen > choose the same L1A file. Check that the output name fills in (`…L2.OC.nc`), click **Get Ancillary**, then **Run**. About 10 minutes.
-11. **Look at the result:** File > Open Product > the `L2.OC.nc` file next to your input > open the `chlor_a` band.
+7. **Get a test file:** Earthdata-Cloud > Earthdata Cloud Data Browser > satellite HAWKEYE, level L1 > Search > select one file > Download. About 180 MB.
+8. **Geolocate it:** SeaDAS-Toolbox > SeaDAS Processors > HawkEye > geolocate_hawkeye > choose the downloaded L1A file > Run. A GEO file appears next to it.
+9. **Make the Level-2 file:** SeaDAS-Toolbox > SeaDAS Processors > l2gen > choose the same L1A file. Check that the output name fills in (`…L2.OC.nc`), click **Get Ancillary**, then **Run**. About 10 minutes.
+10. **Look at the result:** File > Open Product > the `L2.OC.nc` file next to your input > open the `chlor_a` band.
 
 If a step does not behave as described, see [Troubleshooting](#troubleshooting): the messages there match what SeaDAS shows.
 
