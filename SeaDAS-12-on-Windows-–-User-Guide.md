@@ -16,9 +16,7 @@ What you need:
 | Internet | to download the OCSSW container image (about 350 MB), the processors, ancillary data and Earthdata files |
 | Earthdata Login | a free account at urs.earthdata.nasa.gov, saved in a `.netrc` file |
 
-![How SeaDAS, the OCSSW container and its folders fit together](<img width="1344" height="586" alt="image" src="https://github.com/user-attachments/assets/d745a73d-1c28-43c9-bb60-97ed74a6dddc" />)
-
-<img width="804" height="286" alt="image" src="https://github.com/user-attachments/assets/20518ca5-4a11-4b6e-a035-e16d65822ba5" />
+<img width="1144" height="386" alt="image" src="https://github.com/user-attachments/assets/d745a73d-1c28-43c9-bb60-97ed74a6dddc" />
 
 SeaDAS copies your input into the shared folder and asks the container to process it; the container keeps OCSSW in the OCSSW Docker Dir and writes the output to the shared folder.
 
