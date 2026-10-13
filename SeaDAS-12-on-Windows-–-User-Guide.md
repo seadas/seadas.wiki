@@ -16,7 +16,7 @@ What you need:
 | Internet | to download the OCSSW container image (about 350 MB), the processors, ancillary data and Earthdata files |
 | Earthdata Login | a free account at urs.earthdata.nasa.gov, saved in a `.netrc` file |
 
-<img width="1144" height="386" alt="image" src="https://github.com/user-attachments/assets/d745a73d-1c28-43c9-bb60-97ed74a6dddc" />
+<img width="1044" height="386" alt="image" src="https://github.com/user-attachments/assets/c61b4c73-b024-4837-a390-b4ccbd128098" />
 
 SeaDAS copies your input into the shared folder and asks the container to process it; the container keeps OCSSW in the OCSSW Docker Dir and writes the output to the shared folder.
 
@@ -136,7 +136,7 @@ A first install with PACE OCI therefore downloads 15 GB or more, which takes fro
 
 Processing a SeaHawk HawkEye Level-1A file to Level-2 takes three steps, all from the **SeaDAS-Toolbox > SeaDAS Processors** menu. Other missions work the same way; some skip the geolocation step.
 
-1. **geolocate_hawkeye** (under HawkEye): choose the L1A file as input. It writes a GEO file next to it, for example `SEAHAWK1_HAWKEYE.20230624T143116.GEO.nc`. HawkEye needs two time-correction files OCSSW does not always install; see Known issues.
+1. **geolocate_hawkeye** (under HawkEye): choose the L1A file as input. It writes a GEO file next to it, for example `SEAHAWK1_HAWKEYE.20230624T143116.GEO.nc`. It needs two time-correction files, which SeaDAS's OCSSW server downloads by itself.
 2. **l2gen**: choose the same L1A file. SeaDAS fills in the GEO file and the output name (`…L2.OC.nc`). If the output name stays empty, OCSSW is not working; see Troubleshooting.
 3. In l2gen, click **Get Ancillary** to download the matching meteorology, ozone and sea-surface-temperature files (optional: without them l2gen uses climatology). Then click **Run**.
 
@@ -159,6 +159,7 @@ The **Earthdata Cloud Data Browser** (menu **Earthdata-Cloud**, or **SeaDAS-Tool
 | --- | --- | --- |
 | "OCSSW Not Installed" when opening a processor | no OCSSW in the OCSSW Docker Dir | Install the processors, or set OCSSW Docker Dir to the folder that already holds OCSSW and click OK |
 | l2gen's output name stays empty | OCSSW cannot read the input; an old copy of the container image lacked the file-type tool | In PowerShell: `docker pull seadas/ocssw-run:12.0.0`, then `docker rm -f seadas-ocssw`, then restart SeaDAS |
+| geolocate_hawkeye: "/root/ocssw/var/modis/utcpole.dat not found" | A copy of the container image from before 13 October 2026, which does not fetch the time files yet, or no internet access from the container | In PowerShell: `docker pull seadas/ocssw-run:12.0.0`, then `docker rm -f seadas-ocssw`, then restart SeaDAS and run it again |
 | "SeaDAS could not start the OCSSW Docker container" | Docker Desktop missing or not running, or the image could not be downloaded | Follow the reason shown under the message; check Docker Desktop is running and you are online |
 | "Remote server is down. OCSSW is not accessible." | the container is not answering | Start Docker Desktop; then reopen SeaDAS-Toolbox > SeaDAS Processor Location... and click OK |
 | "Earthdata login failed" | outdated or mistyped password in `.netrc` | Fix `C:\Users\YOU\.netrc`, then try again |
@@ -180,8 +181,6 @@ Where the logs are:
 
 ## Known issues in 12.0.0
 
-- **HawkEye (and possibly OCI and HICO) without MODIS:** geolocate_hawkeye fails with "/root/ocssw/var/modis/utcpole.dat not found". OCSSW installs the time-correction files `utcpole.dat` and `leapsec.dat` only together with a MODIS mission; the OCSSW developers have been told. Workaround: download [utcpole.dat](https://oceandata.sci.gsfc.nasa.gov/Ancillary/LUTs/modis/utcpole.dat) and [leapsec.dat](https://oceandata.sci.gsfc.nasa.gov/Ancillary/LUTs/modis/leapsec.dat) into a folder `var\modis` inside your OCSSW Docker Dir (for example `E:\ocssw-docker\var\modis`), or install MODIS Aqua as well. `utcpole.dat` is updated weekly, so refresh it now and then.
 - **Not code-signed:** the Windows installers show "Windows protected your PC" until they are signed.
 - **Install progress:** the processor installer reports progress per package only, so large packages look stalled.
 - **Memory on 12 GB computers:** SeaDAS may use up to 12 GB and processing PACE OCI takes about 5 GB in the container. On a 12 GB computer, close other programs while processing large files.
-- **Older container image:** a computer that downloaded `seadas/ocssw-run:12.0.0` before 13 October 2026 has a copy without the file-type tool, and l2gen gets no output name. Update it as shown in Troubleshooting.
