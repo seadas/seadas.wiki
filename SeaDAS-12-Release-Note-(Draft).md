@@ -1,5 +1,5 @@
 
-<img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" />  SeaDAS 12.0.0 `released October 15, 2026`
+<img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" />  SeaDAS 12.0.0 `released October 20, 2026`
 
 These release notes depict the primary changes which have occurred since the previous release.
 
