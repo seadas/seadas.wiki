@@ -4,7 +4,7 @@
 These release notes depict the primary changes which have occurred since the previous release.
 
 ## Versioning
-* SeaDAS 12.0.0 (contains SeaDAS Toolbox 12.0.0), released October 15, 2026.   
+* SeaDAS 12.0.0 (contains SeaDAS Toolbox 12.0.0), released October 20, 2026.   
 
 * SeaDAS 12.0.0 is available in both JRE-bundled and non-JRE installer formats. Users who prefer to rely on their own system installation of Java 21 may download the non-JRE installers. The following platform-specific installers are available:
   * Windows: 
