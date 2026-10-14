@@ -1,4 +1,4 @@
-  **Release Date:** October 15, 2026
+  **Release Date:** October 20, 2026
 
   We are pleased to announce the release of **SeaDAS 12.0.0.**
 
