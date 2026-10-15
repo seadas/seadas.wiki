@@ -8,7 +8,7 @@ What you need:
 
 | Item | Requirement |
 | --- | --- |
-| Windows | Windows 10 (22H2) or Windows 11, 64-bit |
+| Windows | Windows 11, 64-bit |
 | Memory | 16 GB recommended. SeaDAS may use up to 12 GB, and processing a PACE OCI file alone takes about 5 GB inside the container |
 | Disk | about 1 GB for SeaDAS, 10 GB for OCSSW's shared data, plus each mission (PACE OCI about 5 GB, HawkEye about 0.5 GB), plus your data files. A drive with 30 GB or more free is a good start |
 | Docker | Docker Desktop for Windows with the WSL 2 engine |
