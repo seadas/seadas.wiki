@@ -1,4 +1,4 @@
-Last updated: October 13, 2026 (SeaDAS 12.0.0)
+Last updated: October 14, 2026 (SeaDAS 12.0.0)
 
 ## Overview
 
@@ -39,7 +39,7 @@ If a step does not behave as described, see [Troubleshooting](#troubleshooting):
 
 ## Installing SeaDAS 12
 
-Download one of the two Windows installers; most users want the one with the bundled Java:
+Download one of the two Windows installers from the [SeaDAS 12.0.0 Download](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.0.0-Download) page; most users want the one with the bundled Java:
 
 | Installer | Use it when |
 | --- | --- |
@@ -49,7 +49,7 @@ Download one of the two Windows installers; most users want the one with the bun
 1. Close any running SeaDAS. The installer cannot replace files that are in use.
 2. Run the installer. Windows may show "Windows protected your PC" because the installer is not code-signed yet: click **More info**, then **Run anyway**.
 3. Accept the administrator prompt. SeaDAS installs into `C:\Program Files\SeaDAS`.
-4. Without a bundled JRE, the installer shows a **Select Java** page, filled in with the first Java 21+ it finds (`JAVA_HOME`, or the Oracle and Adoptium installs). Choose another folder if needed; anything older than Java 21 is refused.
+4. Without a bundled JRE, the installer shows a **Select Java** page, filled in with the first Java 21+ it finds (`JAVA_HOME`, or the Oracle and Adoptium installs). Choose another folder if needed; anything older than Java 21 is refused. See also the [SeaDAS User Guide for Installers Without Bundled JRE](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-User-Guide-for-Installers-Without-Bundled-JRE).
 5. Keep **Create a desktop shortcut** ticked (the default) if you want one.
 
 Start SeaDAS from the **SeaDAS 12** shortcut on the desktop or in the Start menu.
@@ -184,3 +184,4 @@ Where the logs are:
 - **Not code-signed:** the Windows installers show "Windows protected your PC" until they are signed.
 - **Install progress:** the processor installer reports progress per package only, so large packages look stalled.
 - **Memory on 12 GB computers:** SeaDAS may use up to 12 GB and processing PACE OCI takes about 5 GB in the container. On a 12 GB computer, close other programs while processing large files.
+- **Older container image:** a computer that downloaded `seadas/ocssw-run:12.0.0` before 13 October 2026 has a copy without the file-type tool, and l2gen gets no output name. Update it as shown in Troubleshooting.
