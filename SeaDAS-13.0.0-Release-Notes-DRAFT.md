@@ -1,22 +1,22 @@
 
-<img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" />  SeaDAS 12.0.0 `released October 19, 2026`
+<img width="16" height="16" alt="icon_16x16" src="https://github.com/user-attachments/assets/5c09fdea-a444-4b83-ac31-59d8567ad5b5" />  SeaDAS 13.0.0 `released March ?, 2027`
 
 These release notes depict the primary changes which have occurred since the previous release.
 
 ## Versioning
-* SeaDAS 12.0.0 (contains SeaDAS Toolbox 12.0.0), released October 19, 2026.   
+* SeaDAS 13.0.0 (contains SeaDAS Toolbox 13.0.0), released March ?, 2026.   
 
-* SeaDAS 12.0.0 is available in both JRE-bundled and non-JRE installer formats. Users who prefer to rely on their own system installation of Java 21 may download the non-JRE installers. The following platform-specific installers are available:
+* SeaDAS 13.0.0 is available in both JRE-bundled and non-JRE installer formats. Users who prefer to rely on their own system installation of Java 21 may download the non-JRE installers. The following platform-specific installers are available:
   * Windows: 
-    * JRE-bundled installer: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.0.0/seadas_12.0.0_windows64_installer.exe
-    * Non-JRE installer: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.0.0/seadas_12.0.0_windows64_installer_no_bundled_jre.exe 
+    * JRE-bundled installer: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/13.0.0/seadas_13.0.0_windows64_installer.exe
+    * Non-JRE installer: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/13.0.0/seadas_13.0.0_windows64_installer_no_bundled_jre.exe 
   * Linux: 
-    * JRE-bundled installer: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.0.0/seadas_12.0.0_linux64_installer.sh
-    * Non-JRE installer: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.0.0/seadas_12.0.0_linux64_installer_no_bundled_jre.sh 
+    * JRE-bundled installer: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/13.0.0/seadas_13.0.0_linux64_installer.sh
+    * Non-JRE installer: https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/13.0.0/seadas_13.0.0_linux64_installer_no_bundled_jre.sh 
   * Mac OS (Apple-Silicon): 
-    * JRE-bundled installer (sh): https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.0.0/seadas_12.0.0_mac_aarch64_installer.sh
-    * JRE-bundled installer (dmg): https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.0.0/seadas_12.0.0_mac_aarch64_installer.dmg
-    * Non-JRE installer (sh): https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/12.0.0/seadas_12.0.0_mac_aarch64_installer_no_bundled_jre.sh
+    * JRE-bundled installer (sh): https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/13.0.0/seadas_13.0.0_mac_aarch64_installer.sh
+    * JRE-bundled installer (dmg): https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/13.0.0/seadas_13.0.0_mac_aarch64_installer.dmg
+    * Non-JRE installer (sh): https://oceandata.sci.gsfc.nasa.gov/SeaDAS/installer/13.0.0/seadas_13.0.0_mac_aarch64_installer_no_bundled_jre.sh
   * Mac OS (Intel): 
     * not available and no longer supported.  SeaDAS 9.2.0 was the final version to support Intel-based Macs. The science processors (V2025.1) was the final supported version for Intel-based Macs.
 
@@ -24,13 +24,13 @@ These release notes depict the primary changes which have occurred since the pre
 > https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-User-Guide-for-Installers-Without-Bundled-JRE
 
 * Code Repositories:
-  * https://github.com/seadas/seadas-toolbox/releases/tag/SEADAS-12.0.0 
-  * https://github.com/senbox-org/snap-desktop/releases/tag/SEADAS-12.0.0
-  * https://github.com/senbox-org/snap-engine/releases/tag/SEADAS-12.0.0
-  * https://github.com/senbox-org/optical-toolbox/releases/tag/SEADAS-12.0.0
+  * https://github.com/seadas/seadas-toolbox/releases/tag/SEADAS-13.0.0 
+  * https://github.com/senbox-org/snap-desktop/releases/tag/SEADAS-13.0.0
+  * https://github.com/senbox-org/snap-engine/releases/tag/SEADAS-13.0.0
+  * https://github.com/senbox-org/optical-toolbox/releases/tag/SEADAS-13.0.0
 
 * SNAP Integration:
-  * SeaDAS 12.0.0 integrates SNAP 14.0.1
+  * SeaDAS 13.0.0 integrates SNAP 14.0.1. [TBD]
   * New to SNAP 14 is the addition of file reader caching, which significantly improves system performance when loading and opening files.
   * For more of what's new to SNAP 14 see [SNAP 14 Release Notes](https://step.esa.int/main/wp-content/releasenotes/SNAP/SNAP_14.0.0.html)
 
@@ -50,13 +50,9 @@ These release notes depict the primary changes which have occurred since the pre
 >Modifications to the SeaDAS application installer.
 
 * **(For Windows)**: 
-  * Introduced a new setup program that installs SeaDAS in Program Files 
-  * Creates a desktop shortcut to launch SeaDAS
-  * Adds an uninstall entry. 
-  * The non-JRE installer automatically detects an existing Java installation.
+  * TBD
 * **(For Linux)** 
-  * Creates a desktop shortcut to launch SeaDAS
-  * Creates an application menu entry to launch SeaDAS
+  * TBD
 
 
 
@@ -65,19 +61,11 @@ These release notes depict the primary changes which have occurred since the pre
 >Tools which use Earthdata cloud services.
 
 * **Earthdata Cloud Data Browser:**
-  * Supports searching for multiple products in single search
-  * Supports text-based search filter for filename
-  * Supports downloading the data file URL locations
-  * Improves configuration of data download directory
-  * Shows browse images for both NRT and refined data
-  * Supports search for HARP2 and SPEXone data
-  * Displays the Earthdata Cloud Subset Tool access button only for level-2 files.
-  * Updated help page
+  * TBD
 
 
 * **Earthdata Cloud Subset Tool:**
-  * Supports HARP2 and SPEXone level-2 data (spatial subset and variable subset)
-  * Bug Fix: supports retention of level-2 flags when subsetting by variable
+  * TBD
 
 
 
@@ -86,20 +74,14 @@ These release notes depict the primary changes which have occurred since the pre
 >Modifications to the file readers.
 
 * **File/Sensor Support:** _Support includes features such as reading a file, adding band groupings, flipping scene data, etc._ 
-  * Bug Fix: decimal wavelengths now displayed for support data files
-  * Bug Fix: HARP2, SPEXone, OLCI S3A and OLCI S3B level-2 data are now displayed correctly regarding east-west orientation
-  * Bug Fix: HARP2 L1C 3D bands are displayed with more accurate band names
-  * Supports Version-4 of HARP2 and SPEXone level-2 data
-  * Improves system performance loading large level-3 mapped files of cylindrical equidistant projection
-  * Allows users to choose in the Preferences whether to skip bad navigation lines at the beginning and the end of the data set
-  * Supports upcoming format changes to level-2 files which includes use of "alternate_wavelength" field for new product "Lt_interp".
+  * TBD
 
 
 
 ## General Tools
 >Modifications to the general tools.
 
-  * Bug Fix: fixes display issue where highly zoomed-in images were not precisely aligning the data image of the pixel with the pixel borders.
+  * TBD
 
 
 
@@ -107,30 +89,10 @@ These release notes depict the primary changes which have occurred since the pre
 > Modifications to the GUI support of the SeaDAS science processors (OCSSW)
 
 
-* **L2Bin GUI:**
-  * Bug Fix: fixes broken preference default value
-  * Bug Fix: fixes issues where duplicate entries were being displayed in the suite selector
-
-
-* **L3Mapgen GUI:**
-  * Bug Fix: fixes issues where duplicate entries were being displayed in the suite selector
-
-
-* **L3BinDump GUI:**
-  * Adds output file 'ofile' field (and autofills it based on input file).
-
 
 
 ## Docker
-  * SeaDAS starts the OCSSW Docker container automatically when needed, starting Docker Desktop and downloading the
-    seadas/ocssw-run:12.0.0 image if necessary, and restarts it if it stops.
-  * SeaDAS sets up the OCSSW and shared folders and copies the Earthdata Login .netrc file into the container.
-  * The seadas/ocssw-run image is now built from the SeaDAS source code; OCSSW is installed into it through the SeaDAS GUI.
-  * Bug Fix: L2Gen "problem creating Parameter XML file" error fixed (applies to using Docker, virtual machine or
-    remote-server OCSSW).
-  * Bug Fix: missing Landsat band files error fixed (applies to using Docker, virtual machine or
-    remote-server OCSSW).
-  * Validated (on Windows) PACE OCI installation and running of L2Gen (with OCSSW tag V2026.5)
+  * TBD
 
 
 ## Known Issues (New)
@@ -176,12 +138,13 @@ These release notes depict the primary changes which have occurred since the pre
 To get started see: [SeaDAS Download, Installation, and Run Instructions](https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-10-Download,-Installation-and-Run-Instructions)
 
 ## SeaDAS General Overview
-SeaDAS 12.0.0 is an open-source comprehensive software package for the processing, display, analysis, and quality control of remote-sensing Earth data. SeaDAS serves as the official distribution point of the NASA OBPG Science Software. The science processing component of SeaDAS applies the OBPG algorithms to satellite data in order to characterize and calibrate the data and generate science quality OBPG products. 
+SeaDAS 13.0.0 is an open-source comprehensive software package for the processing, display, analysis, and quality control of remote-sensing Earth data. SeaDAS serves as the official distribution point of the NASA OBPG Science Software. The science processing component of SeaDAS applies the OBPG algorithms to satellite data in order to characterize and calibrate the data and generate science quality OBPG products. 
 
-The SeaDAS 12 platform (an extension of the ESA SNAP platform) serves as an application platform to the NASA SeaDAS Toolbox and the ESA Optical Toolbox. The core elements of NASA SeaDAS science processing (both command line and GUI-based) are contained within the SeaDAS ToolBox. The NASA satellite mission data file readers and the ESA processors for the Sentinel-3 missions are contained within the Optical Toolbox.
+The SeaDAS 13 platform (an extension of the ESA SNAP platform) serves as an application platform to the NASA SeaDAS Toolbox and the ESA Optical Toolbox. The core elements of NASA SeaDAS science processing (both command line and GUI-based) are contained within the SeaDAS ToolBox. The NASA satellite mission data file readers and the ESA processors for the Sentinel-3 missions are contained within the Optical Toolbox.
 
 
 ## SeaDAS Legacy Software Overview
+* SeaDAS 12 series integrated the ESA SNAP 14 software.
 * SeaDAS 11 series integrated the ESA SNAP 13 software.
 * SeaDAS 10 series integrated the ESA SNAP 12 software.
 * SeaDAS 9 series continued an integration with the ESA SNAP software (used JAVA 11)
