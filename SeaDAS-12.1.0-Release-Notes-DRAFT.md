@@ -49,35 +49,9 @@ These release notes depict the primary changes which have occurred since the pre
 ## SeaDAS Installer
 >Modifications to the SeaDAS application installer.
 
-* **(For Windows)**: 
-  * Introduced a new setup program that installs SeaDAS in Program Files 
-  * Creates a desktop shortcut to launch SeaDAS
-  * Adds an uninstall entry. 
-  * The non-JRE installer automatically detects an existing Java installation.
-* **(For Linux)** 
-  * Creates a desktop shortcut to launch SeaDAS
-  * Creates an application menu entry to launch SeaDAS
+- **(MacOS) Installer has signature as known application with Apple** – text TBD
 
 
-
-
-## Earthdata-Cloud Tools
->Tools which use Earthdata cloud services.
-
-* **Earthdata Cloud Data Browser:**
-  * Supports searching for multiple products in single search
-  * Supports text-based search filter for filename
-  * Supports downloading the data file URL locations
-  * Improves configuration of data download directory
-  * Shows browse images for both NRT and refined data
-  * Supports search for HARP2 and SPEXone data
-  * Displays the Earthdata Cloud Subset Tool access button only for level-2 files.
-  * Updated help page
-
-
-* **Earthdata Cloud Subset Tool:**
-  * Supports HARP2 and SPEXone level-2 data (spatial subset and variable subset)
-  * Bug Fix: supports retention of level-2 flags when subsetting by variable
 
 
 
@@ -85,52 +59,18 @@ These release notes depict the primary changes which have occurred since the pre
 ## File Readers
 >Modifications to the file readers.
 
-* **File/Sensor Support:** _Support includes features such as reading a file, adding band groupings, flipping scene data, etc._ 
-  * Bug Fix: decimal wavelengths now displayed for support data files
-  * Bug Fix: HARP2, SPEXone, OLCI S3A and OLCI S3B level-2 data are now displayed correctly regarding east-west orientation
-  * Bug Fix: HARP2 L1C 3D bands are displayed with more accurate band names
-  * Supports Version-4 of HARP2 and SPEXone level-2 data
-  * Improves system performance loading large level-3 mapped files of cylindrical equidistant projection
-  * Allows users to choose in the Preferences whether to skip bad navigation lines at the beginning and the end of the data set
-  * Supports upcoming format changes to level-2 files which includes use of "alternate_wavelength" field for new product "Lt_interp".
+- **Bug Fix: fixes issue where files would sometimes not close**
 
 
 
 ## General Tools
 >Modifications to the general tools.
 
-  * Bug Fix: fixes display issue where highly zoomed-in images were not precisely aligning the data image of the pixel with the pixel borders.
+- **JAVA security fix** – text TBD
 
 
 
-## Science Processors
-> Modifications to the GUI support of the SeaDAS science processors (OCSSW)
 
-
-* **L2Bin GUI:**
-  * Bug Fix: fixes broken preference default value
-  * Bug Fix: fixes issues where duplicate entries were being displayed in the suite selector
-
-
-* **L3Mapgen GUI:**
-  * Bug Fix: fixes issues where duplicate entries were being displayed in the suite selector
-
-
-* **L3BinDump GUI:**
-  * Adds output file 'ofile' field (and autofills it based on input file).
-
-
-
-## Docker
-  * SeaDAS starts the OCSSW Docker container automatically when needed, starting Docker Desktop and downloading the
-    seadas/ocssw-run:12.0.0 image if necessary, and restarts it if it stops.
-  * SeaDAS sets up the OCSSW and shared folders and copies the Earthdata Login .netrc file into the container.
-  * The seadas/ocssw-run image is now built from the SeaDAS source code; OCSSW is installed into it through the SeaDAS GUI.
-  * Bug Fix: L2Gen "problem creating Parameter XML file" error fixed (applies to using Docker, virtual machine or
-    remote-server OCSSW).
-  * Bug Fix: missing Landsat band files error fixed (applies to using Docker, virtual machine or
-    remote-server OCSSW).
-  * Validated (on Windows) PACE OCI installation and running of L2Gen (with OCSSW tag V2026.5)
 
 
 ## Known Issues (New)
