@@ -4,24 +4,11 @@
 
   **Highlights of what's new:**
 
-- **Earthdata Cloud Data Browser** – Supports searching for multiple products in single search.  Supports downloading the data file URL locations
+- **JAVA security fix** – text TBD
 
-- **Earthdata Cloud Subset Tool** – Retains level-2 flags when subsetting by variable.  Supports 3D variables.  Supports HARP2 and SPEXone level-2 data.
+- **(MacOS) Installer has signature as known application with Apple** – text TBD
 
-
-
-
-- **File Reader** – Implements file reader caching to significantly improves system performance when loading and opening files.  Supports Version-4 of HARP2 and SPEXone level-2 data
-
-
-
-- **Image Display** – Fixes display issue where highly zoomed-in images were not precisely aligning the data image of the pixel with the pixel borders.
-
-
-- **Automated OCSSW Docker Management** – SeaDAS now automatically starts the OCSSW Docker container when needed, launches Docker Desktop, downloads the required container image if necessary, and restarts the container if it stops.
-
-- **Platform and Performance Updates** – Integrated SNAP 14.0.1.  Increased the default maximum JVM heap size to 12 GB.
-
+- **Fixed bug where files would sometimes not close**
 
 
   For complete details, see SeaDAS 12.1.0 Release Notes: (https://github.com/seadas/seadas-toolbox/wiki/SeaDAS-12.1.0-Release-Notes)
