@@ -55,23 +55,6 @@
 
 
 
-### Step 0:
-
-Create a text-based file containing all input `level-2` file names.
-
-Contents of text-based file `l2files_SFREFL.txt`:
-
-```
-[full_path_to_file]PACE_OCI.20260621T120804.L2.SFREFL.V3_1.nc
-[full_path_to_file]PACE_OCI.20260621T121304.L2.SFREFL.V3_1.nc
-[full_path_to_file]PACE_OCI.20260621T134622.L2.SFREFL.V3_1.nc
-[full_path_to_file]PACE_OCI.20260621T135122.L2.SFREFL.V3_1.nc
-```
-
-> [!CAUTION] 
-> * You should in general always use the full path name to the file.  However, using just the file name without the path will work provided you run this at the command line from the same directory as the input files.  Most likely the GUI will fail to load if the full pathname is not included.
-
-
 
 ## Running from the command line:
 
@@ -82,21 +65,24 @@ Run the science processor `l2bin` (with limited quality masking).
 
 Command:
 ```
-l2bin par=l2bin_rhos_NoMasking.1km.par
+l2bin par=l2bin_rhos.par
 ```
 
-Contents of text-based file `l2bin_rhos_NoMasking.1km.par`:
+Contents of text-based file `l2bin_rhos.par`:
 ```
-ifile=[full_path_to_file]l2files_SFREFL.txt
-ofile=[full_path_to_file]PACE_OCI.2026062120260621.L3b.DAY.rhos_NoMasking.1km.nc
+ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.SFREFL.V3_1.nc
+ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.rhos.nc
 prodtype=regional
 l3bprod=rhos
 output_wavelengths=465,555,620
 flaguse=NAVFAIL,ATMFAIL
 resolution=1
 area_weighting=2
-rowgroup=4000
+rowgroup=2000
 ```
+
+> [!CAUTION] 
+> * You should in general always use the full path name to the file.  However, using just the file name without the path will work provided you run this at the command line from the same directory as the input files.  Most likely the GUI will fail to load if the full pathname is not included.
 
 
 > [!NOTE]
