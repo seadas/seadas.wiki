@@ -9,7 +9,6 @@
 
 <p align="center">
 <img width="300" alt="PACE_OCI_20250625T095156_L2_SFREFL_V3_1_RGB" src="https://github.com/user-attachments/assets/119120e9-cca9-4f43-8618-276c9ea2f7ac" />
-<img width="600" alt="PACE_OCI_20250625T095156_L3m_DAY_rhos_RGB" src="https://github.com/user-attachments/assets/883a0cd3-d22d-4237-9b65-5ad664903c3c" />
 
 </p>
 
@@ -17,7 +16,8 @@
 **Output:** A `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (RGB image of the `rhos` product is shown in image):
  
 <p align="center">
-<img width="500"  alt="PACE_OCI_2026062120260621_L3m_DAY_rhos_NoMasking_1km_RGB" src="https://github.com/user-attachments/assets/11c22dfc-5348-4958-9d9d-a68877571439" />
+<img width="600" alt="PACE_OCI_20250625T095156_L3m_DAY_rhos_RGB" src="https://github.com/user-attachments/assets/883a0cd3-d22d-4237-9b65-5ad664903c3c" />
+
 
 
 </p>
