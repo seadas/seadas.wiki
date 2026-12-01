@@ -3,9 +3,9 @@
 ## Overview: 
 
 
-**Goal and Specifics:** Bin and map a single `PACE-OCI` `level-2` `SFREFL` file for the purpose of producing True Color imagery.
+**Goal and Specifics:** Bin and map a single `PACE-OCI` `level-2` file for the purpose of producing True Color imagery.
 
-
+  * Use a publicly distributed `PACE-OCI` `level-2` `SFREFL` file
   * Use product `rhos`.
   * Retain only three rhos wavelengths (for use with RGB imagery tools).
   * Maintain near-native resolution of 1km.
