@@ -3,7 +3,7 @@
 ## Overview: 
 
 
-**Goal and Specfics:** Bin and map a single `PACE-OCI` `level-2` `SFREFL` file for the purpose of producing True Color imagery.
+**Goal and Specifics:** Bin and map a single `PACE-OCI` `level-2` `SFREFL` file for the purpose of producing True Color imagery.
 
 
   * Use product `rhos`.
