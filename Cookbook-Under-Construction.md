@@ -9,6 +9,7 @@
 
 <p align="center">
 <img width="400" alt="PACE_OCI_20250625T095156_L2_SFREFL_V3_1_RGB" src="https://github.com/user-attachments/assets/119120e9-cca9-4f43-8618-276c9ea2f7ac" />
+<img width="600" alt="PACE_OCI_20250625T095156_L3m_DAY_rhos_RGB" src="https://github.com/user-attachments/assets/883a0cd3-d22d-4237-9b65-5ad664903c3c" />
 
 </p>
 
