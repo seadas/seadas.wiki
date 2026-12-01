@@ -31,11 +31,9 @@
 
 
 > [!NOTE]
->* Direct links to input `level-2` files used in this cookbook (subject to change):
->    * https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20260621T120804.L2.SFREFL.V3_1.nc
->    * https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20260621T121304.L2.SFREFL.V3_1.nc
->    * https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20260621T134622.L2.SFREFL.V3_1.nc
->    * https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20260621T135122.L2.SFREFL.V3_1.nc
+>* Direct link to input `level-2` file used in this cookbook entry (link could be subject to change):
+>    * https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250625T095156.L2.SFREFL.V3_1.nc
+
 
 
 
