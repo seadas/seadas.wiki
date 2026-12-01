@@ -5,6 +5,8 @@
 **Goal:** Create a `level-3 binned` file and a `level-3 mapped` file of the `rhos` product (for the purposes of True Color imagery) from a single input `PACE-OCI` `level-2` file.  Limited quality masking is used for full data retention.
 
 **Goal:** Bin and map a single `PACE-OCI` `level-2` `SFREFL` file for the purpose of producing True Color imagery.
+  * Apply limited quality masking is used for full data retention.
+  * Limit the bands to only 3 wavelengths for RGB
  
 
 **Input:** `PACE-OCI` `level-2` `SFREFL` file (True Color image of `rhos` products is shown in image).  
