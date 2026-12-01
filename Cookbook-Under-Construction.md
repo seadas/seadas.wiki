@@ -100,25 +100,18 @@ Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `
 
 Command:
 ```
-l3mapgen par=ll2bin_rhos_NoMasking.1km.par
+l3mapgen par=l3mapgen_rhos.par
 ```
 
-Contents of text-based file `l2bin_rhos_NoMasking.1km.par`:
+Contents of text-based file `l3mapgen_rhos.par`:
 ```
-ifile=[full_path_to_file]PACE_OCI.2025062620250626.L3b.DAY.chl_full_masking.nc
-ofile=PACE_OCI.2025062620250626.L3m.DAY.chl_full_masking.nc
-product=chlor_a
+ifile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.rhos.nc
+ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3m.DAY.rhos.nc
+product=rhos
 projection=platecarree
 resolution=1km
 interp=area
 num_cache=2000
-
-ifile=[full_path_to_file]PACE_OCI.2026062120260621.L3b.DAY.rhos_NoMasking.1km.nc
-ofile=[full_path_to_file]PACE_OCI.2026062120260621.L3m.DAY.rhos_NoMasking.1km.nc
-projection=albersconic
-resolution=1km
-interp=area
-num_cache=4000
 
 ```
 
