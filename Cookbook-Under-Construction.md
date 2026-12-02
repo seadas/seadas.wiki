@@ -54,12 +54,14 @@
 
 **Step 1:**
 <p align="center">
-<img width="597" height="165" alt="Screenshot 2026-11-06 at 11 28 10 AM" src="https://github.com/user-attachments/assets/10ef2f87-144c-40e3-ba68-561a11ffc8bd" />
+<img width="571" alt="Screenshot 2026-12-02 at 8 04 33 AM" src="https://github.com/user-attachments/assets/4bf63e1b-c3a5-4584-8ad2-a494953798b9" />
+
 </p>
 
 **Step 2:**
 <p align="center">
-<img width="675" height="80" alt="Screenshot 2026-11-06 at 11 28 01 AM" src="https://github.com/user-attachments/assets/58fe110f-3227-4495-9213-9a188c2fe3de" />
+<img width="697"  alt="Screenshot 2026-12-02 at 8 04 41 AM" src="https://github.com/user-attachments/assets/9c9c63a8-6703-46d2-891a-a26590e49f75" />
+
 </p>
 
 
