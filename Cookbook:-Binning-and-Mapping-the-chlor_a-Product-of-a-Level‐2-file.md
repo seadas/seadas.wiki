@@ -30,7 +30,7 @@
 </p>
 
 **Alternative with Full default Science Masking:** 
-The above example masks out all the default flags.  This masking quality restriction could be relaxed for more retrievals.   For instance, by using the default masks and not including `COCOLITH` and `HISATZEN` the image would look like this:
+The above example masks out all the default flags.  This masking quality restriction could be relaxed for more retrievals.   For instance, by using the default masks and not including `COCCOLITH` and `HISATZEN` the image would look like this:
 
 
 
