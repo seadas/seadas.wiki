@@ -3,27 +3,27 @@
 ## Overview: 
 
 
-**Goal and Specifics:** Bin and map a single `PACE-OCI` `level-2` file for the purpose of producing True Color imagery.
+**Goal and Specifics:** Bin and map the `chlor_a` product of a `PACE-OCI` `level-2` file.
 
-  * Use a publicly distributed `PACE-OCI` `level-2` `SFREFL` file
-  * Use the `rhos` product.
-  * Retain only three wavelengths of the `rhos` product (for use with RGB imagery tools).
+  * Use a publicly distributed `PACE-OCI` `level-2` `BGC` file
+  * Use the `chlor_a` product.
   * Maintain near-native resolution (in this case 1km).
-  * Retain all the level-2 data (so apply very limited flag masking when binning).
+  * Apply full science quality flag masking.
+  * Show alternative approach with limited flag masking to preserve more data.
   * Use the science processors: l2bin and l3mapgen
 
 
  
 
 
-**Input:** `PACE-OCI` `level-2` `SFREFL` file (True Color image of `rhos` products is shown in image).  
+**Input:** `PACE-OCI` `level-2` `BGC` file (Image of `chlor_a` product is shown below).  
 
 <p align="center">
 <img width="300" alt="PACE_OCI_20250625T095156_L2_SFREFL_V3_1_RGB" src="https://github.com/user-attachments/assets/119120e9-cca9-4f43-8618-276c9ea2f7ac" />
 </p>
 
 
-**Output:** A `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (RGB image of the `rhos` product is shown in image):
+**Output:** A `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (Image of `chlor_a` product is shown below):
  
 <p align="center">
 <img height="450" alt="PACE_OCI_20250625T095156_L3m_DAY_rhos_RGB" src="https://github.com/user-attachments/assets/883a0cd3-d22d-4237-9b65-5ad664903c3c" />
