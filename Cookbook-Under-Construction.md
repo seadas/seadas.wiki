@@ -20,7 +20,6 @@
 
 <p align="center">
 <img width="300" alt="PACE_OCI_20250625T095156_L2_SFREFL_V3_1_RGB" src="https://github.com/user-attachments/assets/119120e9-cca9-4f43-8618-276c9ea2f7ac" />
-
 </p>
 
 
@@ -28,18 +27,17 @@
  
 <p align="center">
 <img width="600" alt="PACE_OCI_20250625T095156_L3m_DAY_rhos_RGB" src="https://github.com/user-attachments/assets/883a0cd3-d22d-4237-9b65-5ad664903c3c" />
-
-
-
 </p>
 
 **Challenges:** When creating True Color imagery (in the sense of depicting what the Earth looks from space with all its intervening atmosphere, aerosols, clouds retained) it is in general desirable to include all available data and by default a lot of data will get masked.  This example will only mask out data which has bad navigation.  This particular scene does include a tilt maneuver (in which case it the affected pixels would get the `level-2` flag `NAVWARN`) and this example will not mask out the tilt maneuver.
 
 
+To illustrate the spectrum of flag masking levels, if the default full science quality masking were applied, then the same scene would look like the image below (True Color image of `rhos` products is shown in image).  
+<p align="center">
 
-* Cookbook alternate approaches:
-  * link
+<img width="600" alt="PACE_OCI_20250625T095156_L3m_DAY_rhos_defaultFlags_RGB" src="https://github.com/user-attachments/assets/7c1d2970-582a-4613-a0be-4e428d3b71fd" />
 
+</p>
 
 
 
