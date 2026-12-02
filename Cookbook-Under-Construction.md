@@ -9,7 +9,9 @@
   * Use the `rhos` product.
   * Retain only three wavelengths of the `rhos` product (for use with RGB imagery tools).
   * Maintain near-native resolution (in this case 1km).
-  * Retain all the level-2 data (so apply very limited flag masking).
+  * Retain all the level-2 data (so apply very limited flag masking when binning).
+  * Use the science processors: l2bin and l3mapgen
+
 
  
 
