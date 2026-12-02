@@ -147,15 +147,19 @@ Run the science processor `l2bin` (with full quality masking).
 
 * Open `l2bin GUI` (located at `Menu > SeaDAS-Toolbox > SeaDAS Processors > l2bin`)
 * Select/specify the following:
-  * `ifile` = `l2files_BGC.txt`
-  * `l3bprod` = `chlor_a`
+  * `ifile` = `[full_path_to_file]PACE_OCI.20250625T095156.L2.SFREFL.V3_1.nc`
+  * `l3bprod` = `rhos`
+  * `output_wavelengths` = `465,555,620`
   * `resolution` = `1` 
+  * `area_weighting` = `2`
   * `rowgroup` = `2000` 
-  * `ofile` = `PACE_OCI.2025062620250626.L3b.DAY.chl_full_masking.nc`
+  * `ofile` = `[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.rhos.nc`
 * The following gets auto-filled when 'ifile` or `suite` is selected:
-  * `flaguse` = `ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT`
+  * `flaguse` = `NAVFAIL,ATMFAIL`
   * `prodtype` = `regional` 
 * Click `Run`
+
+
 
 
 > [!NOTE]
@@ -181,13 +185,15 @@ Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `
 * Open `l3mapgen GUI` (located at `Menu > SeaDAS-Toolbox > SeaDAS Processors > l3mapgen`)
 * Select/specify the following:
 * Select/specify the following:
-  * `ifile` = `PACE_OCI.2025062620250626.L3b.DAY.chl_full_masking.nc`
-  * `product` = `chlor_a` (if left blank it will map all the products)
+  * `ifile` = `[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.rhos.nc`
+  * `product` = `rhos` (if left blank it will map all the products)
   * `projection` = `platecarree` 
   * `resolution` = `1km` 
+  * `interp` = `area` 
   * `num_cache` = `2000`
-  * `ofile` = `PACE_OCI.2025062620250626.L3m.DAY.chl_full_masking.nc`
+  * `ofile` = `[full_path_to_file]PACE_OCI.20250625T095156.L3m.DAY.rhos.nc`
 * Click `Run`
+
 
 > [!NOTE]
 > * [See for notes for Step 2](#Step2)
