@@ -33,7 +33,7 @@
 
 </p>
 
-**Challenges:** When creating True Color imagery (in the sense of how the Earth looks from space with all it intervening atmospheric and glint retained) it is in general desirable to include all available data and by default a lot of data will get masked.  This example will only mask out data which has bad navigation.  This particular scene does include a tilt maneuver (in which case it gets the mask NAVWARN) and this example will not mask out the tilt maneuver.
+**Challenges:** When creating True Color imagery (in the sense of how the Earth looks from space with all it intervening atmospheric and glint retained) it is in general desirable to include all available data and by default a lot of data will get masked.  This example will only mask out data which has bad navigation.  This particular scene does include a tilt maneuver (in which case it the affected pixels would get the `level-2` flag `NAVWARN`) and this example will not mask out the tilt maneuver.
 
 
 
