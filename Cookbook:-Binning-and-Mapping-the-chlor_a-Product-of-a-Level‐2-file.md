@@ -23,19 +23,18 @@
 </p>
 
 
-**Output:** A `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (Image of `chlor_a` product is shown below):
+**Output:** A `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file (with full science quality masking) will look like this (Image is of `chlor_a` product):
  
 <p align="center">
 <img height="450" alt="PACE_OCI_20250625T095156_L3m_DAY_rhos_RGB" src="https://github.com/user-attachments/assets/883a0cd3-d22d-4237-9b65-5ad664903c3c" />
 </p>
 
-**Alternative Masking:** 
-The above example masks out all the default flags except `COCOLITH` and `HISATZEN`.
+**Alternative with Full default Science Masking:** 
+The above example masks out all the default flags.  This masking quality restriction could be relaxed for more retrievals.   For instance, by using the default masks and not including `COCOLITH` and `HISATZEN` the image would look like this:
 
 
-When creating True Color imagery (in the sense of depicting what the Earth looks like from space with all its intervening atmosphere, aerosols, clouds retained) it is in general desirable to include all available data whereas by default a lot of data will get masked.  This example will only mask out data which has bad navigation.  This particular scene does include a tilt maneuver (in which case it the affected pixels would get the `level-2` flag `NAVWARN`) and this example will not mask out the tilt maneuver.
 
-To illustrate the spectrum of flag masking levels, if the default full science quality masking were applied, then the same scene would look like the image below. (True Color image of `rhos` products is shown in image).  Of note in this case, is that pixels affected by properties such as land, clouds, high scan angle, and tilt maneuver data get masked out.
+
 <p align="center">
 
 <img height="400" alt="PACE_OCI_20250625T095156_L3m_DAY_rhos_defaultFlags_RGB" src="https://github.com/user-attachments/assets/7c1d2970-582a-4613-a0be-4e428d3b71fd" />
