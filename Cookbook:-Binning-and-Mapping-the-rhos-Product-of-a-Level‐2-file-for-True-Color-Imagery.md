@@ -208,8 +208,7 @@ Here's the filled out `l3mapgen` GUI:
 </p>
 
 ## Concluding Note: 
-This cookbook entry focuses on producing an aggregated mean of the `chlor_a` product.  The approach to binning and mapping would be similar for many other products, though the selection of which flags to mask (what value of `flaguse` to use for `l2bin`) is product dependent.    Besides producing an aggregated mean, there are also other approaches to binning not addressed here, such as using a binning scheme (with no data aggregation) based on a max or min value of a particular product.
-
+This cookbook entry uses the publicly distributed `SFREFL` `PACE-OCI` `level-2` file which contains the relevant rhos wavelength products for creating True Color imagery.  If this is not available, then a level-2 file can be generated with l2gen to produce these rhos products.  Other cookbook entries will investigate this approach.  Also note that this is a single level-2 scene.  Multiple level-2 scenes would be similar provided that they are in a single orbit, but multiply scenes spanning multiple orbits would be impacted by cloud movement between orbits.  Multi level-2 scenes will be investigated in other cookbook entries.
 
 
 
