@@ -168,7 +168,8 @@ Run the science processor `l2bin` (with full quality masking).
 Here's the filled out `l2bin` GUI:
 
 <p align="center">
-<img alt="Screenshot 2026-11-06 at 11 58 57 AM" src="https://github.com/user-attachments/assets/29a1116c-988b-4ea0-b8d4-1119d0469f2e" />
+<img width="975" alt="Screenshot 2026-12-02 at 9 29 29 AM" src="https://github.com/user-attachments/assets/0424b763-12d1-4d73-bcd4-0a22a196d26f" />
+
 </p>
 
 
@@ -202,7 +203,8 @@ Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `
 Here's the filled out `l3mapgen` GUI:
 
 <p align="center">
-<img alt="l3mapgen_full_masking" src="https://github.com/user-attachments/assets/44a48d9f-f8e3-44a0-9516-5d0be8a46e40" />
+<img width="1131"  alt="Screenshot 2026-12-02 at 9 30 06 AM" src="https://github.com/user-attachments/assets/bdce6091-3e36-4e70-896b-af312a46d1d8" />
+
 </p>
 
 ## Concluding Note: 
