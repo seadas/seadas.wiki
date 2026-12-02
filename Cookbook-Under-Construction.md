@@ -32,10 +32,10 @@
 **Challenges:** When creating True Color imagery (in the sense of depicting what the Earth looks from space with all its intervening atmosphere, aerosols, clouds retained) it is in general desirable to include all available data and by default a lot of data will get masked.  This example will only mask out data which has bad navigation.  This particular scene does include a tilt maneuver (in which case it the affected pixels would get the `level-2` flag `NAVWARN`) and this example will not mask out the tilt maneuver.
 
 
-To illustrate the spectrum of flag masking levels, if the default full science quality masking were applied, then the same scene would look like the image below (True Color image of `rhos` products is shown in image).  
+To illustrate the spectrum of flag masking levels, if the default full science quality masking were applied, then the same scene would look like the image below (True Color image of `rhos` products is shown in image).  Of note in this case, is that pixels affected by properties such as land, clouds, high scan angle, and tilt maneuver data get masked out.
 <p align="center">
 
-<img height="450" alt="PACE_OCI_20250625T095156_L3m_DAY_rhos_defaultFlags_RGB" src="https://github.com/user-attachments/assets/7c1d2970-582a-4613-a0be-4e428d3b71fd" />
+<img height="400" alt="PACE_OCI_20250625T095156_L3m_DAY_rhos_defaultFlags_RGB" src="https://github.com/user-attachments/assets/7c1d2970-582a-4613-a0be-4e428d3b71fd" />
 
 </p>
 
