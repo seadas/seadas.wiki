@@ -92,18 +92,30 @@ Command:
 l2bin par=l2bin_rhos.par
 ```
 
-Contents of text-based file `l2bin_rhos.par`:
+Contents of text-based file `l2bin_rhos.par` (Scenario 1):
 ```
-ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.SFREFL.V3_1.nc
-ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.rhos.nc
+ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
+ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a_limitedFlags.nc
 prodtype=regional
-l3bprod=rhos
-output_wavelengths=465,555,620
-flaguse=NAVFAIL,ATMFAIL
+l3bprod=chlor_a
+flaguse=ATMFAIL,LAND,HILT,CLDICE,LOWLW,CHLWARN,CHLFAIL,MAXAERITER,HISOLZEN,NAVFAIL,FILTER
 resolution=1
 area_weighting=2
 rowgroup=2000
 ```
+
+Contents of text-based file `l2bin_rhos.par` (Scenario 2):
+```
+ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
+ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a_limitedFlags.nc
+prodtype=regional
+l3bprod=chlor_a
+flaguse=ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT
+resolution=1
+area_weighting=2
+rowgroup=2000
+```
+
 
 > [!CAUTION] 
 > * You should in general always use the full path name to the file.  However, using just the file name without the path will work provided you run this at the command line from the same directory as the input files.  Most likely the GUI will fail to load if the full pathname is not included.
