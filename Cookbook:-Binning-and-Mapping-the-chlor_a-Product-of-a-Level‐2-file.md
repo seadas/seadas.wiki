@@ -27,9 +27,8 @@
 </p>
 
 
-**Output 1:** Limited flag masking: A `level-3 binned` file and a `level-3 mapped` file.  
-The masking quality restriction is less than that of the default masks for more retrievals.  This scenario uses all the default mask, except 
-STRAYLIGHT, COCCOLITH, HISATZEN, NAVWARN, HIGLINT.
+**Output 1 (Limited flag masking):** A `level-3 binned` file and a `level-3 mapped` file.  
+The masking quality restriction is less than that of the default masks for more retrievals.  This scenario masks out all the default science quality flags except for `STRAYLIGHT`, `COCCOLITH`, `HISATZEN`, `NAVWARN`, `HIGLINT`.
 
 The resultant `level-3 mapped` file will look like this (Image is of `chlor_a` product):
  
@@ -40,9 +39,9 @@ The resultant `level-3 mapped` file will look like this (Image is of `chlor_a` p
 
 
 
-**Output 2:** Full (default) flag masking: A `level-3 binned` file and a `level-3 mapped` file.  
+**Output 2 (Full flag masking):** A `level-3 binned` file and a `level-3 mapped` file.  
 
-The above example masks out using all the default flags.  
+This example masks out using all the default flags.  
 
 The resultant `level-3 mapped` file will look like this (Image is of `chlor_a` product):
 
