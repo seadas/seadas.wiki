@@ -3,7 +3,7 @@
 ## Overview: 
 
 
-**Goal and Specifics:** Bin and map the `chlor_a` product of a `PACE-OCI` `level-2` file.
+**Goal and Specifics:** Bin and map the `chlor_a` product of a `PACE-OCI` `level-2` file with a focus on flag masking.
 
   * Use a publicly distributed `PACE-OCI` `level-2` `BGC` file
   * Use the `chlor_a` product.
