@@ -19,7 +19,9 @@
 **Input:** `PACE-OCI` `level-2` `BGC` file (Image of `chlor_a` product is shown below).  
 
 <p align="center">
-<img width="300" alt="PACE_OCI_20250625T095156_L2_SFREFL_V3_1_RGB" src="https://github.com/user-attachments/assets/119120e9-cca9-4f43-8618-276c9ea2f7ac" />
+
+<img height="500" alt="PACE_OCI_20250625T095156_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/d8d08652-9bec-4140-9c01-f36efa02ac87" />
+
 </p>
 
 
