@@ -19,7 +19,8 @@
 **Input:** `PACE-OCI` `level-2` `BGC` file (Image of `chlor_a` product is shown below).  
 
 <p align="center">
-<img height="500" alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_limitedFlags_chlor_a" src="https://github.com/user-attachments/assets/0a206c06-c47c-4e21-9f94-b031664d8fdc" />
+
+<img height="500" alt="PACE_OCI_20250625T095156_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/c2617ea0-cc2f-44a8-8d8d-2bf2802a37c8" />
 
 
 </p>
@@ -28,7 +29,7 @@
 **Output:** A `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file (with full science quality masking) will look like this (Image is of `chlor_a` product):
  
 <p align="center">
-<img  height="500" alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_defaultFlags_chlor_a" src="https://github.com/user-attachments/assets/76dda22b-efd7-4905-823e-2dc5c23d4576" />
+<img height="500" alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_limitedFlags_chlor_a" src="https://github.com/user-attachments/assets/0a206c06-c47c-4e21-9f94-b031664d8fdc" />
 
 </p>
 
@@ -40,7 +41,8 @@ The above example masks out all the default flags.  This masking quality restric
 
 <p align="center">
 
-<img height="400" alt="PACE_OCI_20250625T095156_L3m_DAY_rhos_defaultFlags_RGB" src="https://github.com/user-attachments/assets/7c1d2970-582a-4613-a0be-4e428d3b71fd" />
+<img  height="500" alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_defaultFlags_chlor_a" src="https://github.com/user-attachments/assets/76dda22b-efd7-4905-823e-2dc5c23d4576" />
+
 
 </p>
 
