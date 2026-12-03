@@ -9,7 +9,7 @@
   * Use the `chlor_a` product.
   * Maintain near-native resolution (in this case 1km).
   * Use the science processors: l2bin and l3mapgen.
-  * Scenarios:
+  * Two flagging scenarios:
     * Scenario 1: Apply limited flag masking to preserve much of the level-2 data.
     * Scenario 2: Apply full science quality flag masking.
 
@@ -20,17 +20,19 @@
 **Input:** `PACE-OCI` `level-2` `BGC` file (Image of `chlor_a` product is shown below).  
 
 <p align="center">
-
 <img height="500" alt="PACE_OCI_20250625T095156_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/c2617ea0-cc2f-44a8-8d8d-2bf2802a37c8" />
-
-
 </p>
+
+> [!NOTE]
+>* Input `level-2` file used in this cookbook entry (link could be subject to change):
+>    * [PACE_OCI.20250625T095156.L2.SFREFL.V3_1.nc](https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250625T095156.L2.SFREFL.V3_1.nc)
+
 
 
 **Output 1 (Limited flag masking):** A `level-3 binned` file and a `level-3 mapped` file.  
-The masking quality restriction is less than that of the default masks for more retrievals.  This scenario masks out all the default science quality flags except for `STRAYLIGHT`, `COCCOLITH`, `HISATZEN`, `NAVWARN`, `HIGLINT`.
+For this scenario, the applied flag masking restriction is less than that of the full science quality (default) masking.  The advantage is getting more retrievals to better retain much of the source level-2 data.  This scenario masks out all the default science quality flags except for `STRAYLIGHT`, `COCCOLITH`, `HISATZEN`, `NAVWARN`, `HIGLINT`.
 
-The resultant `level-3 mapped` file will look like this (Image is of `chlor_a` product):
+The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
  
 <p align="center">
 <img height="500" alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_limitedFlags_chlor_a" src="https://github.com/user-attachments/assets/0a206c06-c47c-4e21-9f94-b031664d8fdc" />
@@ -40,10 +42,9 @@ The resultant `level-3 mapped` file will look like this (Image is of `chlor_a` p
 
 
 **Output 2 (Full flag masking):** A `level-3 binned` file and a `level-3 mapped` file.  
+This scenario applies full science quality (default) masking.  
 
-This example masks out using all the default flags.  
-
-The resultant `level-3 mapped` file will look like this (Image is of `chlor_a` product):
+The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
 
 <p align="center">
 
@@ -54,9 +55,6 @@ The resultant `level-3 mapped` file will look like this (Image is of `chlor_a` p
 
 
 
-> [!NOTE]
->* Input `level-2` file used in this cookbook entry (link could be subject to change):
->    * [PACE_OCI.20250625T095156.L2.SFREFL.V3_1.nc](https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250625T095156.L2.SFREFL.V3_1.nc)
 
 
 
