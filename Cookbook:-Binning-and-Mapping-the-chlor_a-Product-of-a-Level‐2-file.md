@@ -89,10 +89,10 @@ Run the science processor `l2bin` (with limited quality masking).
 
 Command:
 ```
-l2bin par=l2bin_rhos.par
+l2bin par=l2bin_chlor_a.par
 ```
 
-Contents of text-based file `l2bin_rhos.par` (Scenario 1):
+Contents of text-based file `l2bin_chlor_a.par` (Scenario 1):
 ```
 ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
 ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a_limitedFlags.nc
@@ -104,7 +104,7 @@ area_weighting=2
 rowgroup=2000
 ```
 
-Contents of text-based file `l2bin_rhos.par` (Scenario 2):
+Contents of text-based file `l2bin_chlor_a.par` (Scenario 2):
 ```
 ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
 ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a_limitedFlags.nc
@@ -136,19 +136,18 @@ Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `
 
 Command:
 ```
-l3mapgen par=l3mapgen_rhos.par
+l3mapgen par=l3mapgen_chlor_a.par
 ```
 
-Contents of text-based file `l3mapgen_rhos.par`:
+Contents of text-based file `l3mapgen_chlor_a.par` (Same for both Scenario 1 and Scenario 2):
 ```
-ifile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.rhos.nc
-ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3m.DAY.rhos.nc
-product=rhos
+ifile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a.nc
+ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3m.DAY.chlor_a.nc
+product=chlor_a
 projection=platecarree
 resolution=1km
 interp=area
 num_cache=2000
-
 ```
 
 > [!NOTE]
