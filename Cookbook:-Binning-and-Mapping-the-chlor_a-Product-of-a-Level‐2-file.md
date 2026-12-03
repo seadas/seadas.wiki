@@ -19,8 +19,8 @@
 **Input:** `PACE-OCI` `level-2` `BGC` file (Image of `chlor_a` product is shown below).  
 
 <p align="center">
+<img height="500" alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_limitedFlags_chlor_a" src="https://github.com/user-attachments/assets/0a206c06-c47c-4e21-9f94-b031664d8fdc" />
 
-<img height="500" alt="PACE_OCI_20250625T095156_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/d8d08652-9bec-4140-9c01-f36efa02ac87" />
 
 </p>
 
@@ -28,7 +28,8 @@
 **Output:** A `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file (with full science quality masking) will look like this (Image is of `chlor_a` product):
  
 <p align="center">
-<img height="450" alt="PACE_OCI_20250625T095156_L3m_DAY_rhos_RGB" src="https://github.com/user-attachments/assets/883a0cd3-d22d-4237-9b65-5ad664903c3c" />
+<img  height="500" alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_defaultFlags_chlor_a" src="https://github.com/user-attachments/assets/76dda22b-efd7-4905-823e-2dc5c23d4576" />
+
 </p>
 
 **Alternative with Full default Science Masking:** 
