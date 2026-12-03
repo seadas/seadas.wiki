@@ -8,9 +8,10 @@
   * Use a publicly distributed `PACE-OCI` `level-2` `BGC` file
   * Use the `chlor_a` product.
   * Maintain near-native resolution (in this case 1km).
-  * Apply full science quality flag masking.
-  * Show alternative approach with limited flag masking to preserve more data.
-  * Use the science processors: l2bin and l3mapgen
+  * Uses the science processors: l2bin and l3mapgen.
+  * Examples:
+    * Example 1: Apply limited flag masking to preserve much of the level-2 data.
+    * Example 2: Apply full science quality flag masking.
 
 
  
