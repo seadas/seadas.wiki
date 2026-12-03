@@ -29,10 +29,12 @@
 
 
 
-**Output (Scenario 1 - Limited flag masking):** A `level-3 binned` file and a `level-3 mapped` file.  
+**Output (Scenario 1 - Limited flag masking):** 
+ 
+
 For this scenario, the applied flag masking restriction is less than that of the full science quality (default) masking.  The advantage is getting more retrievals to better retain much of the source level-2 data.  This scenario masks out all the default science quality flags except for `STRAYLIGHT`, `COCCOLITH`, `HISATZEN`, `NAVWARN`, `HIGLINT`.
 
-The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
+Output files are a `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
  
 <p align="center">
 <img height="500" alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_limitedFlags_chlor_a" src="https://github.com/user-attachments/assets/0a206c06-c47c-4e21-9f94-b031664d8fdc" />
@@ -41,10 +43,10 @@ The resultant `level-3 mapped` file will look like this (image is of `chlor_a` p
 
 
 
-**Output (Scenario 2 - Full science quality flag masking):** A `level-3 binned` file and a `level-3 mapped` file.  
+**Output (Scenario 2 - Full science quality flag masking):**  
 This scenario applies full science quality (default) masking.  
 
-The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
+Output files are a `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
 
 <p align="center">
 
