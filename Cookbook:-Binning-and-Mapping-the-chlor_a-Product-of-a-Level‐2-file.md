@@ -95,6 +95,13 @@ Command (Scenario 1 - Limited Flag Masking):
 l2bin par=l2bin_chlor_a_limitedFlags.par
 ```
 
+
+Command (Scenario 2 - Full Flag Masking):
+```
+l2bin par=l2bin_chlor_a_fullFlags.par
+```
+
+
 Contents of text-based file `l2bin_chlor_a_limitedFlags.par`:
 ```
 ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
@@ -108,11 +115,6 @@ rowgroup=2000
 ```
 
 
-
-Command (Scenario 2 - Full Flag Masking):
-```
-l2bin par=l2bin_chlor_a_fullFlags.par
-```
 
 Contents of text-based file `l2bin_chlor_a_fullFlags.par`:
 ```
