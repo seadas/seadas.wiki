@@ -160,12 +160,10 @@ num_cache=2000
 ```
 
 > [!NOTE]
-> * If `product` is not specified then it will map all the products found in the input `level-3 binned` file(s)
-> * The parameter `projection` has been set to `albersconic` since this is a northern scene and this will display the scene more clearly and naturally than `platecarree` would.  
+> * If `product` is not specified then it will map all the products found in the input `level-3 binned` file(s).  Note that there is inconsistency between the processors in that the name `product` is used in `l3mapgen`, whereas the same field is called `l3bprod` in `l2bin`.
+> * The parameter `projection` has been set to `platecarree` because it is a simple and common projection.  There are better projections available to use, but map projections will be the focus of other cookbook entries.
 > * The parameter `num_cache` is increased here (instead of using the smaller default) to improve performance when run for many files at high resolution.
 
-> [!TIP]
-> * The `albersconic` projection (as used here without the added parameters) is dynamically determined based on the geographic bounds on the  level-3 binned file.  In this case it uses: `projection="+proj=aea +ellps=WGS84 +datum=WGS84 +lon_0=-19.730164 +lat_0=63.625000 +lat_1=42.890625 +lat_2=84.359375"`. If a consistent projection is desired, you can specify the full proj string, (for example: `projection="+proj=aea +lon_0=-20.0 +lat_0=60.0 +lat_1=50.0 +lat_2=70.0"`).
 
 
 
