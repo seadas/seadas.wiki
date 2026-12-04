@@ -179,16 +179,21 @@ Run the science processor `l2bin` (with full quality masking).
 
 * Open `l2bin GUI` (located at `Menu > SeaDAS-Toolbox > SeaDAS Processors > l2bin`)
 * Select/specify the following:
-  * `ifile` = `[full_path_to_file]PACE_OCI.20250625T095156.L2.SFREFL.V3_1.nc`
-  * `l3bprod` = `rhos`
-  * `output_wavelengths` = `465,555,620`
+  * `ifile` = `[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc`
+  * `prodtype` = `regional`
+  * `l3bprod` = `chlor_a`
   * `resolution` = `1` 
   * `area_weighting` = `2`
   * `rowgroup` = `2000` 
-  * `ofile` = `[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.rhos.nc`
-* The following gets auto-filled when 'ifile` or `suite` is selected:
-  * `flaguse` = `NAVFAIL,ATMFAIL`
   * `prodtype` = `regional` 
+  * `ofile` = `[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a.nc`
+
+
+For scenario 1 (Limited Flag Masking):
+ * flaguse=ATMFAIL,LAND,HILT,CLDICE,LOWLW,CHLWARN,CHLFAIL,MAXAERITER,HISOLZEN,NAVFAIL,FILTER
+For scenario 2 (Full Flag Masking):
+  * `flaguse` = `ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT`
+
 * Click `Run`
 
 
