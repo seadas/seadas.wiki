@@ -67,13 +67,16 @@ Output files are a `level-3 binned` file and a `level-3 mapped` file.  The resul
 
 **Step 1:**
 <p align="center">
-<img width="571" alt="Screenshot 2026-12-02 at 8 04 33 AM" src="https://github.com/user-attachments/assets/4bf63e1b-c3a5-4584-8ad2-a494953798b9" />
+
+<img width="583" alt="Screenshot 2026-12-04 at 10 14 02 AM" src="https://github.com/user-attachments/assets/b972ecbd-dcb0-4e95-b24a-71d9e054cba7" />
+
 
 </p>
 
 **Step 2:**
 <p align="center">
-<img width="697"  alt="Screenshot 2026-12-02 at 8 04 41 AM" src="https://github.com/user-attachments/assets/9c9c63a8-6703-46d2-891a-a26590e49f75" />
+<img width="670" alt="Screenshot 2026-12-04 at 10 14 09 AM" src="https://github.com/user-attachments/assets/46a6ab64-332d-4da4-aab1-ede5ca819c94" />
+
 
 </p>
 
