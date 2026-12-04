@@ -190,7 +190,7 @@ rowgroup=2000
 ```
 
 
-> [!ALERT] 
+> [!WARNING] 
 > * For input and output files, you should in general always use the full path name to the file.  However, using just the file name without the path will work provided you run this at the command line from within the same directory as the input file.  Most likely the GUI will fail to load if the full pathname is not included.
 
 
