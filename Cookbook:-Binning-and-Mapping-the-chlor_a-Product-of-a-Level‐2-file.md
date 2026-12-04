@@ -92,7 +92,7 @@ Output files are a `level-3 binned` file and a `level-3 mapped` file.  The resul
 <a name="Step1"></a>
 ### Step 1 (Command Line): 
 
-Run the science processor `l2bin` (with desired flags set for masking).  The two scenarios presented here differ only in the setting of the parameter `flaguse`.
+Run the science processor `l2bin` (with desired flags set for masking) to create a `level-3 binned` file.  The two scenarios presented here differ only in the setting of the parameter `flaguse`.
 
 Command:
 ```
@@ -101,7 +101,7 @@ l2bin par=l2bin.par
 
 Contents of text-based file `l2bin.par`:
 
-Scenario 1:
+Scenario 1 (Limited Flag Masking):
 ```
 ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
 ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a.nc
@@ -114,7 +114,7 @@ rowgroup=2000
 ```
 
 
-Scenario 2:
+Scenario 2 (Full Flag Masking):
 ```
 ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
 ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a.nc
@@ -133,7 +133,7 @@ rowgroup=2000
 
 > [!NOTE]
 > * If `l3bprod` is not specified then it will bin all the products found in the input `level-2` file(s)
-> * If `flaguse` is not specified then the defaults will be used.  For clarity the `flaguse` is filled out here in both scenarios.  The difference in scenario 1 and scenario 2 being that scenario 2 additionaly masks out `STRAYLIGHT`, `COCCOLITH`, `HISATZEN`, `NAVWARN`, `HIGLINT`.
+> * If `flaguse` is not specified then the defaults will be used.  For clarity the `flaguse` is filled out here in both scenarios.  The difference in scenario 1 and scenario 2 being that scenario 2 additionally masks out `STRAYLIGHT`, `COCCOLITH`, `HISATZEN`, `NAVWARN`, `HIGLINT`.
 > * The parameter `area_weighting` is set to `2` (`pixel bounding box`) since the binning resolution is close to or higher than the native resolution of the input `level-2` file(s).  
 > * The parameter `rowgroup` is increased here (instead of using the smaller default) to improve performance when run at high resolution for many files.
 
@@ -141,7 +141,7 @@ rowgroup=2000
 <a name="Step2"></a>
 ### Step 2 (Command Line): 
 
-Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `level-3 binned` file.
+Run the science processor `l3mapgen` to create a `level-3 mapped` file.
 
 Command:
 ```
