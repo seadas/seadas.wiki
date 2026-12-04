@@ -109,7 +109,7 @@ rowgroup=2000
 Contents of text-based file `l2bin_chlor_a.par` (Scenario 2):
 ```
 ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
-ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a_limitedFlags.nc
+ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a_fullFlags.nc
 prodtype=regional
 l3bprod=chlor_a
 flaguse=ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT
