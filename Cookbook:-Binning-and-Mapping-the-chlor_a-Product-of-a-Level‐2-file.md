@@ -96,10 +96,10 @@ Run the science processor `l2bin` (with desired flags set for masking).  The two
 
 Command:
 ```
-l2bin par=l2bin_chlor_a.par
+l2bin par=l2bin.par
 ```
 
-Contents of text-based file `l2bin_chlor_a.par`:
+Contents of text-based file `l2bin.par`:
 
 Scenario 1:
 ```
@@ -145,10 +145,10 @@ Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `
 
 Command:
 ```
-l3mapgen par=l3mapgen_chlor_a.par
+l3mapgen par=l3mapgen.par
 ```
 
-Contents of text-based file `l3mapgen_chlor_a.par` (Same for both Scenario 1 and Scenario 2):
+Contents of text-based file `l3mapgen.par` (Same for both Scenario 1 and Scenario 2):
 ```
 ifile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a.nc
 ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3m.DAY.chlor_a.nc
