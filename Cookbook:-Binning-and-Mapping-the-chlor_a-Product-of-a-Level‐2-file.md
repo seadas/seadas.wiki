@@ -83,69 +83,6 @@ Output files are a `level-3 binned` file and a `level-3 mapped` file.  The resul
 
 
 
-## Running from the command line:
-
-<a name="Step1"></a>
-### Step 1 (Command Line): 
-
-Run the science processor `l2bin`.
-
-Command (Scenario 1 - Limited Flag Masking):
-```
-l2bin par=l2bin_chlor_a_limitedFlags.par
-```
-
-
-Command (Scenario 2 - Full Flag Masking):
-```
-l2bin par=l2bin_chlor_a_fullFlags.par
-```
-
-
-Contents of text-based file `l2bin_chlor_a_limitedFlags.par`:
-```
-ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
-ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a_limitedFlags.nc
-prodtype=regional
-l3bprod=chlor_a
-flaguse=ATMFAIL,LAND,HILT,CLDICE,LOWLW,CHLWARN,CHLFAIL,MAXAERITER,HISOLZEN,NAVFAIL,FILTER
-resolution=1
-area_weighting=2
-rowgroup=2000
-```
-
-
-
-Contents of text-based file `l2bin_chlor_a_fullFlags.par`:
-```
-ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
-ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a_fullFlags.nc
-prodtype=regional
-l3bprod=chlor_a
-flaguse=ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT
-resolution=1
-area_weighting=2
-rowgroup=2000
-```
-
-
-> [!CAUTION] 
-> * You should in general always use the full path name to the file.  However, using just the file name without the path will work provided you run this at the command line from the same directory as the input files.  Most likely the GUI will fail to load if the full pathname is not included.
-
-
-> [!NOTE]
-> * If `l3bprod` is not specified then it will bin all the products found in the input `level-2` file(s)
-> * The product `rhos` is a 3D product which is governed by the wavelengths in `output_wavelengths`.  So this example will limit the binned output to just 465nm, 555nm and 620nm wavelengths (which will serve as the basis for producing the True Color RGB image).  If `output_wavelengths` is not specified then all wavelengths in the `level-2` file will be retained in the `level-3 binned` file.
-> * If `flaguse` is not specified then the defaults will be used.  The `flaguse` entry shown in this example is only NAVFAIL and ATMFAIL, so essentially everything that can be binned gets binned.
-> * The parameter `area_weighting` is set to `2` (`pixel bounding box`) since the binning resolution is close to or higher than the native resolution of the input `level-2` file(s).  
-> * The parameter `rowgroup` is increased here (instead of using the smaller default) to improve performance when run at high resolution for many files.
-
-
-
-
-
-
-
 
 
 
@@ -155,7 +92,7 @@ rowgroup=2000
 <a name="Step1"></a>
 ### Step 1 (Command Line): 
 
-Run the science processor `l2bin` (with desired flags set for masking).
+Run the science processor `l2bin` (with desired flags set for masking).  The two scenarios presented here differ only in the setting of the parameter `flaguse`.
 
 Command:
 ```
@@ -191,13 +128,12 @@ rowgroup=2000
 
 
 > [!WARNING] 
-> * For input and output files, you should in general always use the full path name to the file.  However, using just the file name without the path will work provided you run this at the command line from within the same directory as the input file.  Most likely the GUI will fail to load if the full pathname is not included.
+> * For `ifile` and `ofile`, you should in general always specify the full path name to the file.  When running from the command line, you can use just the file name without including the path provided that you run this from within the same directory as the input file.  Running from the GUI will likely require the full pathname.
 
 
 > [!NOTE]
 > * If `l3bprod` is not specified then it will bin all the products found in the input `level-2` file(s)
-> * The product `rhos` is a 3D product which is governed by the wavelengths in `output_wavelengths`.  So this example will limit the binned output to just 465nm, 555nm and 620nm wavelengths (which will serve as the basis for producing the True Color RGB image).  If `output_wavelengths` is not specified then all wavelengths in the `level-2` file will be retained in the `level-3 binned` file.
-> * If `flaguse` is not specified then the defaults will be used.  The `flaguse` entry shown in this example is only NAVFAIL and ATMFAIL, so essentially everything that can be binned gets binned.
+> * If `flaguse` is not specified then the defaults will be used.  For clarity the `flaguse` is filled out here in both scenarios.  The difference in scenario 1 and scenario 2 being that scenario 2 additionaly masks out `STRAYLIGHT`, `COCCOLITH`, `HISATZEN`, `NAVWARN`, `HIGLINT`.
 > * The parameter `area_weighting` is set to `2` (`pixel bounding box`) since the binning resolution is close to or higher than the native resolution of the input `level-2` file(s).  
 > * The parameter `rowgroup` is increased here (instead of using the smaller default) to improve performance when run at high resolution for many files.
 
