@@ -155,7 +155,7 @@ rowgroup=2000
 <a name="Step1"></a>
 ### Step 1 (Command Line): 
 
-Run the science processor `l2bin` (with limited quality masking).
+Run the science processor `l2bin` (with desired flags set for masking).
 
 Command:
 ```
@@ -190,8 +190,8 @@ rowgroup=2000
 ```
 
 
-> [!CAUTION] 
-> * You should in general always use the full path name to the file.  However, using just the file name without the path will work provided you run this at the command line from the same directory as the input files.  Most likely the GUI will fail to load if the full pathname is not included.
+> [!ALERT] 
+> * For input and output files, you should in general always use the full path name to the file.  However, using just the file name without the path will work provided you run this at the command line from within the same directory as the input file.  Most likely the GUI will fail to load if the full pathname is not included.
 
 
 > [!NOTE]
