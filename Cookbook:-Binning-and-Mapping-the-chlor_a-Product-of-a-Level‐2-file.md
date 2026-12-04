@@ -82,6 +82,61 @@ Output files are a `level-3 binned` file and a `level-3 mapped` file.  The resul
 
 
 
+
+## Running from the command line:
+
+<a name="Step1"></a>
+### Step 1 (Command Line): 
+
+Run the science processor `l2bin`.
+
+Command (Scenario 1 - Limited Flag Masking):
+```
+l2bin par=l2bin_chlor_a.par
+```
+
+Contents of text-based file `l2bin_chlor_a.par` (Scenario 1):
+```
+ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
+ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a_limitedFlags.nc
+prodtype=regional
+l3bprod=chlor_a
+flaguse=ATMFAIL,LAND,HILT,CLDICE,LOWLW,CHLWARN,CHLFAIL,MAXAERITER,HISOLZEN,NAVFAIL,FILTER
+resolution=1
+area_weighting=2
+rowgroup=2000
+```
+
+
+
+Command (Scenario 2 - Full Flag Masking):
+```
+l2bin par=l2bin_chlor_a.par
+```
+
+Contents of text-based file `l2bin_chlor_a.par` (Scenario 1):
+```
+ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
+ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a_limitedFlags.nc
+prodtype=regional
+l3bprod=chlor_a
+flaguse=ATMFAIL,LAND,HILT,CLDICE,LOWLW,CHLWARN,CHLFAIL,MAXAERITER,HISOLZEN,NAVFAIL,FILTER
+resolution=1
+area_weighting=2
+rowgroup=2000
+```
+
+
+
+
+
+
+
+
+
+
+
+
 ## Running from the command line:
 
 <a name="Step1"></a>
