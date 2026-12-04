@@ -165,7 +165,7 @@ num_cache=2000
 > [!NOTE]
 > * If `product` is not specified then it will map all the products found in the input `level-3 binned` file(s).  Note that there is inconsistency between the processors in that the name `product` is used in `l3mapgen`, whereas the same field is called `l3bprod` in `l2bin`.
 > * The parameter `projection` has been set to `platecarree` because it is a simple and common projection.  There are better projections available to use, but map projections will be the focus of other cookbook entries.
-> * The parameter `num_cache` is increased here (instead of using the smaller default) to improve performance when run for many files at high resolution.
+> * The parameter `num_cache` is increased here (instead of using the smaller default setting) to improve performance when run for many files at high resolution.
 
 
 
