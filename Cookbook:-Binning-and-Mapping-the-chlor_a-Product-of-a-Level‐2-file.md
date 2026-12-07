@@ -117,7 +117,7 @@ l2bin par=l2bin.par
 
 Contents of text-based file `l2bin.par` (only `flaguse` differs between all scenarios):
 
-* Scenario 1 (Limited Flag Masking):
+* Scenario 1 - Limited Flag Masking:
 ```
 ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
 ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a.nc
@@ -130,7 +130,7 @@ rowgroup=2000
 ```
 
 
-* Scenario 2 (Default Flag Masking):
+* Scenario 2 - Default Flag Masking:
 ```
 ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
 ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a.nc
@@ -142,7 +142,7 @@ area_weighting=2
 rowgroup=2000
 ```
 
-* Scenario 3 (Extensive Flag Masking):
+* Scenario 3 - Extensive Flag Masking:
 ```
 ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
 ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a.nc
@@ -219,16 +219,15 @@ Run the science processor `l2bin` (with full quality masking).
   * `ofile` = `[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a.nc`
 
 
-For scenario 1 (Limited Flag Masking):
- * `flaguse` = `NAVFAIL,ATMFAIL`
+  * Scenario 1 - Limited Flag Masking:
+    * `flaguse` = `NAVFAIL,ATMFAIL`
 
-For scenario 2 (Default Flag Masking):
-  * `flaguse` = `ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT`
-> [!NOTE]
-> The parameter `flaguse` gets auto-filled by the SeaDAS GUI (but shown is here for reference).
+  *Scenario 2 - Default Flag Masking (gets auto-filled by the SeaDAS GUI, but shown is here for reference):
+    * `flaguse` = `ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT`
 
-For scenario 3 (Extensive Flag Masking):
-  * `flaguse` = `ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT,MODGLINT,ABSAER,TURBIDW,OPSHAL`
+
+  * Scenario 3 - Extensive Flag Masking:
+    * `flaguse` = `ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT,MODGLINT,ABSAER,TURBIDW,OPSHAL`
 
 
 * Click `Run`
