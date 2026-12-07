@@ -31,13 +31,14 @@
 
 **Output (Scenario 1 - Limited flag masking):** 
  
+For this scenario, the applied flag masking restriction is much less than that of the full science quality (default) masking retaining all the data present in the level-2 file.  The advantage is getting more retrievals to better retain much of the source level-2 data.  This scenario will mask out only `NAVFAIL` and `ATMFAIL`.  Of note is that for any standard `level-2` `BGC` file, flags such as `HILT`, `CLDICE` and `LAND` have already been masked out in the original creation of the `level-2` file, so their further inclusion would be superfluous.
 
-For this scenario, the applied flag masking restriction is less than that of the full science quality (default) masking.  The advantage is getting more retrievals to better retain much of the source level-2 data.  This scenario masks out all the default science quality flags except for `STRAYLIGHT`, `COCCOLITH`, `HISATZEN`, `NAVWARN`, `HIGLINT`.
+
 
 Output files are a `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
  
 <p align="center">
-<img height="500" alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_limitedFlags_chlor_a" src="https://github.com/user-attachments/assets/0a206c06-c47c-4e21-9f94-b031664d8fdc" />
+<img width="500" alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_limitedFlags_chlor_a" src="https://github.com/user-attachments/assets/209aab0c-f883-4bb7-96f8-757eef7bfc70" />
 
 </p>
 
@@ -52,6 +53,7 @@ Output files are a `level-3 binned` file and a `level-3 mapped` file.  The resul
 
 <img  height="500" alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_defaultFlags_chlor_a" src="https://github.com/user-attachments/assets/76dda22b-efd7-4905-823e-2dc5c23d4576" />
 
+For this particular scene, applying the `HISATZEN` flag has significantly reduced the east-west extent of the scene, and applying the `COCCOLITH` flag has removed most of the data in the Black Sea.
 
 </p>
 
