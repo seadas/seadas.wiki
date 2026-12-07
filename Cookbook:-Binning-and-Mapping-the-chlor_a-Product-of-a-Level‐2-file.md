@@ -224,6 +224,8 @@ For scenario 1 (Limited Flag Masking):
 
 For scenario 2 (Default Flag Masking):
   * `flaguse` = `ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT`
+> [NOTE!]
+> The parameter `flaguse` gets auto-filled by the SeaDAS GUI (but shown is here for reference).
 
 For scenario 3 (Extensive Flag Masking):
   * `flaguse` = `ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT,MODGLINT,ABSAER,TURBIDW,OPSHAL`
