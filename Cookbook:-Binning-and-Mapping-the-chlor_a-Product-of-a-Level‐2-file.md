@@ -3,15 +3,16 @@
 ## Overview: 
 
 
-**Goal and Specifics:** Bin and map the `chlor_a` product of a `PACE-OCI` `level-2` file with a focus on flag masking.
+**Goal and Specifics:** Bin and map the `chlor_a` product of a `PACE-OCI` `level-2` file with a primary focus on flag masking.
 
   * Use a publicly distributed `PACE-OCI` `level-2` `BGC` file
   * Use the `chlor_a` product.
   * Maintain near-native resolution (in this case 1km).
-  * Use the science processors: l2bin and l3mapgen.
-  * Two flagging scenarios:
-    * Scenario 1: Apply limited flag masking to preserve much of the level-2 data.
-    * Scenario 2: Apply full science quality flag masking.
+  * Use the science processors: `l2bin` and `l3mapgen`.
+  * Three flagging scenarios (to help understand the range and effects of flagging):
+    * Scenario 1: Apply limited flag masking (preserves the level-2 data).
+    * Scenario 2: Apply default science quality flag masking.
+    * Scenario 3: Apply extensive flag masking.
 
 
  
@@ -64,14 +65,15 @@ For this particular scene, some key flags causing the difference in scenario 2 o
 
 The inclusion of even more flags along with the default flags, (for example including `MODGLINT`, `ABSAER`, `TURBIDW`, `OPSHAL` along with all the default flags) would further mask out data as can be seen in the resultant `level-3 mapped` file (image is of `chlor_a` product):
 
-
-
-
 <p align="center">
 <img width="500"  alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_moreFlags_chlor_a" src="https://github.com/user-attachments/assets/adc05bc7-ffb4-4bcc-8c9d-5545a1f1afa0" />
 </p>
 
 
+> [!NOTE]
+> A good way to get a handle on what flags are affecting a particular `level-2` file is to view the `level-2` file in the SeaDAS GUI.  
+> * Open `Mask Manager` and toggle the flag mask layers. 
+> * Open `Pixel Info`, click `Flags`, and then hover your mouse over the scene to view all flags set for any particular pixel.   
 
 
 ## Workflow:
