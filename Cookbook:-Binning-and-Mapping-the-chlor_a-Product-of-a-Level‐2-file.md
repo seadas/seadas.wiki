@@ -12,7 +12,7 @@
   * The output files are a `level-3 binned` file and a `level-3 mapped` file.
   * Three flagging scenarios (to help understand the range and effects of flagging):
     * Scenario 1: Apply limited flag masking (preserves the level-2 data).
-    * Scenario 2: Apply default science quality flag masking.
+    * Scenario 2: Apply default flag masking (at `level-3` science quality).
     * Scenario 3: Apply extensive flag masking.
 
 
@@ -43,7 +43,7 @@ The resultant `level-3 mapped` file will look like this (image is of `chlor_a` p
 
 
 
-**Output (Scenario 2 - Default science quality flag masking):**  
+**Output (Scenario 2 - Default flag masking):**  
 This scenario applies full science quality (default) masking.  
 
 The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
