@@ -44,7 +44,7 @@ Output files are a `level-3 binned` file and a `level-3 mapped` file.  The resul
 
 
 
-**Output (Scenario 2 - Full science quality flag masking):**  
+**Output (Scenario 2 - Default science quality flag masking):**  
 This scenario applies full science quality (default) masking.  
 
 Output files are a `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
@@ -60,8 +60,10 @@ For this particular scene, some key flags causing the difference in scenario 2 o
   * The `NAVWARN` flag has removed all the tilt data (near the bottom of the scene), in this case much of the Red Sea.
 
 
+**Output (Scenario 3 - Extensive flag masking):**  
 
-The inclusion of even more flags along with the default flags, for example including `MODGLINT`, `ABSAER`, `TURBIDW`, `OPSHAL` along with all the default flags can further mask out data as seen in this image:
+The inclusion of even more flags along with the default flags, (for example including `MODGLINT`, `ABSAER`, `TURBIDW`, `OPSHAL` along with all the default flags) would further mask out data as can be seen in the resultant `level-3 mapped` file (image is of `chlor_a` product):
+
 
 
 
