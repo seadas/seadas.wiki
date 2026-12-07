@@ -123,11 +123,26 @@ ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
 ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a.nc
 prodtype=regional
 l3bprod=chlor_a
-flaguse=ATMFAIL,LAND,HILT,CLDICE,LOWLW,CHLWARN,CHLFAIL,MAXAERITER,HISOLZEN,NAVFAIL,FILTER
+flaguse=NAVFAIL,ATMFAIL
 resolution=1
 area_weighting=2
 rowgroup=2000
 ```
+
+
+Scenario 2 (Default Flag Masking):
+Use `l2bin.par` shown in Scenario 1 but replace `flaguse` with the following: 
+```
+flaguse=ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT
+```
+
+Scenario 3 (Extensive Flag Masking):
+Use `l2bin.par` shown in Scenario 1 but replace `flaguse` with the following: 
+```
+flaguse=ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT,MODGLINT,ABSAER,TURBIDW,OPSHAL
+```
+
+
 
 
 Scenario 2 (Full Flag Masking):
@@ -141,6 +156,7 @@ resolution=1
 area_weighting=2
 rowgroup=2000
 ```
+
 
 
 > [!WARNING] 
