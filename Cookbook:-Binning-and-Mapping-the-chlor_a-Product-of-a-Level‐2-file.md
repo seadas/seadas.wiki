@@ -31,7 +31,7 @@
 
 
 
-**Output for Scenario 1** - Limited flag masking):
+**Output: Scenario 1** - Limited flag masking:
  
 For this scenario, the applied flag masking restriction is much less than that of the full science quality (default) masking retaining all the data present in the level-2 file.  The advantage is getting more retrievals to better retain much of the source level-2 data.  This scenario will mask out only `NAVFAIL` and `ATMFAIL`.  Of note is that for any standard `level-2` `BGC` file, flags such as `HILT`, `CLDICE` and `LAND` have already been masked out in the original creation of the `level-2` file, so their further inclusion would be superfluous.
 
