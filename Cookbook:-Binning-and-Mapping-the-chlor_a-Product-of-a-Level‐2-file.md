@@ -244,8 +244,6 @@ Here's the filled out `l2bin` GUI (for `Scenario 2` - see above for `flaguse` se
 <p align="center">
 <img width="975"  alt="Screenshot 2026-12-07 at 10 45 49 AM" src="https://github.com/user-attachments/assets/5eff6c0d-3265-4220-a038-00fb29fd37f4" />
 
-
-<img width="975"  alt="Screenshot 2026-12-07 at 10 30 37 AM" src="https://github.com/user-attachments/assets/80472c03-241d-47a7-b9df-7e45b86df792" />
 </p>
 
 
@@ -276,16 +274,17 @@ Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `
 > * For further notes on the parameters see [notes for Step 2](#Step2)
 
 
-Here's the filled out `l3mapgen` GUI (same for a three scenarios):
+Here's the filled out `l3mapgen` GUI (this is the same for all three scenarios):
 
 <p align="center">
 <img width="1131"  alt="Screenshot 2026-12-07 at 10 42 41 AM" src="https://github.com/user-attachments/assets/5bb9d5f8-6640-44b9-85e9-af086a159dcd" />
 
 </p>
 
-## Concluding Note: 
-This cookbook entry uses the publicly distributed `SFREFL` `PACE-OCI` `level-2` file which contains the relevant rhos wavelength products for creating True Color imagery.  If this is not available, then a level-2 file can be generated with l2gen to produce these rhos products.  Other cookbook entries will investigate this approach.  Also note that this is a single level-2 scene.  Multiple level-2 scenes would be similar provided that they are in a single orbit, but multiply scenes spanning multiple orbits would be impacted by cloud movement between orbits.  Multi level-2 scenes will be investigated in other cookbook entries.
+## Concluding Notes and Comments: 
+This cookbook entry deals with binning and mapping the `chlor_a` product as the only product.  If instead, multiple products are binned together, then data retrieval may be lessened due to the nature of the binning algorithm, which enforces that for each pixel being binned, there must be valid data across all the bands being binned.  
 
+The focus of this cookbook entry is flag selection.  Other topics such as using multiple scenes, different products, etc. will be addressed in other cookbook entries.
 
 
 
