@@ -72,7 +72,7 @@ The inclusion of even more flags along with the default flags, (for example incl
 
 > [!TIP]
 > A good way to get a handle on what flags are affecting a particular `level-2` file is to view the `level-2` file in the SeaDAS GUI.  
-> * Open `Mask Manager` and toggle the flag mask layers. 
+> * Open `Mask Manager` and toggle the individual flag mask layers to see all pixels affected by the selected flag.
 > * Open `Pixel Info`, click `Flags`, and then hover your mouse over the scene to view all flags set for any particular pixel.   
 
 
