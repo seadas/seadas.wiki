@@ -53,7 +53,7 @@ The resultant `level-3 mapped` file will look like this (image is of `chlor_a` p
 </p>
 
 
-For this particular scene, some key flags causing the difference in scenario 2 over scenario 1 are:
+For this particular scene, some key flags causing the difference in **Scenario 2** over **Scenario 1** are:
   * The `HISATZEN` flag has significantly reduced the east-west extent of the scene.
   * The `COCCOLITH` flag has removed much of the data in the Black Sea.
   * The `NAVWARN` flag has removed all the tilt data (near the bottom of the scene), in this case much of the Red Sea.
