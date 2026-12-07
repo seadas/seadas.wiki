@@ -117,7 +117,7 @@ l2bin par=l2bin.par
 
 Contents of text-based file `l2bin.par`:
 
-Scenario 1 (Limited Flag Masking):
+* Scenario 1 (Limited Flag Masking):
 ```
 ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
 ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a.nc
@@ -130,16 +130,30 @@ rowgroup=2000
 ```
 
 
-Scenario 2 (Default Flag Masking):
-Use `l2bin.par` shown in Scenario 1 but replace `flaguse` with the following: 
+* Scenario 2 (Default Flag Masking):
+Contents of `l2bin.par` same as Scenario 1 except for difference in `flaguse`: 
 ```
+ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
+ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a.nc
+prodtype=regional
+l3bprod=chlor_a
 flaguse=ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT
+resolution=1
+area_weighting=2
+rowgroup=2000
 ```
 
-Scenario 3 (Extensive Flag Masking):
-Use `l2bin.par` shown in Scenario 1 but replace `flaguse` with the following: 
+* Scenario 3 (Extensive Flag Masking):
+Contents of `l2bin.par` same as Scenario 1 except for difference in `flaguse`.
 ```
+ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
+ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a.nc
+prodtype=regional
+l3bprod=chlor_a
 flaguse=ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT,MODGLINT,ABSAER,TURBIDW,OPSHAL
+resolution=1
+area_weighting=2
+rowgroup=2000
 ```
 
 
