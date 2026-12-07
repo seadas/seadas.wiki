@@ -115,7 +115,7 @@ Command:
 l2bin par=l2bin.par
 ```
 
-Contents of text-based file `l2bin.par`:
+Contents of text-based file `l2bin.par` (only `flaguse` differs between all scenarios):
 
 * Scenario 1 (Limited Flag Masking):
 ```
@@ -131,7 +131,6 @@ rowgroup=2000
 
 
 * Scenario 2 (Default Flag Masking):
-Contents of `l2bin.par` same as Scenario 1 except for difference in `flaguse`: 
 ```
 ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
 ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a.nc
@@ -144,7 +143,6 @@ rowgroup=2000
 ```
 
 * Scenario 3 (Extensive Flag Masking):
-Contents of `l2bin.par` same as Scenario 1 except for difference in `flaguse`.
 ```
 ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
 ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a.nc
@@ -183,7 +181,7 @@ Command:
 l3mapgen par=l3mapgen.par
 ```
 
-Contents of text-based file `l3mapgen.par` (Same for both Scenario 1 and Scenario 2):
+Contents of text-based file `l3mapgen.par` (Same for all three scenarios):
 ```
 ifile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a.nc
 ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3m.DAY.chlor_a.nc
