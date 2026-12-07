@@ -9,6 +9,7 @@
   * Use the `chlor_a` product.
   * Maintain near-native resolution (in this case 1km).
   * Use the science processors: `l2bin` and `l3mapgen`.
+  * The output files are a `level-3 binned` file and a `level-3 mapped` file.
   * Three flagging scenarios (to help understand the range and effects of flagging):
     * Scenario 1: Apply limited flag masking (preserves the level-2 data).
     * Scenario 2: Apply default science quality flag masking.
@@ -34,9 +35,7 @@
  
 For this scenario, the applied flag masking restriction is much less than that of the full science quality (default) masking retaining all the data present in the level-2 file.  The advantage is getting more retrievals to better retain much of the source level-2 data.  This scenario will mask out only `NAVFAIL` and `ATMFAIL`.  Of note is that for any standard `level-2` `BGC` file, flags such as `HILT`, `CLDICE` and `LAND` have already been masked out in the original creation of the `level-2` file, so their further inclusion would be superfluous.
 
-
-
-Output files are a `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
+The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
  
 <p align="center">
 <img width="500" alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_limitedFlags_chlor_a" src="https://github.com/user-attachments/assets/209aab0c-f883-4bb7-96f8-757eef7bfc70" />
@@ -48,7 +47,7 @@ Output files are a `level-3 binned` file and a `level-3 mapped` file.  The resul
 **Output (Scenario 2 - Default science quality flag masking):**  
 This scenario applies full science quality (default) masking.  
 
-Output files are a `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
+The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
 
 <p align="center">
 <img  height="500" alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_defaultFlags_chlor_a" src="https://github.com/user-attachments/assets/76dda22b-efd7-4905-823e-2dc5c23d4576" />
@@ -63,7 +62,9 @@ For this particular scene, some key flags causing the difference in scenario 2 o
 
 **Output (Scenario 3 - Extensive flag masking):**  
 
-The inclusion of even more flags along with the default flags, (for example including `MODGLINT`, `ABSAER`, `TURBIDW`, `OPSHAL` along with all the default flags) would further mask out data as can be seen in the resultant `level-3 mapped` file (image is of `chlor_a` product):
+The inclusion of even more flags along with the default flags, (for example including `MODGLINT`, `ABSAER`, `TURBIDW`, `OPSHAL` along with all the default flags) would further mask out data.
+
+The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
 
 <p align="center">
 <img width="500"  alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_moreFlags_chlor_a" src="https://github.com/user-attachments/assets/adc05bc7-ffb4-4bcc-8c9d-5545a1f1afa0" />
