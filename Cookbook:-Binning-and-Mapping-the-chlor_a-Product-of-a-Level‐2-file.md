@@ -6,7 +6,7 @@
 **Goal and Specifics:** Bin and map the `chlor_a` product of a `PACE-OCI` `level-2` file with a primary focus on flag masking.
 
   * Use a publicly distributed `PACE-OCI` `level-2` `BGC` file
-  * Use the `chlor_a` product.
+  * Use only the `chlor_a` product.
   * Maintain near-native resolution (in this case 1km).
   * Use the science processors: `l2bin` and `l3mapgen`.
   * The output files are a `level-3 binned` file and a `level-3 mapped` file.
