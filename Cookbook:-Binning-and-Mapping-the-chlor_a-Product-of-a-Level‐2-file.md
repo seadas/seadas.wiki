@@ -240,7 +240,11 @@ Run the science processor `l2bin` (same for all three scenarios except for speci
 
 Here's the filled out `l2bin` GUI (for `Scenario 2` - see above for `flaguse` settings for the other scenarios):
 
+
 <p align="center">
+<img width="975"  alt="Screenshot 2026-12-07 at 10 45 49 AM" src="https://github.com/user-attachments/assets/5eff6c0d-3265-4220-a038-00fb29fd37f4" />
+
+
 <img width="975"  alt="Screenshot 2026-12-07 at 10 30 37 AM" src="https://github.com/user-attachments/assets/80472c03-241d-47a7-b9df-7e45b86df792" />
 </p>
 
