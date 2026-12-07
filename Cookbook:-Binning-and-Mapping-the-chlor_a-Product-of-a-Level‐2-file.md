@@ -38,8 +38,7 @@ For this scenario, the applied flag masking restriction is much less than that o
 The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
  
 <p align="center">
-<img width="500" alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_limitedFlags_chlor_a" src="https://github.com/user-attachments/assets/209aab0c-f883-4bb7-96f8-757eef7bfc70" />
-
+<img width="500" alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_limitedFlags_chlor_a" src="https://github.com/user-attachments/assets/2a62bb66-832d-4b5e-b5c6-2f89d081c0b9" />
 </p>
 
 
