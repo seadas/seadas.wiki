@@ -53,7 +53,10 @@ Output files are a `level-3 binned` file and a `level-3 mapped` file.  The resul
 
 <img  height="500" alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_defaultFlags_chlor_a" src="https://github.com/user-attachments/assets/76dda22b-efd7-4905-823e-2dc5c23d4576" />
 
-For this particular scene, applying the `HISATZEN` flag has significantly reduced the east-west extent of the scene, and applying the `COCCOLITH` flag has removed most of the data in the Black Sea.
+For this particular scene, some key flags causing the difference in scenario 2 over scenario 1 are:
+  * The `HISATZEN` flag has significantly reduced the east-west extent of the scene.
+  # The `COCCOLITH` flag has removed much of the data in the Black Sea.
+  * The `NAVWARN` flag has removed all the tilt data, in this case much of the Red Sea.
 
 </p>
 
