@@ -167,7 +167,7 @@ rowgroup=2000
 
 > [!NOTE]
 > * If `l3bprod` is not specified then it will bin all the products found in the input `level-2` file(s)
-> * If `flaguse` is not specified then the defaults will be used.  For clarity the `flaguse` is filled out here in both scenarios.  The difference in scenario 1 and scenario 2 being that scenario 2 additionally masks out `STRAYLIGHT`, `COCCOLITH`, `HISATZEN`, `NAVWARN`, `HIGLINT`.
+> * If `flaguse` is not specified then the defaults will be used.  For clarity the `flaguse` is filled out here in all scenarios, but for Scenario 2 (default flags) the flaguse use field could be not included.
 > * The parameter `area_weighting` is set to `2` (`pixel bounding box`) since the binning resolution is close to or higher than the native resolution of the input `level-2` file(s).  
 > * The parameter `rowgroup` is increased here (instead of using the smaller default) to improve performance when run at high resolution for many files.
 
@@ -221,10 +221,14 @@ Run the science processor `l2bin` (with full quality masking).
 
 
 For scenario 1 (Limited Flag Masking):
- * `flaguse` = `ATMFAIL,LAND,HILT,CLDICE,LOWLW,CHLWARN,CHLFAIL,MAXAERITER,HISOLZEN,NAVFAIL,FILTER`
+ * `flaguse` = `NAVFAIL,ATMFAIL`
 
-For scenario 2 (Full Flag Masking):
+For scenario 2 (Default Flag Masking):
   * `flaguse` = `ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT`
+
+For scenario 3 (Extensive Flag Masking):
+  * `flaguse` = `ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT,MODGLINT,ABSAER,TURBIDW,OPSHAL`
+
 
 * Click `Run`
 
