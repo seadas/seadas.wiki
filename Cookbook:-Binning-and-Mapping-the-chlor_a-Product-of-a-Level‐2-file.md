@@ -272,10 +272,10 @@ Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `
 > * For further notes on the parameters see [notes for Step 2](#Step2)
 
 
-Here's the filled out `l3mapgen` GUI:
+Here's the filled out `l3mapgen` GUI (same for a three scenarios):
 
 <p align="center">
-<img width="1131"  alt="Screenshot 2026-12-02 at 9 30 06 AM" src="https://github.com/user-attachments/assets/bdce6091-3e36-4e70-896b-af312a46d1d8" />
+<img width="1131"  alt="Screenshot 2026-12-07 at 10 42 41 AM" src="https://github.com/user-attachments/assets/5bb9d5f8-6640-44b9-85e9-af086a159dcd" />
 
 </p>
 
