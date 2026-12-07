@@ -219,15 +219,15 @@ Run the science processor `l2bin` (with full quality masking).
   * `ofile` = `[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a.nc`
 
 
-  * Scenario 1 - Limited Flag Masking:
-    * `flaguse` = `NAVFAIL,ATMFAIL`
+* **Scenario 1** - Limited Flag Masking:
+  * `flaguse` = `NAVFAIL,ATMFAIL`
 
-  *Scenario 2 - Default Flag Masking (gets auto-filled by the SeaDAS GUI, but shown is here for reference):
-    * `flaguse` = `ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT`
+* **Scenario 2** - Default Flag Masking (gets auto-filled by the SeaDAS GUI, but shown is here for reference):
+  * `flaguse` = `ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT`
 
 
-  * Scenario 3 - Extensive Flag Masking:
-    * `flaguse` = `ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT,MODGLINT,ABSAER,TURBIDW,OPSHAL`
+* **Scenario 3** - Extensive Flag Masking:
+  * `flaguse` = `ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT,MODGLINT,ABSAER,TURBIDW,OPSHAL`
 
 
 * Click `Run`
