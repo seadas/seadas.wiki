@@ -205,7 +205,7 @@ num_cache=2000
 
 ### Step 1 (GUI): 
 
-Run the science processor `l2bin` (with full quality masking).
+Run the science processor `l2bin` (same for all three scenarios except for specification of `flaguse`).
 
 * Open `l2bin GUI` (located at `Menu > SeaDAS-Toolbox > SeaDAS Processors > l2bin`)
 * Select/specify the following:
@@ -236,7 +236,7 @@ Run the science processor `l2bin` (with full quality masking).
 
 
 > [!NOTE]
-> * [See notes for Step 1](#Step1)
+> * For further notes on the parameters see [notes for Step 1](#Step1)
 
 Here's the filled out `l2bin` GUI:
 
@@ -270,7 +270,7 @@ Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `
 
 
 > [!NOTE]
-> * [See for notes for Step 2](#Step2)
+> * For further notes on the parameters see [notes for Step 2](#Step2)
 
 
 Here's the filled out `l3mapgen` GUI:
