@@ -61,7 +61,7 @@ For this particular scene, some key flags affecting the difference between `scen
 
 **Output: Scenario 3** - Extensive flag masking:  
 
-The inclusion of even more flags along with the default flags, (for example including `MODGLINT`, `ABSAER`, `TURBIDW`, `OPSHAL` along with all the default flags) would further mask out data.
+The inclusion of even more flags along with the default flags, (for example including `MODGLINT`, `ABSAER`, `TURBIDW`, `OPSHAL` along with all the default flags of `scenario 2`) would further mask out data.
 
 The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
 
