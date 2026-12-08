@@ -5,15 +5,16 @@
 
 **Goal and Specifics:** This cookbook entry illustrates how to bin and map the `chlor_a` product of a `PACE-OCI` `level-2` file with a primary focus on flag mask selection.
 
-  * Uses a publicly distributed `PACE-OCI` `level-2` `BGC` file
-  * Uses only the `chlor_a` product.
-  * Maintains near-native resolution (in this case 1km).
   * Uses the science processors: `l2bin` and `l3mapgen`.
-  * The output files: a `level-3 binned` file and a `level-3 mapped` file.
   * Three flag masking scenarios (to help understand the range and effects of flagging):
     * Scenario 1: Apply limited flag masking (preserves the level-2 data).
     * Scenario 2: Apply default flag masking (at `level-3` science quality).
     * Scenario 3: Apply extensive flag masking.
+  * Uses a publicly distributed `PACE-OCI` `level-2` `BGC` file
+  * Uses only the `chlor_a` product.
+  * Maintains near-native resolution (in this case 1km).
+  * The output files: a `level-3 binned` file and a `level-3 mapped` file.
+
 
 
  
