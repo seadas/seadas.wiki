@@ -42,7 +42,7 @@ For this scenario, the applied flag masking restriction is much less than that o
 
 Of note is that for any standard `level-2` `BGC` file, the flags listed here in `Scenario 1` will already have been masked out in the original creation of the `level-2` file, so their further inclusion, though redundant, is for reference and clarity in what is getting masked out.
 
-The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
+The output is a `level-3 binned` file and a `level-3 mapped` file. The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
  
 <p align="center">
 <img width="500" alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_limitedFlags_chlor_a" src="https://github.com/user-attachments/assets/2a62bb66-832d-4b5e-b5c6-2f89d081c0b9" />
