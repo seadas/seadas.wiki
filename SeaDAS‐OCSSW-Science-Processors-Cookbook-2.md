@@ -36,8 +36,8 @@ This cookbook entry illustrates how to composite (using binning and mapping) the
 
 > [!NOTE]
 >* Input `level-2` files used in this cookbook entry (link could be subject to change):
->    * [PACE_OCI.20250626T084848.L2.OC_BGC.V3_2.nc]https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250626T084848.L2.OC_BGC.V3_2.nc
->    * [PACE_OCI.20250626T102709.L2.OC_BGC.V3_2.nc]https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250626T102709.L2.OC_BGC.V3_2.nc
+>    * [PACE_OCI.20250626T084848.L2.OC_BGC.V3_2.nc](https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250626T084848.L2.OC_BGC.V3_2.nc)
+>    * [PACE_OCI.20250626T102709.L2.OC_BGC.V3_2.nc](https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250626T102709.L2.OC_BGC.V3_2.nc)
 
 
 **Scenario 1** - `Limited` flag masking:
