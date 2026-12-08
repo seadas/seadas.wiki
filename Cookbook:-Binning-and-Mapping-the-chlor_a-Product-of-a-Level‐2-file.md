@@ -222,7 +222,7 @@ Run the science processor `l2bin` (same for all three scenarios except for speci
 
 
 * **Scenario 1** - Limited Flag Masking:
-  * `flaguse` = `NAVFAIL,ATMFAIL`
+  * `flaguse` = `ATMFAIL,LAND,HILT,CLDICE,CHLFAIL,NAVFAIL`
 
 * **Scenario 2** - Default Flag Masking (gets auto-filled by the SeaDAS GUI, but shown is here for reference):
   * `flaguse` = `ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT`
