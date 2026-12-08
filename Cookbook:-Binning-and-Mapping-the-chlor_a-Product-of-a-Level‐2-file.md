@@ -283,10 +283,13 @@ Here's the filled out `l3mapgen` GUI (this is the same for all three scenarios):
 
 </p>
 
-## Concluding Notes and Comments: 
-This cookbook entry deals with binning and mapping the `chlor_a` product as the only product.  If instead, multiple products are binned together, then data retrieval may be lessened due to the nature of the binning algorithm, which enforces that for each pixel being binned, there must be valid data across all the bands being binned.  
 
-The focus of this cookbook entry is flag selection.  Other topics such as using multiple scenes, different products, etc. will be addressed in other cookbook entries.
+## Concluding Notes and Comments: 
+* This cookbook entry deals with binning and mapping the `chlor_a` product as the **only** product.  If instead, multiple products are binned together, then data retrieval may be lessened due to the nature of the binning algorithm, which enforces that for each pixel being binned, there must be valid data across all the bands being binned.  For example the `level-2` `BGC` file also contains the product `pic`, and for this sample scene there are indeed some pixels where `pic` has NaN (no data) and `chlor_a` has valid data.  So, in this example, if binning `chlor_a` together with `pic`, then the number of pixels binned would be less than if `chlor_a` were binned on its own. For this reason, you should avoid using the `PRODFAIL` flag in `flaguse`.  The `PRODFAIL` flag indicates that one of the products contained in the `level-2` file has NaN data.
+
+* Many other ocean color products such as `Rrs` could be binned and mapped similar to this example.
+
+* The focus of this cookbook entry is flag selection.  Other topics such as using multiple scenes, different products, etc. will be addressed in other cookbook entries.
 
 
 
