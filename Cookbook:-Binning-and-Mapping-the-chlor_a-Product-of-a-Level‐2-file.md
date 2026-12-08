@@ -33,7 +33,9 @@
 
 **Output: Scenario 1** - Limited flag masking:
  
-For this scenario, the applied flag masking restriction is much less than that of the full science quality (default) masking retaining all the data present in the level-2 file.  The advantage is getting more retrievals to better retain much of the source level-2 data.  This scenario will mask out only `NAVFAIL` and `ATMFAIL`.  Of note is that for any standard `level-2` `BGC` file, flags such as `HILT`, `CLDICE` and `LAND` have already been masked out in the original creation of the `level-2` file, so their further inclusion would be superfluous.
+For this scenario, the applied flag masking restriction is much less than that of the full science quality (default) masking retaining all the data present in the level-2 file.  The advantage is getting more retrievals to better retain much of the source level-2 data.  This scenario will mask out only `ATMFAIL`, `LAND`, `HILT`, `CLDICE`, `CHLFAIL`, and `NAVFAIL`.  
+
+Of note is that for any standard `level-2` `BGC` file, the flags listed here will already have been masked out in the original creation of the `level-2` file, so their further inclusion, though redundant, is for reference and clarity in what is getting masked out.
 
 The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
  
@@ -123,7 +125,7 @@ ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
 ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a.nc
 prodtype=regional
 l3bprod=chlor_a
-flaguse=NAVFAIL,ATMFAIL
+flaguse=ATMFAIL,LAND,HILT,CLDICE,CHLFAIL,NAVFAIL
 resolution=1
 area_weighting=2
 rowgroup=2000
