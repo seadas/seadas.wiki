@@ -1,4 +1,6 @@
 
+Composite multiple PACE‐OCI level‐2 scenes to produce chlor_a imagery
+
 
 ## Overview: 
 
