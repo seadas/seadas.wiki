@@ -12,7 +12,7 @@ This cookbook entry illustrates how to bin and map the `chlor_a` product of a `P
     * Scenario 1: Applies limited flag masking (preserves the level-2 data).
     * Scenario 2: Applies default flag masking (at `level-3` science quality).
     * Scenario 3: Applies extensive flag masking.
-  * Uses a publicly distributed `PACE-OCI` `level-2` `BGC` file
+  * Uses publicly distributed `PACE-OCI` `level-2` `BGC` file
   * Uses only the `chlor_a` product.
   * Maintains near-native resolution (in this case 1km).
   * The output files: a `level-3 binned` file and a `level-3 mapped` file.
