@@ -8,7 +8,7 @@ This cookbook entry illustrates how to bin and map the `chlor_a` product of a `P
 
 **Goal and Specifics:** 
   * Uses the science processors: `l2bin` and `l3mapgen`.
-  * Three flag masking scenarios (to help understand the range and effects of flagging):
+  * Three flag masking scenarios (to help understand the range and effects of flag masking):
     * Scenario 1: Applies limited flag masking (preserves the level-2 data).
     * Scenario 2: Applies default flag masking (at `level-3` science quality).
     * Scenario 3: Applies extensive flag masking.
