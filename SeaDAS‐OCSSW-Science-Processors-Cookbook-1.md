@@ -68,7 +68,7 @@ For this particular scene, some key flags affecting the difference between `scen
 
 **Output: Scenario 3** - Extensive flag masking:  
 
-The inclusion of even more flags along with the default flags, (for example including `MODGLINT`, `ABSAER`, `TURBIDW`, `OPSHAL` along with all the default flags of `scenario 2`) would further mask out data.
+The inclusion of even more flags along with the default flags, (for example including `MODGLINT`, `ABSAER`, `TURBIDW`, `OPSHAL` along with all the default flags of `Scenario 2`) would further mask out data.
 
 The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
 
@@ -115,7 +115,7 @@ The resultant `level-3 mapped` file will look like this (image is of `chlor_a` p
 <a name="Step1"></a>
 ### Step 1 (Command Line): 
 
-Run the science processor `l2bin` (with desired flags set for masking) to create a `level-3 binned` file.  The two scenarios presented here differ only in the setting of the parameter `flaguse`.
+Run the science processor `l2bin` (with desired flags set for masking) to create a `level-3 binned` file.  The three scenarios presented here differ only in the setting of the parameter `flaguse`.
 
 Command:
 ```
