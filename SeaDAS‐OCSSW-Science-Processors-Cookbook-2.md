@@ -1,3 +1,40 @@
+# !!Under Construction!!
+
+
+## Overview: 
+
+This cookbook entry illustrates how to bin and map the `chlor_a` product of multiple `PACE-OCI` `level-2` files.
+
+ with a primary focus on flag mask selection.
+
+
+Composite multiple PACE‐OCI level‐2 scenes to produce chlor_a imagery
+
+
+**Goal:** Create a `level-3 binned` file and a `level-3 mapped` file of the `chlor_a` product from one or more input `PACE-OCI` `level-2` files.  The primary example uses full science quality masking, but with comments on how to do alternative limited quality masking for full data retention.
+
+
+
+This cookbook entry illustrates how to bin and map the `chlor_a` product of a `PACE-OCI` `level-2` file with a primary focus on flag mask selection.
+
+**Goal and Specifics:** 
+  * Uses the science processors: `l2bin` and `l3mapgen`.
+  * Three flag masking scenarios (to help understand the range and effects of flag masking):
+    * Scenario 1: Applies limited flag masking (preserves the level-2 data).
+    * Scenario 2: Applies default flag masking (at `level-3` science quality).
+    * Scenario 3: Applies extensive flag masking.
+  * Uses publicly distributed `PACE-OCI` `level-2` `BGC` file
+  * Uses only the `chlor_a` product.
+  * Maintains near-native resolution (in this case 1km).
+  * The output files: a `level-3 binned` file and a `level-3 mapped` file.
+  * User can run from either the SeaDAS GUI or from the command-line.
+
+
+
+
+
+
+
 
 Composite multiple PACE‐OCI level‐2 scenes to produce chlor_a imagery
 
