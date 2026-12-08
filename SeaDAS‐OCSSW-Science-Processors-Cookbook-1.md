@@ -50,10 +50,10 @@ The output is a `level-3 binned` file and a `level-3 mapped` file. The resultant
 
 
 
-**Output: Scenario 2** - `Default` flag masking:  
+**Scenario 2** - `Default` flag masking:  
 This scenario applies full science quality (default) masking.  
 
-The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
+The output is a `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
 
 <p align="center">
 <img  height="500" alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_defaultFlags_chlor_a" src="https://github.com/user-attachments/assets/76dda22b-efd7-4905-823e-2dc5c23d4576" />
@@ -66,11 +66,11 @@ For this particular scene, some key flags affecting the difference between `Scen
   * The `NAVWARN` flag has removed all the tilt data (near the bottom of the scene), in this case much of the Red Sea.
 
 
-**Output: Scenario 3** - `Extensive` flag masking:  
+**Scenario 3** - `Extensive` flag masking:  
 
 The inclusion of even more flags along with the default flags, (for example including `MODGLINT`, `ABSAER`, `TURBIDW`, `OPSHAL` along with all the default flags of `Scenario 2`) would further mask out data.
 
-The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
+The output is a `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
 
 <p align="center">
 <img width="500"  alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_moreFlags_chlor_a" src="https://github.com/user-attachments/assets/adc05bc7-ffb4-4bcc-8c9d-5545a1f1afa0" />
