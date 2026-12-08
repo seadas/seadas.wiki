@@ -1,6 +1,6 @@
 # UNDER CONSTRUCTION 
 
-## Binning and mapping the `chlor_a` product of a `Level‐2` file with a focus on flag mask selection.
+## Binning and mapping the chlor_a product of a level‐2 file with a focus on flag mask selection.
 
 ## Overview: 
 
