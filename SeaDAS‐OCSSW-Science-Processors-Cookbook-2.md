@@ -24,11 +24,15 @@ This cookbook entry illustrates how to composite (using binning and mapping) the
  
 
 
-**Input:** `PACE-OCI` `level-2` `BGC` file (image is of `chlor_a` product):  
+**Input:** Two `PACE-OCI` `level-2` `BGC` files (image is of `chlor_a` product):  
 
 <p align="center">
-<img height="500" alt="PACE_OCI_20250625T095156_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/c2617ea0-cc2f-44a8-8d8d-2bf2802a37c8" />
+<img height="325" alt="image" src="https://github.com/user-attachments/assets/8be56414-8738-4ba3-a506-5b31a827a2a9" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img height="325" alt="image" src="https://github.com/user-attachments/assets/50854166-52bf-41d1-9ff0-c62dc2b12bc3" />
 </p>
+
+
 
 > [!NOTE]
 >* Input `level-2` file used in this cookbook entry (link could be subject to change):
