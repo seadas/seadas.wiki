@@ -4,7 +4,7 @@
 ## Overview: 
 
 
-This cookbook entry illustrates how to composite (using binning and mapping) the `chlor_a` product of multiple `PACE-OCI` `level-2` files to produce a single `level-3 binned` file and a single `level-3 mapped` file.  The primary focus is on flag mask selection.  This is similar to the cookbook entry on processing the `chlor_a` product of a single `level-2`, but is tailored specific to using multiple files.
+This cookbook entry illustrates how to composite (using binning and mapping) the `chlor_a` product from multiple source `PACE-OCI` `level-2` files to produce a single `level-3 binned` file and a single `level-3 mapped` file.  The primary focus is on flag mask selection.  This is similar to the cookbook entry on processing the `chlor_a` product of a single `level-2`, but is tailored specific to using multiple files.
 
 **Goal and Specifics:** 
   * Uses the science processors: `l2bin` and `l3mapgen`.
