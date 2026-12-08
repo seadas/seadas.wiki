@@ -36,7 +36,7 @@ This cookbook entry illustrates how to bin and map the `chlor_a` product of a `P
 
 
 
-**Output: Scenario 1** - `Limited` flag masking:
+**Scenario 1** - `Limited` flag masking:
  
 For this scenario, the applied flag masking restriction is much less than that of the full science quality (default) masking retaining all the data present in the level-2 file.  The advantage is getting more retrievals to better retain much of the source level-2 data.  This scenario will mask out only `ATMFAIL`, `LAND`, `HILT`, `CLDICE`, `CHLFAIL`, and `NAVFAIL`.  
 
