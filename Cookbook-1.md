@@ -1,5 +1,7 @@
 # UNDER CONSTRUCTION 
 
+Cookbook: Binning and Mapping the `chlor_a` Product of a `Level‐2` file with a focus on flag mask selection.
+
 ## Overview: 
 
 
