@@ -4,8 +4,9 @@
 ## Overview: 
 
 
-**Goal and Specifics:** This cookbook entry illustrates how to bin and map the `chlor_a` product of a `PACE-OCI` `level-2` file with a primary focus on flag mask selection.
+This cookbook entry illustrates how to bin and map the `chlor_a` product of a `PACE-OCI` `level-2` file with a primary focus on flag mask selection.
 
+**Goal and Specifics:** 
   * Uses the science processors: `l2bin` and `l3mapgen`.
   * Three flag masking scenarios (to help understand the range and effects of flagging):
     * Scenario 1: Applies limited flag masking (preserves the level-2 data).
