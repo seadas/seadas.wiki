@@ -8,6 +8,7 @@ This cookbook entry illustrates how to bin and map the `chlor_a` product of a `P
 
 **Goal and Specifics:** 
   * Uses the science processors: `l2bin` and `l3mapgen`.
+  * User can run from either the SeaDAS GUI or from the command-line.
   * Three flag masking scenarios (to help understand the range and effects of flagging):
     * Scenario 1: Applies limited flag masking (preserves the level-2 data).
     * Scenario 2: Applies default flag masking (at `level-3` science quality).
