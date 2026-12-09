@@ -42,10 +42,10 @@ This cookbook entry illustrates how to composite (using binning and mapping) the
 
 > [!NOTE]
 >* Input `level-2` files used in this cookbook entry (link could be subject to change):
->    * [PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc](https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc)
->    * [PACE_OCI.20250625T113017.L2.OC_BGC.V3_2.nc](https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250625T113017.L2.OC_BGC.V3_2.nc)
->    * [PACE_OCI.20250626T084848.L2.OC_BGC.V3_2.nc](https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250626T084848.L2.OC_BGC.V3_2.nc)
->    * [PACE_OCI.20250626T102709.L2.OC_BGC.V3_2.nc](https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250626T102709.L2.OC_BGC.V3_2.nc)
+>    * [PACE_OCI.20250627T092401.L2.OC_BGC.V3_2.nc](https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250627T092401.L2.OC_BGC.V3_2.nc)
+>    * [PACE_OCI.20250627T092901.L2.OC_BGC.V3_2.nc](https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250627T092901.L2.OC_BGC.V3_2.nc)
+>    * [PACE_OCI.20250627T110222.L2.OC_BGC.V3_2.nc](https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250627T110222.L2.OC_BGC.V3_2.nc)
+
 
 
 
