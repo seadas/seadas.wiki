@@ -85,17 +85,6 @@ For this particular scene, some key flags affecting the difference between `Scen
   * The `NAVWARN` flag has removed all the tilt data, in this case areas at southern the Mediterranean Sea and the northern Red Sea.
 
 
-**Scenario 3** - `Extensive` flag masking:  
-
-The inclusion of even more flags along with the default flags, (for example including `MODGLINT`, `ABSAER`, `TURBIDW`, `OPSHAL` along with all the default flags of `Scenario 2`) would further mask out data.
-
-The output is a `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
-
-<p align="center">
-<img height="600" alt="PACE_OCI_2025062720250627_L3m_DAY_chlor_a_moreFlags_chlor_a" src="https://github.com/user-attachments/assets/15dfc723-6ab6-4eeb-b0e4-106bacadf4d4" />
-
-</p>
-
 
 > [!TIP]
 > A good way to get a handle on what flags are affecting a particular `level-2` file is to view the `level-2` file in the SeaDAS GUI.  
