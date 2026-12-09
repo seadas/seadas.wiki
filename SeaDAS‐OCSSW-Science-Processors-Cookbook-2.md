@@ -28,6 +28,20 @@ This cookbook entry illustrates how to composite (using binning and mapping) the
 
 <p align="center">
 
+<img height="300" alt="PACE_OCI_20250626T102709_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/a953a6cb-629e-4596-a563-5bd57f27369f" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img height="300" alt="PACE_OCI_20250627T110222_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/31c7e204-c3a2-4b66-ae69-06b6a88b2978" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img height="300" alt="PACE_OCI_20250627T092901_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/e20f659b-fb0a-470d-b37d-d4c346bbabf5" />
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img height="300" alt="PACE_OCI_20250627T092401_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/d29c4248-b10e-45c3-9b80-a0310d7d37c1" />
+
+<br>
+
+
+
+
 <img height="300" alt="PACE_OCI_20250625T130838_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/801db50f-6632-491b-8a16-d8851f0ac41c" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img height="300" alt="PACE_OCI_20250625T113017_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/d5f052b3-a528-423e-a701-cb08fabb681c" />
