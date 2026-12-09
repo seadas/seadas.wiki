@@ -4,7 +4,7 @@
 ## Overview: 
 
 
-This cookbook entry illustrates how to composite the `chlor_a` product from multiple source `PACE-OCI` `level-2` files to produce a single `level-3 binned` file and a single `level-3 mapped` file.  This is similar to the cookbook entry on processing the `chlor_a` product of a single `level-2`, but is tailored specific to using multiple files.  Two examples of flag mask selection are presented here.
+This cookbook entry illustrates how to composite the `chlor_a` product from multiple source `PACE-OCI` `level-2` files to produce a single `level-3 binned` file and a single `level-3 mapped` file.  This is similar to the cookbook entry on processing the `chlor_a` product of a single `level-2`, but is tailored specific to using multiple input `level-2` files.  Two variants of flag mask selection are presented here to help illustrate the effects of flag masking.
 
 
 
@@ -13,7 +13,6 @@ This cookbook entry illustrates how to composite the `chlor_a` product from mult
   * Three flag masking scenarios (to help understand the range and effects of flag masking):
     * Scenario 1: Applies limited flag masking (preserves the level-2 data).
     * Scenario 2: Applies default flag masking (at `level-3` science quality).
-    * Scenario 3: Applies extensive flag masking.
   * Uses three publicly distributed `PACE-OCI` `level-2` `BGC` files
   * Uses only the `chlor_a` product.
   * Maintains near-native resolution (in this case 1km).
