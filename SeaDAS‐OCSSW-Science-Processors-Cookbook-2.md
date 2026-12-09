@@ -106,7 +106,6 @@ The output is a `level-3 binned` file and a `level-3 mapped` file.  The resultan
 
 <img width="583" alt="Screenshot 2026-12-04 at 10 14 02 AM" src="https://github.com/user-attachments/assets/b972ecbd-dcb0-4e95-b24a-71d9e054cba7" />
 
-
 </p>
 
 **Step 2:**
@@ -120,6 +119,21 @@ The output is a `level-3 binned` file and a `level-3 mapped` file.  The resultan
 
 
 
+### Step 0:
+
+Create a text-based file containing all input `level-2` file names.
+
+Contents of text-based file `l2files_BGC.txt`:
+
+```
+[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
+[full_path_to_file]PACE_OCI.20250625T113017.L2.OC_BGC.V3_2.nc
+[full_path_to_file]PACE_OCI.20250626T084848.L2.OC_BGC.V3_2.nc
+[full_path_to_file]PACE_OCI.20250626T102709.L2.OC_BGC.V3_2.nc
+```
+
+> [!CAUTION] 
+> * You should in general always use the full path name to the file.  However, using just the file name without the path will work provided you run this at the command line from the same directory as the input files.  Most likely the GUI will fail to load if the full pathname is not included.
 
 
 
