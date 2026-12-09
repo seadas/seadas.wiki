@@ -227,14 +227,14 @@ Run the science processor `l2bin` (same for all three scenarios except for speci
 
 * Open `l2bin GUI` (located at `Menu > SeaDAS-Toolbox > SeaDAS Processors > l2bin`)
 * Select/specify the following:
-  * `ifile` = `[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc`
+  * `ifile` = `[full_path_to_file]l2files_BGC.txt`
   * `prodtype` = `regional`
   * `l3bprod` = `chlor_a`
   * `resolution` = `1` 
   * `area_weighting` = `2`
   * `rowgroup` = `2000` 
   * `prodtype` = `regional` 
-  * `ofile` = `[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a.nc`
+  * `ofile` = `[full_path_to_file]PACE_OCI.2025062720250627.L3b.DAY.chlor_a.nc`
 
 
 * **Variant 1** - Limited Flag Masking:
@@ -274,14 +274,16 @@ Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `
 * Open `l3mapgen GUI` (located at `Menu > SeaDAS-Toolbox > SeaDAS Processors > l3mapgen`)
 * Select/specify the following:
 * Select/specify the following:
-  * `ifile` = `[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.rhos.nc`
+  * `ifile` = `[full_path_to_file]PACE_OCI.2025062720250627.L3b.DAY.rhos.nc`
   * `product` = `rhos` (if left blank it will map all the products)
-  * `projection` = `platecarree` 
+  * `projection` = `albersconic` 
   * `resolution` = `1km` 
   * `interp` = `area` 
   * `num_cache` = `2000`
-  * `ofile` = `[full_path_to_file]PACE_OCI.20250625T095156.L3m.DAY.rhos.nc`
+  * `ofile` = `[full_path_to_file]PACE_OCI.2025062720250627.L3m.DAY.rhos.nc`
 * Click `Run`
+
+
 
 
 > [!NOTE]
