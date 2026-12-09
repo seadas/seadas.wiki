@@ -77,7 +77,7 @@ The output is a `level-3 binned` file and a `level-3 mapped` file.  The resultan
 </p>
 
 
-For this particular scene, some key flags affecting the difference between `Scenario 2` and `Scenario 1` are:
+For this particular scene, some key flags affecting the difference between `Variant 1` and `Variant 2` are:
   * The `HISATZEN` flag has reduced the east-west extent of the scene and removed data in the center of the Black Sea.
   * The `COCCOLITH` flag has removed much of the data in the Black Sea.
   * The `NAVWARN` flag has removed all the tilt data, in this case areas at southern the Mediterranean Sea and the northern Red Sea.
@@ -145,7 +145,7 @@ l2bin par=l2bin.par
 
 Contents of text-based file `l2bin.par` (only `flaguse` differs between all scenarios):
 
-* **Scenario 1** - Limited Flag Masking:
+* **Variant 1** - Limited Flag Masking:
 ```
 ifile=[full_path_to_file]l2files_BGC.txt
 ofile=[full_path_to_file]PACE_OCI.2025062720250627.L3b.DAY.chlor_a.nc
@@ -158,7 +158,7 @@ rowgroup=2000
 ```
 
 
-* **Scenario 2** - Default Flag Masking:
+* **Variant 2** - Default Flag Masking:
 ```
 ifile=[full_path_to_file]l2files_BGC.txt
 ofile=[full_path_to_file]PACE_OCI.2025062720250627.L3b.DAY.chlor_a.nc
@@ -170,17 +170,7 @@ area_weighting=2
 rowgroup=2000
 ```
 
-* **Scenario 3** - Extensive Flag Masking:
-```
-ifile=[full_path_to_file]l2files_BGC.txt
-ofile=[full_path_to_file]PACE_OCI.2025062720250627.L3b.DAY.chlor_a.nc
-prodtype=regional
-l3bprod=chlor_a
-flaguse=ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT,MODGLINT,ABSAER,TURBIDW,OPSHAL
-resolution=1
-area_weighting=2
-rowgroup=2000
-```
+
 
 
 
@@ -209,7 +199,7 @@ Command:
 l3mapgen par=l3mapgen.par
 ```
 
-Contents of text-based file `l3mapgen.par` (Same for all three scenarios):
+Contents of text-based file `l3mapgen.par` (Same for both variants):
 ```
 ifile=[full_path_to_file]PACE_OCI.2025062720250627.L3b.DAY.chlor_a.nc
 ofile=[full_path_to_file]PACE_OCI.2025062720250627.L3m.DAY.chlor_a.nc
@@ -247,15 +237,11 @@ Run the science processor `l2bin` (same for all three scenarios except for speci
   * `ofile` = `[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a.nc`
 
 
-* **Scenario 1** - Limited Flag Masking:
+* **Variant 1** - Limited Flag Masking:
   * `flaguse` = `ATMFAIL,LAND,HILT,CLDICE,CHLFAIL,NAVFAIL`
 
-* **Scenario 2** - Default Flag Masking (gets auto-filled by the SeaDAS GUI, but shown is here for reference):
+* **Variant 2** - Default Flag Masking (gets auto-filled by the SeaDAS GUI, but shown is here for reference):
   * `flaguse` = `ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT`
-
-
-* **Scenario 3** - Extensive Flag Masking:
-  * `flaguse` = `ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT,MODGLINT,ABSAER,TURBIDW,OPSHAL`
 
 
 * Click `Run`
@@ -266,7 +252,7 @@ Run the science processor `l2bin` (same for all three scenarios except for speci
 > [!NOTE]
 > * For further notes on the parameters see [notes for Step 1](#Step1)
 
-Here's the filled out `l2bin` GUI (for `Scenario 1` - see above for `flaguse` settings for the other scenarios):
+Here's the filled out `l2bin` GUI (for `Variant 1` - see above for `flaguse` settings for `Variant 2`):
 
 
 <p align="center">
