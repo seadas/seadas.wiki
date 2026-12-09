@@ -51,7 +51,7 @@ This cookbook entry illustrates how to composite the `chlor_a` product from mult
 
 
 
-**Scenario 1** - `Limited` flag masking:
+**Variant 1** - `Limited` flag masking:
  
 For this scenario, the applied flag masking restriction is much less than that of the full science quality (default) masking retaining all the data present in the level-2 file.  The advantage is getting more retrievals to better retain much of the source level-2 data.  This scenario will mask out only `ATMFAIL`, `LAND`, `HILT`, `CLDICE`, `CHLFAIL`, and `NAVFAIL`.  
 
@@ -67,7 +67,7 @@ The output is a `level-3 binned` file and a `level-3 mapped` file. The resultant
 
 
 
-**Scenario 2** - `Default` flag masking:  
+**Variant 2** - `Default` flag masking:  
 This scenario applies full science quality (default) masking.  As can be seen (in the image below), some of the data from the source level-2 files gets masked out.
 
 The output is a `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
