@@ -72,7 +72,9 @@ This scenario applies full science quality (default) masking.
 The output is a `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
 
 <p align="center">
-<img  height="500" alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_defaultFlags_chlor_a" src="https://github.com/user-attachments/assets/76dda22b-efd7-4905-823e-2dc5c23d4576" />
+
+<img height="600" alt="PACE_OCI_2025062520250627_L3m_DAY_chlor_a_defaultFlags_chlor_a" src="https://github.com/user-attachments/assets/a4769307-c7c1-4019-9dec-4bae5bb29540" />
+
 </p>
 
 
