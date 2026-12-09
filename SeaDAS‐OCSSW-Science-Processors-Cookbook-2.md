@@ -59,7 +59,9 @@ Of note is that for any standard `level-2` `BGC` file, the flags listed here in 
 The output is a `level-3 binned` file and a `level-3 mapped` file. The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
  
 <p align="center">
-<img width="1000" alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_chlor_a" src="https://github.com/user-attachments/assets/9fefd97e-9499-4c62-9b7a-d87abd9b3249" />
+
+<img height="600" alt="PACE_OCI_2025062520250627_L3m_DAY_chlor_a_albersconic_chlor_a" src="https://github.com/user-attachments/assets/a4223ba6-284a-4d83-9478-e618bf88b753" />
+
 </p>
 
 
