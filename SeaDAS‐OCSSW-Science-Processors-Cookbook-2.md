@@ -91,7 +91,8 @@ The inclusion of even more flags along with the default flags, (for example incl
 The output is a `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
 
 <p align="center">
-<img width="500"  alt="PACE_OCI_20250625T095156_L3m_DAY_chlor_a_moreFlags_chlor_a" src="https://github.com/user-attachments/assets/adc05bc7-ffb4-4bcc-8c9d-5545a1f1afa0" />
+<img height="600" alt="PACE_OCI_2025062720250627_L3m_DAY_chlor_a_moreFlags_chlor_a" src="https://github.com/user-attachments/assets/15dfc723-6ab6-4eeb-b0e4-106bacadf4d4" />
+
 </p>
 
 
