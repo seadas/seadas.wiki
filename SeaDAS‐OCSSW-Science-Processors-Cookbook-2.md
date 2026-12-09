@@ -11,8 +11,8 @@ This cookbook entry illustrates how to composite the `chlor_a` product from mult
 **Goal and Specifics:** 
   * Uses the science processors: `l2bin` and `l3mapgen`.
   * Two flag masking examples:
-    * Variant 1: Applies limited flag masking (preserves the level-2 data).
-    * Variant 2: Applies default flag masking (at `level-3` science quality).
+    * Variant 1: Applies limited flag masking (retains the level-2 data).
+    * Variant 2: Applies default flag masking (masks at `level-3` science quality).
   * Uses three publicly distributed `PACE-OCI` `level-2` `BGC` files
   * Uses only the `chlor_a` product.
   * Maintains near-native resolution (in this case 1km).
