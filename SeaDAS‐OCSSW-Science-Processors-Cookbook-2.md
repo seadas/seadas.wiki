@@ -27,18 +27,23 @@ This cookbook entry illustrates how to composite (using binning and mapping) the
 **Input:** Four `PACE-OCI` `level-2` `BGC` files spanning 2 days (images are of `chlor_a` product):  
 
 <p align="center">
+
+<img height="300" alt="PACE_OCI_20250626T120530_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/ac25a032-b22e-4c1d-b1ed-740ad152c762" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img height="300" alt="PACE_OCI_20250625T113017_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/d5f052b3-a528-423e-a701-cb08fabb681c" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img height="300" alt="PACE_OCI_20250625T095156_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/9e3e48a4-2418-40c4-9dd4-77397615eba9" />
+
+<br>
+
 <img height="300" alt="PACE_OCI_20250625T130838_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/801db50f-6632-491b-8a16-d8851f0ac41c" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img height="300" alt="PACE_OCI_20250626T102709_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/a953a6cb-629e-4596-a563-5bd57f27369f" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img height="300" alt="PACE_OCI_20250626T084848_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/31d1ba15-9f4c-4a5f-87ce-8ce7a1e6031b" />
 
-<br>
-<img height="300" alt="PACE_OCI_20250626T120530_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/ac25a032-b22e-4c1d-b1ed-740ad152c762" />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img height="300" alt="PACE_OCI_20250625T113017_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/d5f052b3-a528-423e-a701-cb08fabb681c" />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img height="300" alt="PACE_OCI_20250625T095156_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/9e3e48a4-2418-40c4-9dd4-77397615eba9" />
+
+
 
 <br>
 
