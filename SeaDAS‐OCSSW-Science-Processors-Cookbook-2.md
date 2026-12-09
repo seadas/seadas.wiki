@@ -142,8 +142,8 @@ Contents of text-based file `l2bin.par` (only `flaguse` differs between all scen
 
 * **Scenario 1** - Limited Flag Masking:
 ```
-ifile=[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
-ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a.nc
+ifile=[full_path_to_file]l2files_BGC.txt
+ofile=[full_path_to_file]PACE_OCI.2025062520250626.L3b.DAY.chlor_a.nc
 prodtype=regional
 l3bprod=chlor_a
 flaguse=ATMFAIL,LAND,HILT,CLDICE,CHLFAIL,NAVFAIL
@@ -206,8 +206,8 @@ l3mapgen par=l3mapgen.par
 
 Contents of text-based file `l3mapgen.par` (Same for all three scenarios):
 ```
-ifile=[full_path_to_file]PACE_OCI.20250625T095156.L3b.DAY.chlor_a.nc
-ofile=[full_path_to_file]PACE_OCI.20250625T095156.L3m.DAY.chlor_a.nc
+ifile=[full_path_to_file]PACE_OCI.2025062520250626.L3b.DAY.chlor_a.nc
+ofile=[full_path_to_file]PACE_OCI.2025062520250626.L3m.DAY.chlor_a.nc
 product=chlor_a
 projection=platecarree
 resolution=1km
