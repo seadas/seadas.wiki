@@ -129,11 +129,11 @@ Create a text-based file containing all input `level-2` file names.
 Contents of text-based file `l2files_BGC.txt`:
 
 ```
-[full_path_to_file]PACE_OCI.20250625T095156.L2.OC_BGC.V3_2.nc
-[full_path_to_file]PACE_OCI.20250625T113017.L2.OC_BGC.V3_2.nc
-[full_path_to_file]PACE_OCI.20250626T084848.L2.OC_BGC.V3_2.nc
-[full_path_to_file]PACE_OCI.20250626T102709.L2.OC_BGC.V3_2.nc
+[full_path_to_file]PACE_OCI.20250627T092401.L2.OC_BGC.V3_2.nc
+[full_path_to_file]PACE_OCI.20250627T092901.L2.OC_BGC.V3_2.nc
+[full_path_to_file]PACE_OCI.20250627T110222.L2.OC_BGC.V3_2.nc
 ```
+
 
 > [!CAUTION] 
 > * You should in general always use the full path name to the file.  However, using just the file name without the path will work provided you run this at the command line from the same directory as the input files.  Most likely the GUI will fail to load if the full pathname is not included.
