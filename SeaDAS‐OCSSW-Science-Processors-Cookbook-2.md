@@ -226,7 +226,7 @@ Contents of text-based file `l3mapgen.par` (Same for all three scenarios):
 ifile=[full_path_to_file]PACE_OCI.2025062720250627.L3b.DAY.chlor_a.nc
 ofile=[full_path_to_file]PACE_OCI.2025062720250627.L3m.DAY.chlor_a.nc
 product=chlor_a
-projection=platecarree
+projection=albersconic
 resolution=1km
 interp=area
 num_cache=2000
