@@ -24,7 +24,7 @@ This cookbook entry illustrates how to composite (using binning and mapping) the
  
 
 
-**Input:** Four `PACE-OCI` `level-2` `BGC` files spanning 2 days (images are of `chlor_a` product):  
+**Input:** Three `PACE-OCI` `level-2` `BGC` files spanning 2 orbits (images are of `chlor_a` product):  
 
 <p align="center">
 
