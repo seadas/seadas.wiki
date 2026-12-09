@@ -44,8 +44,14 @@ This cookbook entry illustrates how to composite (using binning and mapping) the
 
 <img height="300" alt="PACE_OCI_20250627T124042_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/170f375b-c80b-4a7e-a00a-c49fd89a7151" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img height="300" alt="PACE_OCI_20250627T092901_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/e20f659b-fb0a-470d-b37d-d4c346bbabf5" />
+<img height="300" alt="PACE_OCI_20250627T110222_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/31c7e204-c3a2-4b66-ae69-06b6a88b2978" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img height="300" alt="PACE_OCI_20250627T092901_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/e20f659b-fb0a-470d-b37d-d4c346bbabf5" />
+
+<br>
+
+
+
 <img height="300" alt="PACE_OCI_20250627T092401_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/d29c4248-b10e-45c3-9b80-a0310d7d37c1" />
 </p>
 
