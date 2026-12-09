@@ -81,7 +81,7 @@ The output is a `level-3 binned` file and a `level-3 mapped` file.  The resultan
 For this particular scene, some key flags affecting the difference between `Scenario 2` and `Scenario 1` are:
   * The `HISATZEN` flag has significantly reduced the east-west extent of the scene.
   * The `COCCOLITH` flag has removed much of the data in the Black Sea.
-  * The `NAVWARN` flag has removed all the tilt data (near the bottom of the scene), in this case much of the Red Sea.
+  * The `NAVWARN` flag has removed all the tilt data (near the bottom of the scene), in this case areas at south of the Mediterranean Sea.
 
 
 **Scenario 3** - `Extensive` flag masking:  
