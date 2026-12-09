@@ -67,7 +67,7 @@ The output is a `level-3 binned` file and a `level-3 mapped` file. The resultant
 
 
 **Scenario 2** - `Default` flag masking:  
-This scenario applies full science quality (default) masking.  
+This scenario applies full science quality (default) masking.  As can be seen (in the image below), some of the data from the source level-2 files gets masked out.
 
 The output is a `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
 
