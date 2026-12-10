@@ -28,6 +28,8 @@ This cookbook entry illustrates how to composite the `chlor_a` product from mult
 **Input:** Three `PACE-OCI` `level-2` `BGC` files spanning 2 orbits (images are of `chlor_a` product):  
 
 <p align="center">
+<img height="300" alt="PACE_OCI_20250627T124042_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/5eea8eb7-72f1-4e25-b126-c729bc1f9847" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 <img height="300" alt="PACE_OCI_20250627T110222_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/31c7e204-c3a2-4b66-ae69-06b6a88b2978" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
