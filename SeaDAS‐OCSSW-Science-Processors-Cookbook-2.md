@@ -6,7 +6,7 @@ This cookbook entry illustrates how to create a `level-3 binned` file and a `lev
 
 The examples presented here would also work for source `level-2` files spanning multiple orbits and multiple days.  However, depending on the number of orbits, the number of days, and the abundance of data to be aggregated, refinements such as using a binning scheme, increasing the flags masked out, reducing the resolution, can possibly reduce image artifacts caused by moving clouds and changing conditions over time.  
 
-Two variants of flag mask selection are presented here to help illustrate the effects of flag masking.
+Two variant examples of flag mask selection are presented here to help illustrate the effects of flag masking.
 
 
 
@@ -67,7 +67,7 @@ The output is a `level-3 binned` file and a `level-3 mapped` file. The resultant
 
 
 
-**Output (Variant 2)** - Uses `Default` flag masking:  
+**Output (Example 2)** - Uses `Default` flag masking:  
 In this example, full science quality (default) masking is applied which masks out these level-2 flags:  "`ATMFAIL, LAND, HILT, HISATZEN, STRAYLIGHT, CLDICE, COCCOLITH, LOWLW, CHLWARN, CHLFAIL, NAVWARN, MAXAERITER, HISOLZEN, NAVFAIL, FILTER, HIGLINT`".  
 
 As can be seen (in the image below), a bit of the data from the source level-2 files gets masked out.
@@ -82,7 +82,7 @@ The output is a `level-3 binned` file and a `level-3 mapped` file.  The resultan
 </p>
 
 
-For this particular scene, some key flags affecting the difference between `Variant 1` and `Variant 2` are:
+For this particular scene, some key flags affecting the difference between `Example 1` (limited masking) and `Example 2` (default masking) are:
   * The `HISATZEN` flag has greatly reduced the east-west extent of the scene.
   * The `COCCOLITH` flag has removed much of the data in the Argentine Sea.
   * The `STRAYLIGHT` flag has removed data around the cloud edges.
