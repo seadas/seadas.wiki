@@ -90,9 +90,9 @@ For this particular scene, some key flags affecting the difference between `Exam
 
 
 > [!TIP]
-> A good way to get a handle on what flags are affecting a particular `level-2` file is to view the `level-2` file in the SeaDAS GUI.  
-> * Open `Mask Manager` and toggle the individual flag mask layers to see all pixels affected by the selected flag.
-> * Open `Pixel Info`, click `Flags`, and then hover your mouse over the scene to view all flags set for any particular pixel.   
+> A good way to get a handle on what flags are affecting a particular `level-2` file is to view the `level-2` file in the SeaDAS GUI and use its tools such as the `Mask Manager` or `Pixel Info.  
+> * To display masks as a layer over the scene image:  Open `Mask Manager` and toggle the individual flag mask layers to see all pixels affected by the selected flag.
+> * To see a per pixel listing of flags: Open `Pixel Info`, click `Flags`, and then hover your mouse over the scene to view all flags set for any particular pixel.   
 
 
 ## Workflow:
