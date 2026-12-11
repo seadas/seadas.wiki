@@ -33,9 +33,9 @@ Two variants of flag mask selection are presented here to help illustrate the ef
 
 <p align="center">
 
-<img height="350" alt="PACE_OCI_20261112T175524_L2_OC_BGC_V3_2_NRT_chlor_a" src="https://github.com/user-attachments/assets/8491ac9a-8276-41bd-80e0-6190121f821b" />
+<img height="400" alt="PACE_OCI_20261112T175524_L2_OC_BGC_V3_2_NRT_chlor_a" src="https://github.com/user-attachments/assets/8491ac9a-8276-41bd-80e0-6190121f821b" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img height="350" alt="PACE_OCI_20261112T175024_L2_OC_BGC_V3_2_NRT_chlor_a" src="https://github.com/user-attachments/assets/abe9b5a1-8407-4ce2-8c61-3dcb487d30d7" />
+<img height="400" alt="PACE_OCI_20261112T175024_L2_OC_BGC_V3_2_NRT_chlor_a" src="https://github.com/user-attachments/assets/abe9b5a1-8407-4ce2-8c61-3dcb487d30d7" />
 
 </p>
 
