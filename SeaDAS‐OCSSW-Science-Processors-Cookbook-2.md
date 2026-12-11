@@ -66,7 +66,7 @@ The output is a `level-3 binned` file and a `level-3 mapped` file. The resultant
 
 
 **Output (Variant 2)** - Uses `Default` flag masking:  
-This scenario applies full science quality (default) masking which masks out these level-2 flags:  "`ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT`".  
+This scenario applies full science quality (default) masking which masks out these level-2 flags:  "`ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER, HISOLZEN, NAVFAIL, FILTER, HIGLINT`".  
 
 As can be seen (in the image below), some of the data from the source level-2 files gets masked out.
 
