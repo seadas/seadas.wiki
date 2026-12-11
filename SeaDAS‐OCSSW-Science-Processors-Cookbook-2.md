@@ -122,9 +122,8 @@ Create a text-based file containing all input `level-2` file names.
 Contents of text-based file `l2files_BGC.txt`:
 
 ```
-[full_path_to_file]PACE_OCI.20250627T092401.L2.OC_BGC.V3_2.nc
-[full_path_to_file]PACE_OCI.20250627T092901.L2.OC_BGC.V3_2.nc
-[full_path_to_file]PACE_OCI.20250627T110222.L2.OC_BGC.V3_2.nc
+[full_path_to_file]PACE_OCI.20261112T175024.L2.OC_BGC.V3_2.nc
+[full_path_to_file]PACE_OCI.20261112T175524.L2.OC_BGC.V3_2.nc
 ```
 
 
@@ -153,7 +152,7 @@ Contents of text-based file `l2bin.par` (only `flaguse` differs between all scen
 * **Variant 1** - Limited Flag Masking:
 ```
 ifile=[full_path_to_file]l2files_BGC.txt
-ofile=[full_path_to_file]PACE_OCI.2025062720250627.L3b.DAY.chlor_a.nc
+ofile=[full_path_to_file]PACE_OCI.2026111220261112.L3b.DAY.chlor_a.nc
 prodtype=regional
 l3bprod=chlor_a
 flaguse=ATMFAIL,LAND,HILT,CLDICE,CHLFAIL,NAVFAIL
@@ -166,7 +165,7 @@ rowgroup=2000
 * **Variant 2** - Default Flag Masking:
 ```
 ifile=[full_path_to_file]l2files_BGC.txt
-ofile=[full_path_to_file]PACE_OCI.2025062720250627.L3b.DAY.chlor_a.nc
+ofile=[full_path_to_file]PACE_OCI.2026111220261112.L3b.DAY.chlor_a.nc
 prodtype=regional
 l3bprod=chlor_a
 flaguse=ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT
@@ -206,8 +205,8 @@ l3mapgen par=l3mapgen.par
 
 Contents of text-based file `l3mapgen.par` (Same for both variants):
 ```
-ifile=[full_path_to_file]PACE_OCI.2025062720250627.L3b.DAY.chlor_a.nc
-ofile=[full_path_to_file]PACE_OCI.2025062720250627.L3m.DAY.chlor_a.nc
+ifile=[full_path_to_file]PACE_OCI.2026111220261112.L3b.DAY.chlor_a.nc
+ofile=[full_path_to_file]PACE_OCI.2026111220261112.L3m.DAY.chlor_a.nc
 product=chlor_a
 projection=albersconic
 resolution=1km
@@ -239,7 +238,7 @@ Run the science processor `l2bin` (same for all three scenarios except for speci
   * `area_weighting` = `2`
   * `rowgroup` = `2000` 
   * `prodtype` = `regional` 
-  * `ofile` = `[full_path_to_file]PACE_OCI.2025062720250627.L3b.DAY.chlor_a.nc`
+  * `ofile` = `[full_path_to_file]PACE_OCI.2026111220261112.L3b.DAY.chlor_a.nc`
 
 
 * **Variant 1** - Limited Flag Masking:
@@ -279,13 +278,13 @@ Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `
 * Open `l3mapgen GUI` (located at `Menu > SeaDAS-Toolbox > SeaDAS Processors > l3mapgen`)
 * Select/specify the following:
 * Select/specify the following:
-  * `ifile` = `[full_path_to_file]PACE_OCI.2025062720250627.L3b.DAY.rhos.nc`
+  * `ifile` = `[full_path_to_file]PACE_OCI.2026111220261112.L3b.DAY.rhos.nc`
   * `product` = `rhos` (if left blank it will map all the products)
   * `projection` = `albersconic` 
   * `resolution` = `1km` 
   * `interp` = `area` 
   * `num_cache` = `2000`
-  * `ofile` = `[full_path_to_file]PACE_OCI.2025062720250627.L3m.DAY.rhos.nc`
+  * `ofile` = `[full_path_to_file]PACE_OCI.2026111220261112.L3m.DAY.rhos.nc`
 * Click `Run`
 
 
