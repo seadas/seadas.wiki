@@ -45,11 +45,8 @@ Two variants of flag mask selection are presented here to help illustrate the ef
 
 > [!NOTE]
 >* Input `level-2` files used in this cookbook entry (link could be subject to change):
->    * [PACE_OCI.20250627T092401.L2.OC_BGC.V3_2.nc](https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250627T092401.L2.OC_BGC.V3_2.nc)
->    * [PACE_OCI.20250627T092901.L2.OC_BGC.V3_2.nc](https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250627T092901.L2.OC_BGC.V3_2.nc)
->    * [PACE_OCI.20250627T110222.L2.OC_BGC.V3_2.nc](https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250627T110222.L2.OC_BGC.V3_2.nc)
->    * [PACE_OCI.20250627T124042.L2.OC_BGC.V3_2.nc](https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20250627T124042.L2.OC_BGC.V3_2.nc)
-
+>    * [PACE_OCI.20261112T175024.L2.OC_BGC.V3_2.nc](https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20261112T175024.L2.OC_BGC.V3_2.nc)
+>    * [PACE_OCI.20261112T175524.L2.OC_BGC.V3_2.nc](https://obdaac-tea.earthdatacloud.nasa.gov/ob-cumulus-prod-public/PACE_OCI.20261112T175524.L2.OC_BGC.V3_2.nc)
 
 
 
