@@ -32,13 +32,10 @@ Two variants of flag mask selection are presented here to help illustrate the ef
 **Input:** Two `PACE-OCI` `level-2` `BGC` files from a single orbit (images are of `chlor_a` product):  
 
 <p align="center">
-<img height="300" alt="PACE_OCI_20250627T124042_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/5eea8eb7-72f1-4e25-b126-c729bc1f9847" />
+
+<img height="350" alt="PACE_OCI_20261112T175524_L2_OC_BGC_V3_2_NRT_chlor_a" src="https://github.com/user-attachments/assets/8491ac9a-8276-41bd-80e0-6190121f821b" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img height="300" alt="PACE_OCI_20250627T110222_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/31c7e204-c3a2-4b66-ae69-06b6a88b2978" />
-<br>
-<img height="300" alt="PACE_OCI_20250627T092901_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/e20f659b-fb0a-470d-b37d-d4c346bbabf5" />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img height="300" alt="PACE_OCI_20250627T092401_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/d29c4248-b10e-45c3-9b80-a0310d7d37c1" />
+<img height="350" alt="PACE_OCI_20261112T175024_L2_OC_BGC_V3_2_NRT_chlor_a" src="https://github.com/user-attachments/assets/abe9b5a1-8407-4ce2-8c61-3dcb487d30d7" />
 
 </p>
 
