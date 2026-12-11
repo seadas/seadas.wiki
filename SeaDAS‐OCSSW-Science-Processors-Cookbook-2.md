@@ -82,7 +82,7 @@ The output is a `level-3 binned` file and a `level-3 mapped` file.  The resultan
 </p>
 
 
-For this particular scene, some key flags affecting the difference between `Example 1` (limited masking) and `Example 2` (default masking) are:
+For this particular scene, some key flags affecting the difference between `Example 1 (limited masking)` and `Example 2 (default masking)` are:
   * The `HISATZEN` flag has greatly reduced the east-west extent of the scene.
   * The `COCCOLITH` flag has removed much of the data in the Argentine Sea.
   * The `STRAYLIGHT` flag has removed data around the cloud edges.
