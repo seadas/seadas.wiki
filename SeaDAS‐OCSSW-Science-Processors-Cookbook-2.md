@@ -4,7 +4,7 @@
 ## Overview: 
 This cookbook entry illustrates how to create a `level-3 binned` file and a `level-3 mapped` file for the `chlor_a` product of a scene which spans multiple source `level-2` files (ideally from a single orbit on a single day).  
 
-The workflow presented here would also work for source `level-2` files spanning multiple orbits and multiple days, however depending on the number of orbits and number of days, refinements such as using a binning scheme, increasing the flags masked out, reducing the resolution, can possibly reduce image artifacts caused by moving clouds and changing conditions over time.  
+The examples presented here would also work for source `level-2` files spanning multiple orbits and multiple days.  However, depending on the number of orbits, the number of days, and the abundance of data to be aggregated, refinements such as using a binning scheme, increasing the flags masked out, reducing the resolution, can possibly reduce image artifacts caused by moving clouds and changing conditions over time.  
 
 Two variants of flag mask selection are presented here to help illustrate the effects of flag masking.
 
