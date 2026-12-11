@@ -2,21 +2,23 @@
 
 
 ## Overview: 
+This cookbook entry illustrates how to create a `level-3 binned` file and a `level-3 mapped` file for the `chlor_a` product of a scene which spans multiple `level-2` source files of a single orbit on a single day.  This is similar to the cookbook entry on processing the `chlor_a` product of a single `level-2`, but is tailored specific to using multiple input `level-2` files.
 
+The workflow presented here would also work for `level-2` source files spanning multiple orbits and multiple days, however depending on the number of orbits and number of days, refinements such as using a binning scheme, increasing the flags masked out, reducing the resolution, can  possible reduce image artifacts caused by moving clouds and changing conditions over time.  
 
-This cookbook entry illustrates how to composite the `chlor_a` product from multiple source `PACE-OCI` `level-2` files to produce a single `level-3 binned` file and a single `level-3 mapped` file.  This is similar to the cookbook entry on processing the `chlor_a` product of a single `level-2`, but is tailored specific to using multiple input `level-2` files.  Two variants of flag mask selection are presented here to help illustrate the effects of flag masking.
+Two variants of flag mask selection are presented here to help illustrate the effects of flag masking.
 
 
 
 **Goal and Specifics:** 
-  * Uses the science processors: `l2bin` and `l3mapgen`.
-  * Two flag masking examples:
+  * Science processors used: `l2bin` and `l3mapgen`.
+  * Workflow variants: Two flag masking examples:
     * Variant 1: Applies limited flag masking (retains the level-2 data).
     * Variant 2: Applies default flag masking (masks at `level-3` science quality).
-  * Uses three publicly distributed `PACE-OCI` `level-2` `BGC` files
-  * Uses only the `chlor_a` product.
-  * Maintains near-native resolution (in this case 1km).
-  * The output files: a `level-3 binned` file and a `level-3 mapped` file.
+  * Input files: two publicly distributed `PACE-OCI` `level-2` `BGC` files (ideally of the same orbit)
+  * Output files: A `level-3 binned` file and a `level-3 mapped` file.
+  * Product: `chlor_a`.
+  * Resolution: Maintains near-native resolution (in this case 1km).
   * User can run from either the SeaDAS GUI or from the command-line.
 
 
@@ -25,7 +27,7 @@ This cookbook entry illustrates how to composite the `chlor_a` product from mult
  
 
 
-**Input:** Three `PACE-OCI` `level-2` `BGC` files spanning 2 orbits (images are of `chlor_a` product):  
+**Input:** Two `PACE-OCI` `level-2` `BGC` files from a single orbit 2 (images are of `chlor_a` product):  
 
 <p align="center">
 <img height="300" alt="PACE_OCI_20250627T124042_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/5eea8eb7-72f1-4e25-b126-c729bc1f9847" />
