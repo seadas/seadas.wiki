@@ -56,7 +56,9 @@ The output is a `level-3 binned` file and a `level-3 mapped` file. The resultant
  
 <p align="center">
 
-<img height="600" alt="PACE_OCI_2026111220261112_L3m_DAY_chlor_a_chlor_a" src="https://github.com/user-attachments/assets/deaf0c88-3ac9-4b3f-b405-cee8ae1afb58" />
+
+<img  height="600" alt="PACE_OCI_2026111220261112_L3m_DAY_chlor_a_chlor_a" src="https://github.com/user-attachments/assets/e38cf814-ad30-4cc7-adec-415d540a6c84" />
+
 
 
 </p>
@@ -70,7 +72,8 @@ The output is a `level-3 binned` file and a `level-3 mapped` file.  The resultan
 
 <p align="center">
 
-<img height="600" alt="PACE_OCI_2025062520250627_L3m_DAY_chlor_a_defaultFlags_chlor_a" src="https://github.com/user-attachments/assets/a4769307-c7c1-4019-9dec-4bae5bb29540" />
+
+<img height="600" alt="PACE_OCI_2026111220261112_L3m_DAY_chlor_a_chlor_a" src="https://github.com/user-attachments/assets/deaf0c88-3ac9-4b3f-b405-cee8ae1afb58" />
 
 </p>
 
