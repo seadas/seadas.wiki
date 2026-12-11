@@ -27,7 +27,7 @@ Two variants of flag mask selection are presented here to help illustrate the ef
  
 
 
-**Input:** Two `PACE-OCI` `level-2` `BGC` files from a single orbit 2 (images are of `chlor_a` product):  
+**Input:** Two `PACE-OCI` `level-2` `BGC` files from a single orbit (images are of `chlor_a` product):  
 
 <p align="center">
 <img height="300" alt="PACE_OCI_20250627T124042_L2_OC_BGC_V3_2_chlor_a" src="https://github.com/user-attachments/assets/5eea8eb7-72f1-4e25-b126-c729bc1f9847" />
