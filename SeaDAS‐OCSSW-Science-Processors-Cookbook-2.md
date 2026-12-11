@@ -48,9 +48,10 @@ Two variants of flag mask selection are presented here to help illustrate the ef
 
 
 
-**Output (Variant 1)** - Uses `Limited` flag masking:
+**Output (Example 1)** - Uses `Limited` flag masking:
  
-For this scenario, the applied flag masking restriction is much less than that of the full science quality (default) masking retaining all the data present in the level-2 file.  The advantage is getting more retrievals to better retain much of the source level-2 data.  This scenario will mask out the following level-2 flags: `ATMFAIL, LAND, HILT, CLDICE, CHLFAIL, NAVFAIL`.  Of note is that for any standard `level-2` `BGC` file, the flags listed here will already have been masked out in the original creation of the `level-2` file, so their further inclusion, though redundant, is for reference and clarity in what is getting masked out.
+In this example, only the following `level-2` flags are masked out: `ATMFAIL, LAND, HILT, CLDICE, CHLFAIL, NAVFAIL`.  This limited amount masking retains the data present in the source `level-2` files. Of note is that for any standard `level-2` `BGC` file, the flags listed here will already have been masked out in the original creation of the `level-2` file, so their further inclusion, though redundant, is for reference and clarity in what is getting masked out.
+
 
 The output is a `level-3 binned` file and a `level-3 mapped` file. The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
  
@@ -65,10 +66,11 @@ The output is a `level-3 binned` file and a `level-3 mapped` file. The resultant
 
 
 
-**Output (Variant 2)** - Uses `Default` flag masking:  
-This scenario applies full science quality (default) masking which masks out these level-2 flags:  "`ATMFAIL, LAND, HILT, HISATZEN, STRAYLIGHT, CLDICE, COCCOLITH, LOWLW, CHLWARN, CHLFAIL, NAVWARN, MAXAERITER, HISOLZEN, NAVFAIL, FILTER, HIGLINT`".  
 
-As can be seen (in the image below), some of the data from the source level-2 files gets masked out.
+**Output (Variant 2)** - Uses `Default` flag masking:  
+In this example, full science quality (default) masking is applied which masks out these level-2 flags:  "`ATMFAIL, LAND, HILT, HISATZEN, STRAYLIGHT, CLDICE, COCCOLITH, LOWLW, CHLWARN, CHLFAIL, NAVWARN, MAXAERITER, HISOLZEN, NAVFAIL, FILTER, HIGLINT`".  
+
+As can be seen (in the image below), a bit of the data from the source level-2 files gets masked out.
 
 The output is a `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
 
@@ -81,7 +83,7 @@ The output is a `level-3 binned` file and a `level-3 mapped` file.  The resultan
 
 
 For this particular scene, some key flags affecting the difference between `Variant 1` and `Variant 2` are:
-  * The `HISATZEN` flag has reduced the east-west extent of the scene and removed data in the center of the Black Sea.
+  * The `HISATZEN` flag has reduced the east-west extent of the scene.
   * The `COCCOLITH` flag has removed much of the data in the Black Sea.
   * The `NAVWARN` flag has removed all the tilt data, in this case areas at southern the Mediterranean Sea and the northern Red Sea.
 
