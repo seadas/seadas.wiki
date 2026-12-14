@@ -277,8 +277,7 @@ Here's the filled out `l2bin` GUI (for `Variant 1` - see above for `flaguse` set
 
 
 <p align="center">
-<img width="975"  alt="Screenshot 2026-12-08 at 10 37 36 AM" src="https://github.com/user-attachments/assets/037ff064-f9e2-407a-a771-78f14aafd067" />
-
+<img width="975" alt="Screenshot 2026-12-14 at 1 12 23 PM" src="https://github.com/user-attachments/assets/25aecd74-f461-4c4c-a3e8-e4ec4db64bd9" />
 </p>
 
 
@@ -321,7 +320,8 @@ Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `
 Here's the filled out `l3mapgen` GUI (this is the same for all three scenarios):
 
 <p align="center">
-<img width="1131"  alt="Screenshot 2026-12-07 at 10 42 41 AM" src="https://github.com/user-attachments/assets/5bb9d5f8-6640-44b9-85e9-af086a159dcd" />
+
+<img width="1131" alt="Screenshot 2026-12-14 at 1 13 07 PM" src="https://github.com/user-attachments/assets/089ce06b-d37f-424b-bf00-d371cec6e49a" />
 
 </p>
 
