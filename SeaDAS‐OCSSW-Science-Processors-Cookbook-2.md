@@ -54,7 +54,7 @@ In this example, only the following `level-2` flags are masked out: `ATMFAIL, LA
 
 
 The output is a `level-3 binned` file and a `level-3 mapped` file. The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
- 
+* **Map Projection 1:** `platecarree` 
 <p align="center">
 
 
