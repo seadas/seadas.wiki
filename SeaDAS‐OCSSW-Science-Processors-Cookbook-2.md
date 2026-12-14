@@ -261,7 +261,7 @@ Run the science processor `l2bin` (same for all three scenarios except for speci
 * **Binning Example 1** - Limited Flag Masking:
   * `flaguse` = `ATMFAIL,LAND,HILT,CLDICE,CHLFAIL,NAVFAIL`
 
-* **Binning Exmaple 2** - Default Flag Masking (gets auto-filled by the SeaDAS GUI, but shown is here for reference):
+* **Binning Example 2** - Default Flag Masking (gets auto-filled by the SeaDAS GUI, but shown is here for reference):
   * `flaguse` = `ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT`
 
 
