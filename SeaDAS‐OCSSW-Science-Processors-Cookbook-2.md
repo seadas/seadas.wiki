@@ -297,12 +297,12 @@ Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `
 * Open `l3mapgen GUI` (located at `Menu > SeaDAS-Toolbox > SeaDAS Processors > l3mapgen`)
 * Select/specify the following:
 * Select/specify the following:
-  * `ifile` = `[full_path_to_file]PACE_OCI.2026111220261112.L3b.DAY.rhos.nc`
-  * `product` = `rhos` (if left blank it will map all the products)
+  * `ifile` = `[full_path_to_file]PACE_OCI.2026111220261112.L3b.DAY.chlor_a.nc`
+  * `product` = `chlor_a` (if left blank it will map all the products)
   * `resolution` = `1km` 
   * `interp` = `area` 
   * `num_cache` = `2000`
-  * `ofile` = `[full_path_to_file]PACE_OCI.2026111220261112.L3m.DAY.rhos.nc`
+  * `ofile` = `[full_path_to_file]PACE_OCI.2026111220261112.L3m.DAY.chlor_a.nc`
 
 
 * **Mapping Example 1** - Albers Conics:
