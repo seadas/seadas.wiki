@@ -17,7 +17,7 @@ Two examples of `level-2 flag` mask selection are presented here to help illustr
   * Binning Examples: 
     * Binning Example 1: Applies limited flag masking (retains the level-2 data).
     * Binning Example 2: Applies default flag masking (masks at `level-3` science quality).
-  * Map Projections: 
+  * Map Projection Examples: 
     * Map Projection 1: Albers Conic (an equal area projection)
     * Map Projection 2: Plate Carree (generic common projection)
   * Input files: two publicly distributed `PACE-OCI` `level-2` `BGC` files (ideally of the same orbit)
