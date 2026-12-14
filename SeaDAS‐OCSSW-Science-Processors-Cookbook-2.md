@@ -276,7 +276,7 @@ Run the science processor `l2bin` (same for all three scenarios except for speci
 > [!NOTE]
 > * For further notes on the parameters see [notes for Step 1](#Step1)
 
-Here's the filled out `l2bin` GUI (for `Variant 1` - see above for `flaguse` settings for `Variant 2`):
+Here's the filled out `l2bin` GUI (for `Binning Example 1` - see above for `flaguse` settings for `Binning Example 2`):
 
 
 <p align="center">
