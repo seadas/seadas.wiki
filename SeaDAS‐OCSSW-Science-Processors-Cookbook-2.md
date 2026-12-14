@@ -305,7 +305,7 @@ Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `
   * `ofile` = `[full_path_to_file]PACE_OCI.2026111220261112.L3m.DAY.chlor_a.nc`
 
 
-* **Mapping Example 1** - Albers Conics:
+* **Mapping Example 1** - Albers Conic:
   * `projection` = `albersconic` 
 
 * **Mapping Exmaple 2** - Plate Carree:
