@@ -14,12 +14,12 @@ Two variant examples of flag mask selection are presented here to help illustrat
 
 **Goal and Specifics:** 
   * Science processors used: `l2bin` and `l3mapgen`.
-  * Workflow variant examples: (Two flag masking examples):
+  * Binning Examples: 
     * Binning Example 1: Applies limited flag masking (retains the level-2 data).
     * Binning Example 2: Applies default flag masking (masks at `level-3` science quality).
-  * Map Projections: (Two map projection examples for each binning example)
-    * Map Projection 1: Albers Conic
-    * Map Projection 2: Plate Carree
+  * Map Projections: 
+    * Map Projection 1: Albers Conic (an equal area projection)
+    * Map Projection 2: Plate Carree (generic common projection)
   * Input files: two publicly distributed `PACE-OCI` `level-2` `BGC` files (ideally of the same orbit)
   * Output files: A `level-3 binned` file and a `level-3 mapped` file.
   * Product: `chlor_a`.
