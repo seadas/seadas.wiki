@@ -258,10 +258,10 @@ Run the science processor `l2bin` (same for all three scenarios except for speci
   * `ofile` = `[full_path_to_file]PACE_OCI.2026111220261112.L3b.DAY.chlor_a.nc`
 
 
-* **Variant 1** - Limited Flag Masking:
+* **Binning Example 1** - Limited Flag Masking:
   * `flaguse` = `ATMFAIL,LAND,HILT,CLDICE,CHLFAIL,NAVFAIL`
 
-* **Variant 2** - Default Flag Masking (gets auto-filled by the SeaDAS GUI, but shown is here for reference):
+* **Binning Exmaple 2** - Default Flag Masking (gets auto-filled by the SeaDAS GUI, but shown is here for reference):
   * `flaguse` = `ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT`
 
 
@@ -297,11 +297,18 @@ Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `
 * Select/specify the following:
   * `ifile` = `[full_path_to_file]PACE_OCI.2026111220261112.L3b.DAY.rhos.nc`
   * `product` = `rhos` (if left blank it will map all the products)
-  * `projection` = `albersconic` 
   * `resolution` = `1km` 
   * `interp` = `area` 
   * `num_cache` = `2000`
   * `ofile` = `[full_path_to_file]PACE_OCI.2026111220261112.L3m.DAY.rhos.nc`
+
+
+* **Mapping Example 1** - Albers Conics:
+  * `projection` = `albersconic` 
+
+* **Mapping Exmaple 2** - Plate Carree:
+  * `projection` = `platecaree` 
+
 * Click `Run`
 
 
