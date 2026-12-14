@@ -60,7 +60,7 @@ The output is a `level-3 binned` file and a `level-3 mapped` file. The resultant
 <img  height="600" alt="PACE_OCI_2026111220261112_L3m_DAY_chlor_a_chlor_a" src="https://github.com/user-attachments/assets/e38cf814-ad30-4cc7-adec-415d540a6c84" />
 </p>
 
-* **Map Projection 1:** `platecarree` 
+* **Map Projection 2:** `platecarree` 
 <p align="center">
 <img width="600" alt="PACE_OCI_2026111220261112_L3m_DAY_chlor_a_platecarree_chlor_a" src="https://github.com/user-attachments/assets/1ce4e93c-297c-4f2d-bdf9-ca28652cecd1" />
 </p>
@@ -78,9 +78,9 @@ The output is a `level-3 binned` file and a `level-3 mapped` file.  The resultan
 </p>
 
 
-* **Map Projection 1:** `platecarree` 
+* **Map Projection 2:** `platecarree` 
 <p align="center">
-<img width="600"  alt="PACE_OCI_2026111220261112_L3m_DAY_chlor_a_platecarree_chlor_a" src="https://github.com/user-attachments/assets/d63fe9d5-a636-4f43-9a5c-8e337f10b941" />
+<img width="500"  alt="PACE_OCI_2026111220261112_L3m_DAY_chlor_a_platecarree_chlor_a" src="https://github.com/user-attachments/assets/d63fe9d5-a636-4f43-9a5c-8e337f10b941" />
 </p>
 
 For this particular scene, some key flags affecting the difference between `Example 1 (limited masking)` and `Example 2 (default masking)` are:
