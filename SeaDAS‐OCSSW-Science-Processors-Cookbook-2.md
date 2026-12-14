@@ -60,6 +60,7 @@ The output is a `level-3 binned` file and a `level-3 mapped` file. The resultant
 
 <img  height="600" alt="PACE_OCI_2026111220261112_L3m_DAY_chlor_a_chlor_a" src="https://github.com/user-attachments/assets/e38cf814-ad30-4cc7-adec-415d540a6c84" />
 
+<img height="600" alt="PACE_OCI_2026111220261112_L3m_DAY_chlor_a_platecarree_chlor_a" src="https://github.com/user-attachments/assets/1ce4e93c-297c-4f2d-bdf9-ca28652cecd1" />
 
 
 </p>
