@@ -14,7 +14,7 @@ Two variant examples of flag mask selection are presented here to help illustrat
 
 **Goal and Specifics:** 
   * Science processors used: `l2bin` and `l3mapgen`.
-  * Workflow variants: Two flag masking examples:
+  * Workflow variant examples: (Two flag masking examples):
     * Example 1: Applies limited flag masking (retains the level-2 data).
     * Example 2: Applies default flag masking (masks at `level-3` science quality).
   * Input files: two publicly distributed `PACE-OCI` `level-2` `BGC` files (ideally of the same orbit)
