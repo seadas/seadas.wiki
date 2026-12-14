@@ -69,17 +69,19 @@ The output is a `level-3 binned` file and a `level-3 mapped` file. The resultant
 **Output (Example 2)** - Uses `Default` flag masking:  
 In this example, full science quality (default) masking is applied which masks out these level-2 flags:  "`ATMFAIL, LAND, HILT, HISATZEN, STRAYLIGHT, CLDICE, COCCOLITH, LOWLW, CHLWARN, CHLFAIL, NAVWARN, MAXAERITER, HISOLZEN, NAVFAIL, FILTER, HIGLINT`".  
 
-As can be seen (in the image below), a bit of the data from the source level-2 files gets masked out.
-
 The output is a `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
 
+* **Map Projection 1:** `albersconic` 
+
 <p align="center">
-
-
 <img height="600" alt="PACE_OCI_2026111220261112_L3m_DAY_chlor_a_chlor_a" src="https://github.com/user-attachments/assets/deaf0c88-3ac9-4b3f-b405-cee8ae1afb58" />
-
 </p>
 
+
+* **Map Projection 1:** `platecarree` 
+<p align="center">
+<img width="600"  alt="PACE_OCI_2026111220261112_L3m_DAY_chlor_a_platecarree_chlor_a" src="https://github.com/user-attachments/assets/d63fe9d5-a636-4f43-9a5c-8e337f10b941" />
+</p>
 
 For this particular scene, some key flags affecting the difference between `Example 1 (limited masking)` and `Example 2 (default masking)` are:
   * The `HISATZEN` flag has greatly reduced the east-west extent of the scene.
