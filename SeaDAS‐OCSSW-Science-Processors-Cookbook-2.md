@@ -126,7 +126,7 @@ For this particular scene, some key flags affecting the difference between `Exam
 
 Create a text-based file containing all input `level-2` file names.
 
-Contents of text-based file `l2files_BGC.txt`:
+Contents of text-based file `l2files.txt`:
 
 ```
 [full_path_to_file]PACE_OCI.20261112T175024.L2.OC_BGC.V3_2.nc
@@ -158,7 +158,7 @@ Contents of text-based file `l2bin.par` (only `flaguse` differs between all scen
 
 * **Binning Example 1** - Limited Flag Masking:
 ```
-ifile=[full_path_to_file]l2files_BGC.txt
+ifile=[full_path_to_file]l2files.txt
 ofile=[full_path_to_file]PACE_OCI.2026111220261112.L3b.DAY.chlor_a.nc
 prodtype=regional
 l3bprod=chlor_a
@@ -171,7 +171,7 @@ rowgroup=2000
 
 * **Binning Example 2** - Default Flag Masking:
 ```
-ifile=[full_path_to_file]l2files_BGC.txt
+ifile=[full_path_to_file]l2files.txt
 ofile=[full_path_to_file]PACE_OCI.2026111220261112.L3b.DAY.chlor_a.nc
 prodtype=regional
 l3bprod=chlor_a
@@ -251,7 +251,7 @@ Run the science processor `l2bin` (same for all three scenarios except for speci
 
 * Open `l2bin GUI` (located at `Menu > SeaDAS-Toolbox > SeaDAS Processors > l2bin`)
 * Select/specify the following:
-  * `ifile` = `[full_path_to_file]l2files_BGC.txt`
+  * `ifile` = `[full_path_to_file]l2files.txt`
   * `prodtype` = `regional`
   * `l3bprod` = `chlor_a`
   * `resolution` = `1` 
