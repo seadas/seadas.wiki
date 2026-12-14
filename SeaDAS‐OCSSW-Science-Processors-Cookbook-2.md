@@ -153,7 +153,7 @@ l2bin par=l2bin.par
 
 Contents of text-based file `l2bin.par` (only `flaguse` differs between all scenarios):
 
-* **Variant 1** - Limited Flag Masking:
+* **Binning Example 1** - Limited Flag Masking:
 ```
 ifile=[full_path_to_file]l2files_BGC.txt
 ofile=[full_path_to_file]PACE_OCI.2026111220261112.L3b.DAY.chlor_a.nc
@@ -166,7 +166,7 @@ rowgroup=2000
 ```
 
 
-* **Variant 2** - Default Flag Masking:
+* **Binning Example 2** - Default Flag Masking:
 ```
 ifile=[full_path_to_file]l2files_BGC.txt
 ofile=[full_path_to_file]PACE_OCI.2026111220261112.L3b.DAY.chlor_a.nc
@@ -207,12 +207,25 @@ Command:
 l3mapgen par=l3mapgen.par
 ```
 
-Contents of text-based file `l3mapgen.par` (Same for both variants):
+Contents of text-based file `l3mapgen.par` (Same for both binning examples):
+
+* **Mapping Example 1** - Albers Conic:
 ```
 ifile=[full_path_to_file]PACE_OCI.2026111220261112.L3b.DAY.chlor_a.nc
 ofile=[full_path_to_file]PACE_OCI.2026111220261112.L3m.DAY.chlor_a.nc
 product=chlor_a
 projection=albersconic
+resolution=1km
+interp=area
+num_cache=2000
+```
+
+* **Mapping Example 2** - Plate Carree:
+```
+ifile=[full_path_to_file]PACE_OCI.2026111220261112.L3b.DAY.chlor_a.nc
+ofile=[full_path_to_file]PACE_OCI.2026111220261112.L3m.DAY.chlor_a.nc
+product=chlor_a
+projection=platecarree
 resolution=1km
 interp=area
 num_cache=2000
