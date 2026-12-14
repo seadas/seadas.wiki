@@ -104,9 +104,8 @@ For this particular scene, some key flags affecting the difference between `Exam
 **Step 1:**
 <p align="center">
 
-<img width="702" alt="Screenshot 2026-12-14 at 1 23 36 PM" src="https://github.com/user-attachments/assets/1284961e-74f0-4c12-817a-d4183a6038e8" />
 
-
+<img width="819" alt="Screenshot 2026-12-14 at 1 23 25 PM" src="https://github.com/user-attachments/assets/8ba5bb6a-895b-4f90-adb1-37ee2b59f2c6" />
 
 
 </p>
@@ -114,7 +113,8 @@ For this particular scene, some key flags affecting the difference between `Exam
 **Step 2:**
 <p align="center">
 
-<img width="819" alt="Screenshot 2026-12-14 at 1 23 25 PM" src="https://github.com/user-attachments/assets/8ba5bb6a-895b-4f90-adb1-37ee2b59f2c6" />
+
+<img width="702" alt="Screenshot 2026-12-14 at 1 23 36 PM" src="https://github.com/user-attachments/assets/1284961e-74f0-4c12-817a-d4183a6038e8" />
 
 </p>
 
