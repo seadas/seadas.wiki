@@ -6,7 +6,7 @@ This cookbook entry illustrates how to create a `level-3 binned` file and a `lev
 
 The examples presented here would also work for source `level-2` files spanning multiple orbits and multiple days.  However, depending on the number of orbits, the number of days, and the abundance of data to be aggregated, refinements such as using a binning scheme, increasing the flags masked out, reducing the resolution, can possibly reduce image artifacts caused by moving clouds and changing conditions over time.  
 
-Two variant examples of `level-2 flag` mask selection are presented here to help illustrate the effects of flag masking.  Two example of map projections are presented to help illustrate effects of map projection selection on large scenes.
+Two examples of `level-2 flag` mask selection are presented here to help illustrate the effects of flag masking.  Two example of map projections are presented to help illustrate effects of map projection selection on large scenes.
 
 
 
