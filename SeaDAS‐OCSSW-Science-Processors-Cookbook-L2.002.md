@@ -143,16 +143,16 @@ Contents of text-based file `l2files.txt`:
 ## Running from the command line:
 
 <a name="Step1"></a>
-### Step 1 (Command Line): `l2bin`
+### Step 1 (Command Line): 
 
-Run the science processor `l2bin` (with desired flags set for masking) to create a `level-3 binned` file.  The three scenarios presented here differ only in the setting of the parameter `flaguse`.
+Run the science processor `l2bin` (with desired flags set for masking) to create a `level-3 binned` file.  The two examples presented here differ only in the setting of the parameter `flaguse`.
 
 Command:
 ```
 l2bin par=l2bin.par
 ```
 
-Contents of text-based file `l2bin.par` (only `flaguse` differs between all scenarios):
+Contents of text-based file `l2bin.par`:
 
 * **Binning Example 1** - Limited Flag Masking:
 ```
