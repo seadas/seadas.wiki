@@ -133,7 +133,7 @@ Contents of text-based file `l2files.txt`:
 
 
 > [!CAUTION] 
-> * You should in general always use the full path name to the file.  However, using just the file name without the path will work provided you run this at the command line from the same directory as the input files.  Most likely the GUI will fail to load if the full pathname is not included.
+> * You should in general always use the full path name to the file.  However, using just the file name without the path will work provided you run this at the command line from within the same directory as the input files.  Most likely the GUI will fail to load if the full pathname is not included.
 
 
 
@@ -143,7 +143,7 @@ Contents of text-based file `l2files.txt`:
 ## Running from the command line:
 
 <a name="Step1"></a>
-### Step 1 (Command Line): 
+### Step 1 (Command Line): `l2bin`
 
 Run the science processor `l2bin` (with desired flags set for masking) to create a `level-3 binned` file.  The three scenarios presented here differ only in the setting of the parameter `flaguse`.
 
@@ -199,7 +199,7 @@ rowgroup=2000
 
 
 <a name="Step2"></a>
-### Step 2 (Command Line): 
+### Step 2 (Command Line): `l3mapgen`
 
 Run the science processor `l3mapgen` to create a `level-3 mapped` file.
 
