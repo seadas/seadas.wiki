@@ -145,7 +145,7 @@ Contents of text-based file `l2files.txt`:
 <a name="Step1"></a>
 ### Step 1 (Command Line): 
 
-Run the science processor `l2bin` (with desired flags set for masking) to create a `level-3 binned` file.  The two examples presented here differ only in the setting of the parameter `flaguse`.
+Run the science processor `l2bin` to create a `level-3 binned` file.  The two examples presented here differ only in the setting of the parameter `flaguse`.
 
 Command:
 ```
@@ -201,14 +201,14 @@ rowgroup=2000
 <a name="Step2"></a>
 ### Step 2 (Command Line): `l3mapgen`
 
-Run the science processor `l3mapgen` to create a `level-3 mapped` file.
+Run the science processor `l3mapgen` to create a `level-3 mapped` file.  The two examples presented here differ only in the setting of the parameter `projection`.
 
 Command:
 ```
 l3mapgen par=l3mapgen.par
 ```
 
-Contents of text-based file `l3mapgen.par` (Same for both binning examples):
+Contents of text-based file `l3mapgen.par`:
 
 * **Mapping Example 1** - `Albers Conic`:
 ```
