@@ -200,7 +200,9 @@ rowgroup=2000
 > * The parameter `rowgroup` is increased here (instead of using the smaller default) to improve performance when run at high resolution for many files.
 
 
+<hr>
 <a name="Step2"></a>
+
 ### Step 2 (Command Line): 
 
 Run the science processor `l3mapgen` to create a `level-3 mapped` file.  The two examples presented here differ only in the setting of the parameter `projection`.
@@ -293,6 +295,7 @@ Here's the filled out `l2bin` GUI (for `Binning Example 1`):
 
 
 
+<hr>
 
 ### Step 2 (GUI): 
 
