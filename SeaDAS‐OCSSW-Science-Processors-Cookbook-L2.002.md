@@ -68,7 +68,7 @@ The output is a `level-3 binned` file and a `level-3 mapped` file. The resultant
 
 **Output (Binning Example 2)** - Uses `Default Flag Masking`:  
 
-In this example, full science quality (default) masking is applied which masks out these level-2 flags:  "`ATMFAIL, LAND, HILT, HISATZEN, STRAYLIGHT, CLDICE, COCCOLITH, LOWLW, CHLWARN, CHLFAIL, NAVWARN, MAXAERITER, HISOLZEN, NAVFAIL, FILTER, HIGLINT`".  
+In this example, full science quality (default) masking is applied which masks out the following level-2 flags:  "`ATMFAIL, LAND, HILT, HISATZEN, STRAYLIGHT, CLDICE, COCCOLITH, LOWLW, CHLWARN, CHLFAIL, NAVWARN, MAXAERITER, HISOLZEN, NAVFAIL, FILTER, HIGLINT`".  
 
 The output is a `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
 
