@@ -243,7 +243,7 @@ Run the science processor `l2bin` (same for all three scenarios except for speci
 
 
 > [!NOTE]
-> * For further notes on the parameters see [notes for Step 1](#Step1)
+> * For further notes on the parameters see [notes for Step 1](#Step1Notes)
 
 Here's the filled out `l2bin` GUI (for `Scenario 1` - see above for `flaguse` settings for the other scenarios):
 
@@ -278,7 +278,7 @@ Run the science processor `l3mapgen` to create a `level-3 mapped` image of the `
 
 
 > [!NOTE]
-> * For further notes on the parameters see [notes for Step 2](#Step2)
+> * For further notes on the parameters see [notes for Step 2](#Step2Notes)
 
 
 Here's the filled out `l3mapgen` GUI (this is the same for all three scenarios):
