@@ -239,7 +239,8 @@ num_cache=2000
 <a name="Step2Notes"></a>
 
 > [!NOTE]
-> * If the parameter `product` is not specified then it will map all the products found in the input `level-3 binned` file.  Note that there is inconsistency among the processors regarding the naming of the `product` parameter: 
+> * If the parameter `product` is not specified then it will map all the products found in the input `level-3 binned` file.  
+> * Note that there is inconsistency among the processors regarding the naming of the product parameter: 
 >   * `l2gen`: names it `l2prod`
 >   * `l2bin`: names it `l3bprod`
 >   * `l3bin`: names it `prod`
