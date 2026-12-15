@@ -195,7 +195,7 @@ rowgroup=2000
 
 > [!NOTE]
 > * If `l3bprod` is not specified then it will bin all the products found in the input `level-2` file(s)
-> * If `flaguse` is not specified then the defaults will be used.  For clarity the `flaguse` is filled out here in all scenarios, but for Scenario 2 (default flags) the flaguse use field could be not included.
+> * If `flaguse` is not specified then the defaults will be used.  For clarity `flaguse` is filled out here in both examples, but for `Binning Example 2 - Default Flag Masking` the flaguse use field could optionally be not included with the same results.
 > * The parameter `area_weighting` is set to `2` (`pixel bounding box`) since the binning resolution is close to or higher than the native resolution of the input `level-2` file(s).  
 > * The parameter `rowgroup` is increased here (instead of using the smaller default) to improve performance when run at high resolution for many files.
 
