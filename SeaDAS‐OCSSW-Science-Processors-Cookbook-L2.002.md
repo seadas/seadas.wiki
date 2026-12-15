@@ -265,7 +265,7 @@ Run the science processor `l2bin` to create a `level-3 binned` file.  The two ex
 * **Binning Example 1** - `Limited Flag Masking`:
   * `flaguse` = `ATMFAIL,LAND,HILT,CLDICE,CHLFAIL,NAVFAIL`
 
-* **Binning Example 2** - `Default Flag Masking`: \n
+* **Binning Example 2** - `Default Flag Masking`: <br>
 This gets auto-filled by the SeaDAS GUI, but shown is here for reference
   * `flaguse` = `ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT`
 
