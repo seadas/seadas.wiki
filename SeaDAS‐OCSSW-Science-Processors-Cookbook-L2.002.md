@@ -321,8 +321,7 @@ Run the science processor `l3mapgen` to create a `level-3 mapped` file.  The two
 > [!NOTE]
 > * For further notes on the parameters see [notes for Step 2](#Step2)
 
-
-Here's the filled out `l3mapgen` GUI (this is the same for all three scenarios):
+Here's the filled out `l3mapgen` GUI (for `Binning Example 1` - see above for `projection` settings for `Binning Example 2`):
 
 <p align="center">
 
