@@ -68,11 +68,13 @@ The output is a `level-3 binned` file and a `level-3 mapped` file. The resultant
 
 **Output (Binning Example 2)** - Uses `Default Flag Masking`:  
 
+* **Binning Example 2** - Uses `Default Flag Masking`:  
+
 In this example, full science quality (default) masking is applied which masks out the following level-2 flags:  "`ATMFAIL, LAND, HILT, HISATZEN, STRAYLIGHT, CLDICE, COCCOLITH, LOWLW, CHLWARN, CHLFAIL, NAVWARN, MAXAERITER, HISOLZEN, NAVFAIL, FILTER, HIGLINT`".  
 
 The output is a `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
 
-* **Map Projection 1:** - `Albers Conic`: 
+  * **Map Projection 1:** - `Albers Conic`: 
 
 <p align="center">
 <img height="600" alt="PACE_OCI_2026111220261112_L3m_DAY_chlor_a_chlor_a" src="https://github.com/user-attachments/assets/deaf0c88-3ac9-4b3f-b405-cee8ae1afb58" />
@@ -199,7 +201,7 @@ rowgroup=2000
 
 
 <a name="Step2"></a>
-### Step 2 (Command Line): `l3mapgen`
+### Step 2 (Command Line): 
 
 Run the science processor `l3mapgen` to create a `level-3 mapped` file.  The two examples presented here differ only in the setting of the parameter `projection`.
 
