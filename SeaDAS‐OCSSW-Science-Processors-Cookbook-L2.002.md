@@ -54,13 +54,13 @@ In this example, only the following `level-2` flags are masked out: "`ATMFAIL, L
 
 
 The output is a `level-3 binned` file and a `level-3 mapped` file. The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
-* **Map Projection 1:** `Albers Conic` 
+* **Map Projection 1:** - `Albers Conic`; 
 
 <p align="center">
 <img  height="600" alt="PACE_OCI_2026111220261112_L3m_DAY_chlor_a_chlor_a" src="https://github.com/user-attachments/assets/e38cf814-ad30-4cc7-adec-415d540a6c84" />
 </p>
 
-* **Map Projection 2:** `Plate Carree` 
+* **Map Projection 2:** - `Plate Carree`: 
 <p align="center">
 <img width="600" alt="PACE_OCI_2026111220261112_L3m_DAY_chlor_a_platecarree_chlor_a" src="https://github.com/user-attachments/assets/1ce4e93c-297c-4f2d-bdf9-ca28652cecd1" />
 </p>
@@ -72,14 +72,14 @@ In this example, full science quality (default) masking is applied which masks o
 
 The output is a `level-3 binned` file and a `level-3 mapped` file.  The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
 
-* **Map Projection 1:** `Albers Conic` 
+* **Map Projection 1:** - `Albers Conic`: 
 
 <p align="center">
 <img height="600" alt="PACE_OCI_2026111220261112_L3m_DAY_chlor_a_chlor_a" src="https://github.com/user-attachments/assets/deaf0c88-3ac9-4b3f-b405-cee8ae1afb58" />
 </p>
 
 
-* **Map Projection 2:** `Plate Carree` 
+* **Map Projection 2:** - `Plate Carree`:
 <p align="center">
 <img width="500"  alt="PACE_OCI_2026111220261112_L3m_DAY_chlor_a_platecarree_chlor_a" src="https://github.com/user-attachments/assets/d63fe9d5-a636-4f43-9a5c-8e337f10b941" />
 </p>
