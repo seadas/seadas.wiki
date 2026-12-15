@@ -239,7 +239,11 @@ num_cache=2000
 <a name="Step2Notes"></a>
 
 > [!NOTE]
-> * If `product` is not specified then it will map all the products found in the input `level-3 binned` file(s).  Note that there is inconsistency between the processors in that the name `product` is used in `l3mapgen`, whereas the same field is called `l3bprod` in `l2bin`.
+> * If `product` is not specified then it will map all the products found in the input `level-3 binned` file.  Note that there is inconsistency among the processors regarding the naming of the `product` parameter: 
+>   * 'l2gen`: names it `l2prod`
+>   * `l2bin`: names it `l3bprod`
+>   * `l3bin`: names it `prod`
+>   * `l3mapgen`: names it `product`
 > * In example 1, the parameter `projection` has been set to `albersconic` with its dependent parameters not being specified.  In this case: `central_meridian`, `lon_0`, `lat_0`, lat_1`, lat_2` are not specified (or left blank in the GUI).  When these projection parameters are not specified, then a default value is determined dynamically based on the bounds of the scene.  Other cookbook entries will look more closely at the specifics of setting projection parameters.
 > * The parameter `num_cache` is increased here (instead of using the smaller default setting) to improve performance when run for multiple files at high resolution.
 
