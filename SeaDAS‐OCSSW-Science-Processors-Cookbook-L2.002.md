@@ -84,7 +84,7 @@ The output is a `level-3 binned` file and a `level-3 mapped` file.  The resultan
 <img width="500"  alt="PACE_OCI_2026111220261112_L3m_DAY_chlor_a_platecarree_chlor_a" src="https://github.com/user-attachments/assets/d63fe9d5-a636-4f43-9a5c-8e337f10b941" />
 </p>
 
-For this particular scene, some key flags affecting the difference between `Example 1 (limited masking)` and `Example 2 (default masking)` are:
+For this particular scene, some key flags causing data to be masked out in `Example 2: Default Flag Masking)` are:
   * The `HISATZEN` flag has greatly reduced the east-west extent of the scene.
   * The `COCCOLITH` flag has removed much of the data in the Argentine Sea.
   * The `STRAYLIGHT` flag has removed data around the cloud edges.
