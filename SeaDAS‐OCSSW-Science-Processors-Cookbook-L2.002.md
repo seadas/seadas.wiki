@@ -49,14 +49,12 @@ Two examples of `level-2 flag` mask selection are presented here to help illustr
 
 
 **Output (Binning Example 1)** - Uses `Limited Flag Masking`:
-
-* **Binning Example 1** - Uses `Limited Flag Masking`:
  
 In this example, only the following `level-2` flags are masked out: "`ATMFAIL, LAND, HILT, CLDICE, CHLFAIL, NAVFAIL`".  This limited amount masking retains the data present in the source `level-2` files. Of note is that for any standard `level-2` `BGC` file, the flags listed here will already have been masked out in the original creation of the `level-2` file, so their further inclusion, though redundant, is for reference and clarity in what is getting masked out.
 
 
 The output is a `level-3 binned` file and a `level-3 mapped` file. The resultant `level-3 mapped` file will look like this (image is of `chlor_a` product):
-  * **Map Projection 1:** - `Albers Conic`; 
+    * **Map Projection 1:** - `Albers Conic`; 
 
 <p align="center">
 <img  height="600" alt="PACE_OCI_2026111220261112_L3m_DAY_chlor_a_chlor_a" src="https://github.com/user-attachments/assets/e38cf814-ad30-4cc7-adec-415d540a6c84" />
