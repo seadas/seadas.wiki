@@ -251,7 +251,7 @@ num_cache=2000
 Run the science processor `l2bin` to create a `level-3 binned` file.  The two examples presented here differ only in the setting of the parameter `flaguse`.
 
 * Open `l2bin GUI` (located at `Menu > SeaDAS-Toolbox > SeaDAS Processors > l2bin`)
-* Select/specify the following:
+* Set the following:
   * `ifile` = `[full_path_to_file]l2files.txt`
   * `prodtype` = `regional`
   * `l3bprod` = `chlor_a`
@@ -266,6 +266,7 @@ Run the science processor `l2bin` to create a `level-3 binned` file.  The two ex
   * `flaguse` = `ATMFAIL,LAND,HILT,CLDICE,CHLFAIL,NAVFAIL`
 
 * **Binning Example 2** - `Default Flag Masking`:
+
 This gets auto-filled by the SeaDAS GUI, but shown is here for reference
   * `flaguse` = `ATMFAIL,LAND,HILT,HISATZEN,STRAYLIGHT,CLDICE,COCCOLITH,LOWLW,CHLWARN,CHLFAIL,NAVWARN,MAXAERITER,HISOLZEN,NAVFAIL,FILTER,HIGLINT`
 
@@ -297,7 +298,6 @@ Here's the filled out `l2bin` GUI (for `Binning Example 1` - see above for `flag
 Run the science processor `l3mapgen` to create a `level-3 mapped` file.  The two examples presented here differ only in the setting of the parameter `projection`.
 
 * Open `l3mapgen GUI` (located at `Menu > SeaDAS-Toolbox > SeaDAS Processors > l3mapgen`)
-* Select/specify the following:
 * Select/specify the following:
   * `ifile` = `[full_path_to_file]PACE_OCI.2026111220261112.L3b.DAY.chlor_a.nc`
   * `product` = `chlor_a` (if left blank it will map all the products)
