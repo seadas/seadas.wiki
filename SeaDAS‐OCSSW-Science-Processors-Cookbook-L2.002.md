@@ -187,8 +187,7 @@ rowgroup=2000
 
 
 
-
-
+<a name="Step1Notes"></a>
 
 > [!WARNING] 
 > * For `ifile` and `ofile`, you should in general always specify the full path name to the file.  When running from the command line, you can use just the file name without including the path provided that you run this from within the same directory as the input file.  Running from the GUI will likely require the full pathname.
@@ -235,6 +234,8 @@ interp=area
 num_cache=2000
 ```
 
+<a name="Step2Notes"></a>
+
 > [!NOTE]
 > * If `product` is not specified then it will map all the products found in the input `level-3 binned` file(s).  Note that there is inconsistency between the processors in that the name `product` is used in `l3mapgen`, whereas the same field is called `l3bprod` in `l2bin`.
 > * In example 1, the parameter `projection` has been set to `albersconic` with its dependent parameters not being specified.  In this case: `central_meridian`, `lon_0`, `lat_0`, lat_1`, lat_2` are not specified (or left blank in the GUI).  When these projection parameters are not specified, then a default value is determined dynamically based on the bounds of the scene.  Other cookbook entries will look more closely at the specifics of setting projection parameters.
@@ -276,10 +277,10 @@ Run the science processor `l2bin` to create a `level-3 binned` file.  The two ex
 
 
 > [!NOTE]
-> If `flaguse` gets auto-filled by the SeaDAS GUI (dependent on selection of `ifile` and `suite`), but shown is here for reference. 
-> * For further notes on the parameters see [notes for Step 1](#Step1)
+> Parameter `flaguse` gets auto-filled by the SeaDAS GUI (dependent on selection of `ifile` and `suite`), but shown is here for reference. 
+> * For further notes on the parameters see [notes for Step 1](#Step1Notes)
 
-Here's the filled out `l2bin` GUI (for `Binning Example 1` - see above for `flaguse` settings for `Binning Example 2`):
+Here's the filled out `l2bin` GUI (for `Binning Example 1`):
 
 
 <p align="center">
@@ -310,7 +311,7 @@ Run the science processor `l3mapgen` to create a `level-3 mapped` file.  The two
 * **Mapping Example 1** - `Albers Conic`:
   * `projection` = `albersconic` 
 
-* **Mapping Exmaple 2** - `Plate Carree`:
+* **Mapping Example 2** - `Plate Carree`:
   * `projection` = `platecaree` 
 
 * Click `Run`
@@ -319,9 +320,9 @@ Run the science processor `l3mapgen` to create a `level-3 mapped` file.  The two
 
 
 > [!NOTE]
-> * For further notes on the parameters see [notes for Step 2](#Step2)
+> * For further notes on the parameters see [notes for Step 2](#Step2Notes)
 
-Here's the filled out `l3mapgen` GUI (for `Binning Example 1` - see above for `projection` settings for `Binning Example 2`):
+Here's the filled out `l3mapgen` GUI (for `Binning Example 1`):
 
 <p align="center">
 
