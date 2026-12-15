@@ -4,27 +4,24 @@
 ## Overview: 
 This cookbook entry illustrates how to create a `level-3 binned` file and a `level-3 mapped` file for the `chlor_a` product of a scene which spans multiple source `level-2` files (ideally from a single orbit on a single day).  
 
-The examples presented here would also work for source `level-2` files spanning multiple orbits and multiple days.  However, depending on the number of orbits, the number of days, and the abundance of data to be aggregated, refinements such as using a binning scheme, increasing the flags masked out, reducing the resolution, can possibly reduce image artifacts caused by moving clouds and changing conditions over time.  
+The example presented here involves `level-2` source data from a single orbit on a single day.  This would also work for source `level-2` files spanning multiple orbits and multiple days, however image artifacts can be introduced caused by changing conditions over time, such as moving clouds, and mixing low resolution pixels with high resolution pixels.  Depending on the the number of days and the amount of data to be aggregated, refinements such as using a binning scheme, increasing the flags masked out, reducing the resolution, can possibly reduce image artifacts.  These issues can be addressed in other cookbook entries.
 
 Two examples of `level-2 flag` mask selection are presented here to help illustrate the effects of flag masking.  Two examples of map projections are presented to help illustrate effects of map projection selection on large scenes.
 
 
-
-
-
-**Goal and Specifics:** 
-  * Science processors used: `l2bin` and `l3mapgen`.
+**Goals and Specifics:** 
   * Binning Examples: 
     * Binning Example 1: Applies limited flag masking (retains the level-2 data).
     * Binning Example 2: Applies default flag masking (masks at `level-3` science quality).
   * Map Projection Examples: 
     * Map Projection 1: Albers Conic (an equal area projection)
     * Map Projection 2: Plate Carree (a common generic projection)
-  * Input files: two publicly distributed `PACE-OCI` `level-2` `BGC` files (ideally of the same orbit)
+  * Science processors used: `l2bin` and `l3mapgen`.
+  * Input files: Two publicly distributed `PACE-OCI` `level-2` `BGC` files (ideally of the same orbit).
   * Output files: A `level-3 binned` file and a `level-3 mapped` file.
   * Product: `chlor_a`.
   * Resolution: Maintains near-native resolution (in this case 1km).
-  * User can run from either the SeaDAS GUI or from the command-line.
+  * Runtime Environment: Either from the SeaDAS GUI or from the command-line.
 
 
 
