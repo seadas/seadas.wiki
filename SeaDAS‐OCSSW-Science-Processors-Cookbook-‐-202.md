@@ -2,7 +2,7 @@
 
 
 ## Overview: 
-This cookbook entry illustrates how to create a `level-3 binned` file and a `level-3 mapped` file containing the `chlor_a` product of a scene which spans multiple source `level-2` files (ideally from a single orbit on a single day).  
+This cookbook entry illustrates how to create a `level-3 binned` file and a `level-3 mapped` file containing the `chlor_a` product of a scene which spans multiple source `level-2` files.  
 
 The example presented here involves `level-2` source data from a single orbit on a single day.  This would also work for source `level-2` files spanning multiple orbits and multiple days, however image artifacts can be introduced caused by changing conditions over time, such as moving clouds, and mixing low resolution pixels with high resolution pixels.  Depending on the the number of days and the amount of data to be aggregated, refinements such as using a binning scheme, increasing the flags masked out, reducing the resolution, can possibly reduce image artifacts.  These issues can be addressed in other cookbook entries.
 
