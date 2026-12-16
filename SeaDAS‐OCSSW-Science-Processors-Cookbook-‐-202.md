@@ -137,6 +137,7 @@ Contents of text file `l2files.txt`:
 > [!NOTE] 
 > * The files contained in the text file do not have to physically reside in the same directory, just make sure each file has the full path included.
 > * The text file does not need to reside in the same directory as the file listed within it, but the text file will serve as the input file and the default run location and default log messages location will be the directory of the text file.
+> * If you are using only a single source `level-2` file, you can either have it as the only file listed in the text file, or you can instead directly use the single source `level-2` file itself as input to `l2bin`.
 
 > [!CAUTION] 
 > * You should in general always use the full path name to the file.  However, using just the file name without the path will work provided you run this at the command line from within the same directory as the input files.  Most likely the GUI will fail to load if the full pathname is not included.
