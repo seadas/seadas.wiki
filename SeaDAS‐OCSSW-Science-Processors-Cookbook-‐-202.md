@@ -125,16 +125,18 @@ For this particular scene, some key flags causing data to be masked out in `Exam
 
 ### Step 0:
 
-Create a text-based file containing all input `level-2` file names.
+Create a text-based file (give it a name, for example `l2files.txt`) containing all input `level-2` file names.  This text file will serve as your input file to the processor `l2bin`.
 
-Contents of text-based file `l2files.txt`:
+Contents of text file `l2files.txt`:
 
 ```
 [full_path_to_file]PACE_OCI.20261112T175024.L2.OC_BGC.V3_2.nc
 [full_path_to_file]PACE_OCI.20261112T175524.L2.OC_BGC.V3_2.nc
 ```
 
-
+> [!NOTE] 
+> * The files contained in the text file do not have to physically reside in the same directory, just make sure each file has the full path included.
+> * The text file does not need to reside in the same directory as the file listed within it, but the text file will serve as the input file and the default run location and default log messages location will be the directory of the text file.
 > [!CAUTION] 
 > * You should in general always use the full path name to the file.  However, using just the file name without the path will work provided you run this at the command line from within the same directory as the input files.  Most likely the GUI will fail to load if the full pathname is not included.
 
